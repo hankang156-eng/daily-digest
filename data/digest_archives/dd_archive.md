@@ -1,9 +1,37 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-11-27 · 11796 items*
+*Last updated: 2026-11-28 · 11824 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-11-27 | How to Live Calmly, Despite Stock Market Whiplash | NYT · Business | Business | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html) |
+| 2026-11-27 | Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long. | NYT · Business | Business | news | 2026-11-26 | [link](https://www.nytimes.com/2026/11/25/us/politics/trump-nvidia-stock-market.html) |
+| 2026-11-27 | Millions of Children Are Losing Food Stamps | NYT · Politics | Politics | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html) |
+| 2026-11-27 | Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says | NYT · Business | Business | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html) |
+| 2026-11-27 | Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress | NYT · Politics | Politics | news | 2026-11-26 | [link](https://www.nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html) |
+| 2026-11-27 | Anthropic’s Stock Debut Could Hurt Tech Start-Ups | NYT · Technology | Technology | news | 2026-11-25 | [link](https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html) |
+| 2026-11-27 | Planning Board to Hold Last-Minute Meeting to Consider Trump’s D.C. Construction | NYT · Politics | Politics | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html) |
+| 2026-11-27 | Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No. | NYT · Energy & Environment | Energy & Environment | news | 2026-11-26 | [link](https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html) |
+| 2026-11-27 | Trump’s Nvidia Push Shows Companies’ Importance in Global Economic War | NYT · Economy | Economy | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/24/business/economy/trump-nvidia-national-security-us-economics.html) |
+| 2026-11-27 | California Cities Are Adding Extra Insurance Against El Niño | NYT · Energy & Environment | Energy & Environment | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html) |
+| 2026-11-27 | Stocks Slump Again as Investors Fret About A.I., Tariffs and Inflation | NYT · Business | Business | news | 2026-11-25 | [link](https://www.nytimes.com/2026/11/25/business/stocks-sp500-nvidia-ai.html) |
+| 2026-11-27 | These Batteries Are Big. And They’re Revolutionizing America’s Power Supply. | NYT · Opinion | Opinion | opinion | 2026-11-27 | [link](https://www.nytimes.com/2026/11/26/opinion/electricity-batteries-commodity-economy.html) |
+| 2026-11-27 | With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board | NYT · Technology | Technology | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html) |
+| 2026-11-27 | Trump’s Extraordinary Nvidia Intervention Sidelines National Security Concerns | NYT · Technology | Technology | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-national-security.html) |
+| 2026-11-27 | Senate Passes Major Permitting Bill to Speed Up Energy Projects | NYT · Energy & Environment | Energy & Environment | news | 2026-11-20 | [link](https://www.nytimes.com/2026/11/19/climate/senate-passes-baaja-permitting-bill-energy.html) |
+| 2026-11-27 | Permitting Bill Would Charge Data Centers Billions for Power | NYT · Energy & Environment | Energy & Environment | news | 2026-11-18 | [link](https://www.nytimes.com/2026/11/16/climate/permitting-bill-data-centers-electricity-rates.html) |
+| 2026-11-27 | Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction | NYT · Technology | Technology | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html) |
+| 2026-11-27 | Why the Nvidia Board Folded | NYT · Opinion | Opinion | opinion | 2026-11-25 | [link](https://www.nytimes.com/2026/11/24/opinion/nvidia-board-jensen-huang-reinstated.html) |
+| 2026-11-27 | How A.I. Is Transforming Mathematics | NYT · Technology | Technology | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html) |
+| 2026-11-27 | Trump’s Own Stock Portfolio Likely Benefits From Nvidia’s Rise | NYT · Technology | Technology | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/23/technology/trump-nvidia-stock-purchases.html) |
+| 2026-11-27 | Sony spin-off Altair targets Edge AI connectivity with $100m raise - report | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-11-27 | [link](https://www.datacenterdynamics.com/en/news/sony-spin-off-altair-targets-edge-ai-connectivity-with-100m-raise-report/) |
+| 2026-11-27 | SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - repo | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-11-27 | [link](https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/) |
+| 2026-11-27 | OpenAI Countersues Apple for Stealing Trade Secrets | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-11-27 | [link](https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1) |
+| 2026-11-27 | Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at  | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-11-27 | [link](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting) |
+| 2026-11-27 | datasette-charts 0.4a0 | Simon Willison · Tech & Engineering | Technology | tech | 2026-11-27 | [link](https://simonwillison.net/2026/Nov/27/datasette-charts/) |
+| 2026-11-27 | Gadget Review: WiFi Carbon Monoxide Alarm (JKD-625W) ★★★★⯪ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-11-27 | [link](https://shkspr.mobi/blog/2026/11/gadget-review-wifi-carbon-monoxide-alarm-jkd-625w/) |
+| 2026-11-27 | datasette-mcp 0.4 | Simon Willison · Tech & Engineering | Technology | tech | 2026-11-27 | [link](https://simonwillison.net/2026/Nov/27/datasette-mcp/) |
+| 2026-11-27 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-11-26 | AI made self-hosting fun again | HN | Technology | tech | 2026-11-26 | [link](https://janlukas.blog/posts/ai-self-hosting) |
 | 2026-11-26 | Tell HN: Happy Thanksgiving | HN | Technology | tech | 2026-11-26 | [link](https://news.ycombinator.com/item?id=50655664) |
 | 2026-11-26 | Intel One Mono font (2023) | HN | Technology | tech | 2026-11-26 | [link](https://github.com/intel/intel-one-mono) |
