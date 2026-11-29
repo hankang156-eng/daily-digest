@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-11-27 · 560 days · 5600 stories*
+*Last updated: 2026-11-29 · 561 days · 5610 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-11-28 | Saturday | 1 | Audible removes download option for purchased audiobooks | 1346 | 500 | Technology | [link](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) · [HN](https://news.ycombinator.com/item?id=50676723) |
+| 2026-11-28 | Saturday | 2 | Farewell | 1114 | 430 | Technology | [link](https://github.com/p-e-w/heretic/issues/601) · [HN](https://news.ycombinator.com/item?id=50676672) |
+| 2026-11-28 | Saturday | 3 | Does Task Framing Change How Claude Code Works? A Preliminary Study | 968 | 383 | Technology | [link](https://xinyadu.github.io/blog/claude-code-sabotage.html) · [HN](https://news.ycombinator.com/item?id=50676390) |
+| 2026-11-28 | Saturday | 4 | Silently degrading the model's capabilities is sabotage | 856 | 348 | Technology | [link](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) · [HN](https://news.ycombinator.com/item?id=50678901) |
+| 2026-11-28 | Saturday | 5 | Show HN: I made a tiny live replica of SFO | 480 | 142 | Technology | [link](https://tinysfo.com/) · [HN](https://news.ycombinator.com/item?id=50681616) |
+| 2026-11-28 | Saturday | 6 | Moratorium | 474 | 13 | Technology | [link](https://cs.stanford.edu/~knuth/moratorium.html) · [HN](https://news.ycombinator.com/item?id=50680168) |
+| 2026-11-28 | Saturday | 7 | Gmail "Send as" ends January 2027 | 446 | 243 | Technology | [link](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) · [HN](https://news.ycombinator.com/item?id=50681509) |
+| 2026-11-28 | Saturday | 8 | The importance of understanding what the fuck is going on | 419 | 287 | Technology | [link](https://blog.jsbarretto.com/post/understanding) · [HN](https://news.ycombinator.com/item?id=50682381) |
+| 2026-11-28 | Saturday | 9 | PocketBase has moved off GitHub | 335 | 144 | Technology | [link](https://github.com/pocketbase/pocketbase/issues/7872) · [HN](https://news.ycombinator.com/item?id=50682659) |
+| 2026-11-28 | Saturday | 10 | Attention Kmart shoppers – music played over the store PA | 315 | 80 | Technology | [link](https://www.attentionshoppers.net/) · [HN](https://news.ycombinator.com/item?id=50684400) |
 | 2026-11-26 | Thursday | 1 | AI made self-hosting fun again | 737 | 367 | Technology | [link](https://janlukas.blog/posts/ai-self-hosting) · [HN](https://news.ycombinator.com/item?id=50660180) |
 | 2026-11-26 | Thursday | 2 | Tell HN: Happy Thanksgiving | 697 | 151 | Technology | [link](https://news.ycombinator.com/item?id=50655664) · [HN](https://news.ycombinator.com/item?id=50655664) |
 | 2026-11-26 | Thursday | 3 | Intel One Mono font (2023) | 530 | 255 | Technology | [link](https://github.com/intel/intel-one-mono) · [HN](https://news.ycombinator.com/item?id=50653667) |

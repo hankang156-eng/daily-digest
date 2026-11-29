@@ -1,9 +1,51 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-11-28 · 11824 items*
+*Last updated: 2026-11-29 · 11866 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-11-28 | Audible removes download option for purchased audiobooks | HN | Technology | tech | 2026-11-28 | [link](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) |
+| 2026-11-28 | Farewell | HN | Technology | tech | 2026-11-28 | [link](https://github.com/p-e-w/heretic/issues/601) |
+| 2026-11-28 | Does Task Framing Change How Claude Code Works? A Preliminary Study | HN | Technology | tech | 2026-11-28 | [link](https://xinyadu.github.io/blog/claude-code-sabotage.html) |
+| 2026-11-28 | Silently degrading the model's capabilities is sabotage | HN | Technology | tech | 2026-11-28 | [link](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) |
+| 2026-11-28 | Show HN: I made a tiny live replica of SFO | HN | Technology | tech | 2026-11-28 | [link](https://tinysfo.com/) |
+| 2026-11-28 | Moratorium | HN | Technology | tech | 2026-11-28 | [link](https://cs.stanford.edu/~knuth/moratorium.html) |
+| 2026-11-28 | Gmail "Send as" ends January 2027 | HN | Technology | tech | 2026-11-28 | [link](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) |
+| 2026-11-28 | The importance of understanding what the fuck is going on | HN | Technology | tech | 2026-11-28 | [link](https://blog.jsbarretto.com/post/understanding) |
+| 2026-11-28 | PocketBase has moved off GitHub | HN | Technology | tech | 2026-11-28 | [link](https://github.com/pocketbase/pocketbase/issues/7872) |
+| 2026-11-28 | Attention Kmart shoppers – music played over the store PA | HN | Technology | tech | 2026-11-28 | [link](https://www.attentionshoppers.net/) |
+| 2026-11-28 | GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims | HN | Technology | tech | 2026-11-28 | [link](https://malspark.com/blog/malicious-gguf-models-hugging-face/) |
+| 2026-11-28 | Diablo II | HN | Technology | tech | 2026-11-28 | [link](https://www.filfre.net/2026/11/diablo-ii/) |
+| 2026-11-28 | Computer Disease (2020) | HN | Technology | tech | 2026-11-28 | [link](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) |
+| 2026-11-28 | M 5.0 earthquake - 5 km SW of Manhattan Beach, CA | HN | Technology | tech | 2026-11-28 | [link](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive) |
+| 2026-11-28 | The race is not inevitable | HN | Technology | tech | 2026-11-28 | [link](https://ryo.lu/journal/the-race-is-not-inevitable) |
+| 2026-11-28 | Physics Breakthrough Simulator | HN | Technology | tech | 2026-11-28 | [link](https://pages.ethanmdavidson.com/ai-physics-breakthrough) |
+| 2026-11-28 | ‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics | NYT · Business | Business | news | 2026-11-29 | [link](https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html) |
+| 2026-11-28 | Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long. | NYT · Business | Business | news | 2026-11-26 | [link](https://www.nytimes.com/2026/11/25/us/politics/trump-nvidia-stock-market.html) |
+| 2026-11-28 | Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps | NYT · Politics | Politics | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html) |
+| 2026-11-28 | Stocks Rally at End of a Week of Wild Swings | NYT · Business | Business | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html) |
+| 2026-11-28 | How to Live Calmly, Despite Stock Market Whiplash | NYT · Business | Business | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html) |
+| 2026-11-28 | Planning Board to Hold Last-Minute Meeting to Consider Trump’s D.C. Construction | NYT · Politics | Politics | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html) |
+| 2026-11-28 | Trump’s Embrace of Xi and Huang Stuns China Critics in Washington | NYT · Politics | Politics | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html) |
+| 2026-11-28 | Anthropic’s Stock Debut Could Hurt Tech Start-Ups | NYT · Technology | Technology | news | 2026-11-25 | [link](https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html) |
+| 2026-11-28 | California Cities Are Adding Extra Insurance Against El Niño | NYT · Energy & Environment | Energy & Environment | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html) |
+| 2026-11-28 | Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No. | NYT · Energy & Environment | Energy & Environment | news | 2026-11-26 | [link](https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html) |
+| 2026-11-28 | Don’t Buy the A.I. Bubble Talk. This Is How Markets Should Work. | NYT · Opinion | Opinion | opinion | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html) |
+| 2026-11-28 | Senate Passes Major Permitting Bill to Speed Up Energy Projects | NYT · Energy & Environment | Energy & Environment | news | 2026-11-20 | [link](https://www.nytimes.com/2026/11/19/climate/senate-passes-baaja-permitting-bill-energy.html) |
+| 2026-11-28 | Permitting Bill Would Charge Data Centers Billions for Power | NYT · Energy & Environment | Energy & Environment | news | 2026-11-18 | [link](https://www.nytimes.com/2026/11/16/climate/permitting-bill-data-centers-electricity-rates.html) |
+| 2026-11-28 | America’s Power Is Eroding, One Bad Decision at a Time | NYT · Opinion | Opinion | opinion | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/opinion/trump-america-economic-power.html) |
+| 2026-11-28 | Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says | NYT · Business | Business | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html) |
+| 2026-11-28 | A.I. Is His Wingman | NYT · Technology | Technology | news | 2026-11-29 | [link](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html) |
+| 2026-11-28 | With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board | NYT · Technology | Technology | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html) |
+| 2026-11-28 | Trump’s Extraordinary Nvidia Intervention Sidelines National Security Concerns | NYT · Technology | Technology | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-national-security.html) |
+| 2026-11-28 | Why the Nvidia Board Folded | NYT · Opinion | Opinion | opinion | 2026-11-25 | [link](https://www.nytimes.com/2026/11/24/opinion/nvidia-board-jensen-huang-reinstated.html) |
+| 2026-11-28 | These Batteries Are Big. And They’re Revolutionizing America’s Power Supply. | NYT · Opinion | Opinion | opinion | 2026-11-27 | [link](https://www.nytimes.com/2026/11/26/opinion/electricity-batteries-commodity-economy.html) |
+| 2026-11-28 | Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-11-28 | [link](https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/) |
+| 2026-11-28 | Federal state of Vienna, Austria, publishes new data center strategy | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-11-28 | [link](https://www.datacenterdynamics.com/en/news/sebastian-gemkow/) |
+| 2026-11-28 | Code-driven AI illustrations are more useful than images from dedicated image models | Simon Willison · Tech & Engineering | Technology | tech | 2026-11-28 | [link](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) |
+| 2026-11-28 | Theatre Review: Angels in America Part Two - Perestroika ★★★★★ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-11-28 | [link](https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/) |
+| 2026-11-28 | datasette-charts-pie 0.1a0 | Simon Willison · Tech & Engineering | Technology | tech | 2026-11-28 | [link](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/) |
+| 2026-11-28 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-11-27 | How to Live Calmly, Despite Stock Market Whiplash | NYT · Business | Business | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html) |
 | 2026-11-27 | Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long. | NYT · Business | Business | news | 2026-11-26 | [link](https://www.nytimes.com/2026/11/25/us/politics/trump-nvidia-stock-market.html) |
 | 2026-11-27 | Millions of Children Are Losing Food Stamps | NYT · Politics | Politics | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html) |
