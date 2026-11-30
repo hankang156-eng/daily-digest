@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-11-29 · 561 days · 5610 stories*
+*Last updated: 2026-11-30 · 562 days · 5620 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-11-29 | Sunday | 1 | Why I can't sell you a €1 email inbox | 862 | 390 | Technology | [link](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) · [HN](https://news.ycombinator.com/item?id=50690685) |
+| 2026-11-29 | Sunday | 2 | Google Antigravity ACP using "custom-agent" consumes 4x quota per token | 633 | 309 | Technology | [link](https://github.com/google-antigravity/antigravity-cli/issues/1890) · [HN](https://news.ycombinator.com/item?id=50686688) |
+| 2026-11-29 | Sunday | 3 | Banned from Google? | 615 | 310 | Technology | [link](https://bannedfromgoogle.com/) · [HN](https://news.ycombinator.com/item?id=50693315) |
+| 2026-11-29 | Sunday | 4 | Google account banned due to Gemini usage? | 582 | 369 | Technology | [link](https://twitter.com/complex_maths/status/2126864616538165581) · [HN](https://news.ycombinator.com/item?id=50687973) |
+| 2026-11-29 | Sunday | 5 | Anthropic has made a major breakthrough in theoretical cryptanalysis | 464 | 403 | Technology | [link](https://twitter.com/AndrewCurran_/status/2127127873802911864) · [HN](https://news.ycombinator.com/item?id=50691466) |
+| 2026-11-29 | Sunday | 6 | 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail | 447 | 442 | Technology | [link](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail) · [HN](https://news.ycombinator.com/item?id=50686093) |
+| 2026-11-29 | Sunday | 7 | If you want failover to work well, use it often | 428 | 114 | Technology | [link](https://bencane.com/posts/2026-11-25-failover-often/) · [HN](https://news.ycombinator.com/item?id=50689816) |
+| 2026-11-29 | Sunday | 8 | Claude and I found a dwarf planet candidate | 385 | 151 | Technology | [link](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) · [HN](https://news.ycombinator.com/item?id=50693649) |
+| 2026-11-29 | Sunday | 9 | Your family should have a shared two-factor authentication code | 380 | 133 | Technology | [link](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) · [HN](https://news.ycombinator.com/item?id=50687538) |
+| 2026-11-29 | Sunday | 10 | Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege | 340 | 92 | Technology | [link](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) · [HN](https://news.ycombinator.com/item?id=50689389) |
 | 2026-11-28 | Saturday | 1 | Audible removes download option for purchased audiobooks | 1346 | 500 | Technology | [link](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) · [HN](https://news.ycombinator.com/item?id=50676723) |
 | 2026-11-28 | Saturday | 2 | Farewell | 1114 | 430 | Technology | [link](https://github.com/p-e-w/heretic/issues/601) · [HN](https://news.ycombinator.com/item?id=50676672) |
 | 2026-11-28 | Saturday | 3 | Does Task Framing Change How Claude Code Works? A Preliminary Study | 968 | 383 | Technology | [link](https://xinyadu.github.io/blog/claude-code-sabotage.html) · [HN](https://news.ycombinator.com/item?id=50676390) |

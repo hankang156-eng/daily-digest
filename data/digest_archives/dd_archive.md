@@ -1,9 +1,52 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-11-29 · 11866 items*
+*Last updated: 2026-11-30 · 11909 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-11-29 | Why I can't sell you a €1 email inbox | HN | Technology | tech | 2026-11-29 | [link](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) |
+| 2026-11-29 | Google Antigravity ACP using "custom-agent" consumes 4x quota per token | HN | Technology | tech | 2026-11-29 | [link](https://github.com/google-antigravity/antigravity-cli/issues/1890) |
+| 2026-11-29 | Banned from Google? | HN | Technology | tech | 2026-11-29 | [link](https://bannedfromgoogle.com/) |
+| 2026-11-29 | Google account banned due to Gemini usage? | HN | Technology | tech | 2026-11-29 | [link](https://twitter.com/complex_maths/status/2126864616538165581) |
+| 2026-11-29 | Anthropic has made a major breakthrough in theoretical cryptanalysis | HN | Technology | tech | 2026-11-29 | [link](https://twitter.com/AndrewCurran_/status/2127127873802911864) |
+| 2026-11-29 | 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail | HN | Technology | tech | 2026-11-29 | [link](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail) |
+| 2026-11-29 | If you want failover to work well, use it often | HN | Technology | tech | 2026-11-29 | [link](https://bencane.com/posts/2026-11-25-failover-often/) |
+| 2026-11-29 | Claude and I found a dwarf planet candidate | HN | Technology | tech | 2026-11-29 | [link](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) |
+| 2026-11-29 | Your family should have a shared two-factor authentication code | HN | Technology | tech | 2026-11-29 | [link](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) |
+| 2026-11-29 | Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege | HN | Technology | tech | 2026-11-29 | [link](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) |
+| 2026-11-29 | Four federal cases trace $974M in Nvidia chips and servers to China | HN | Technology | tech | 2026-11-29 | [link](https://ailately.com/articles/chip-smuggling-route-to-china) |
+| 2026-11-29 | Post-quantum encryption adoption | HN | Technology | tech | 2026-11-29 | [link](https://radar.cloudflare.com/post-quantum) |
+| 2026-11-29 | MIT cryptography workshop had a panel on "Understanding the Anthropic results" | HN | Technology | tech | 2026-11-29 | [link](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) |
+| 2026-11-29 | Sudoku's Hidden Rule | HN | Technology | tech | 2026-11-29 | [link](https://cyrusjavan.com/posts/solving-with-uniqueness/) |
+| 2026-11-29 | Ozempic indirectly boosts fertility, causing surprise pregnancies | HN | Technology | tech | 2026-11-29 | [link](https://health.clevelandclinic.org/ozempic-babies) |
+| 2026-11-29 | Nearly 2B credentials exposed in a publicly accessible database | HN | Technology | tech | 2026-11-29 | [link](https://www.expressvpn.com/research/2billion-credentials-exposed) |
+| 2026-11-29 | Trump Family’s Ties to Nvidia Draw Questions and Criticism | NYT · Politics | Politics | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html) |
+| 2026-11-29 | ‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics | NYT · Business | Business | news | 2026-11-29 | [link](https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html) |
+| 2026-11-29 | Why A.I. Is Pitting Schools Against Google | NYT · Technology | Technology | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html) |
+| 2026-11-29 | You May Not Know It, but You Are Financing the A.I. Boom | NYT · Opinion | Opinion | opinion | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-costs.html) |
+| 2026-11-29 | Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long. | NYT · Business | Business | news | 2026-11-26 | [link](https://www.nytimes.com/2026/11/25/us/politics/trump-nvidia-stock-market.html) |
+| 2026-11-29 | Stocks Rally at End of a Week of Wild Swings | NYT · Business | Business | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html) |
+| 2026-11-29 | How to Live Calmly, Despite Stock Market Whiplash | NYT · Business | Business | news | 2026-11-27 | [link](https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html) |
+| 2026-11-29 | What Taiwan Can Teach America About Building a Chip Industry | NYT · Business | Business | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html) |
+| 2026-11-29 | Senate Passes Major Permitting Bill to Speed Up Energy Projects | NYT · Energy & Environment | Energy & Environment | news | 2026-11-20 | [link](https://www.nytimes.com/2026/11/19/climate/senate-passes-baaja-permitting-bill-energy.html) |
+| 2026-11-29 | Permitting Bill Would Charge Data Centers Billions for Power | NYT · Energy & Environment | Energy & Environment | news | 2026-11-18 | [link](https://www.nytimes.com/2026/11/16/climate/permitting-bill-data-centers-electricity-rates.html) |
+| 2026-11-29 | Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress | NYT · Politics | Politics | news | 2026-11-26 | [link](https://www.nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html) |
+| 2026-11-29 | Anthropic’s Stock Debut Could Hurt Tech Start-Ups | NYT · Technology | Technology | news | 2026-11-25 | [link](https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html) |
+| 2026-11-29 | Trump’s Nvidia Push Shows Companies’ Importance in Global Economic War | NYT · Economy | Economy | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/24/business/economy/trump-nvidia-national-security-us-economics.html) |
+| 2026-11-29 | A.I. Is His Wingman | NYT · Technology | Technology | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html) |
+| 2026-11-29 | Planning Board to Hold Last-Minute Meeting to Consider Trump’s D.C. Construction | NYT · Politics | Politics | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html) |
+| 2026-11-29 | Don’t Buy the A.I. Bubble Talk. This Is How Markets Should Work. | NYT · Opinion | Opinion | opinion | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html) |
+| 2026-11-29 | With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board | NYT · Technology | Technology | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html) |
+| 2026-11-29 | Trump’s Extraordinary Nvidia Intervention Sidelines National Security Concerns | NYT · Technology | Technology | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-national-security.html) |
+| 2026-11-29 | California Cities Are Adding Extra Insurance Against El Niño | NYT · Energy & Environment | Energy & Environment | news | 2026-11-28 | [link](https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html) |
+| 2026-11-29 | Trump’s Own Stock Portfolio Likely Benefits From Nvidia’s Rise | NYT · Technology | Technology | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/23/technology/trump-nvidia-stock-purchases.html) |
+| 2026-11-29 | Telco Play launches standalone 5G network in Poland | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-11-29 | [link](https://www.datacenterdynamics.com/en/news/telco-play-launches-standalone-5g-network-in-poland/) |
+| 2026-11-29 | AI data center developer Lian plans $500m IPO in London, UK | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-11-29 | [link](https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/) |
+| 2026-11-29 | Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison | Simon Willison · Tech & Engineering | Technology | tech | 2026-11-29 | [link](https://simonwillison.net/2026/Nov/29/lennys-podcast/) |
+| 2026-11-29 | Finalist | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-11-29 | [link](https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026) |
+| 2026-11-29 | Ladybird Is Now in Alpha | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-11-29 | [link](https://ladybird.org/posts/alpha/) |
+| 2026-11-29 | sqlite-utils 4.2.2 | Simon Willison · Tech & Engineering | Technology | tech | 2026-11-29 | [link](https://simonwillison.net/2026/Nov/29/sqlite-utils/) |
+| 2026-11-29 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-11-28 | Audible removes download option for purchased audiobooks | HN | Technology | tech | 2026-11-28 | [link](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) |
 | 2026-11-28 | Farewell | HN | Technology | tech | 2026-11-28 | [link](https://github.com/p-e-w/heretic/issues/601) |
 | 2026-11-28 | Does Task Framing Change How Claude Code Works? A Preliminary Study | HN | Technology | tech | 2026-11-28 | [link](https://xinyadu.github.io/blog/claude-code-sabotage.html) |
