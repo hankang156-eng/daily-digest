@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-11-30 · 562 days · 5620 stories*
+*Last updated: 2026-12-01 · 563 days · 5630 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-11-30 | Monday | 1 | People report Claude sabotages any ML-related projects/tasks | 1071 | 362 | Technology | [link](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · [HN](https://news.ycombinator.com/item?id=50698797) |
+| 2026-11-30 | Monday | 2 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | 892 | 439 | Technology | [link](https://github.com/QuixiAI/nvdriver) · [HN](https://news.ycombinator.com/item?id=50698903) |
+| 2026-11-30 | Monday | 3 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | 691 | 226 | Technology | [link](https://news.ycombinator.com/item?id=50697631) · [HN](https://news.ycombinator.com/item?id=50697631) |
+| 2026-11-30 | Monday | 4 | Initial Assessment of Anthropic's Findings on Lattice Cryptography | 676 | 334 | Technology | [link](https://cirg.org/statements/1/) · [HN](https://news.ycombinator.com/item?id=50707834) |
+| 2026-11-30 | Monday | 5 | Cryptanalytic result from Anthropic: paper title leaked | 550 | 756 | Technology | [link](https://twitter.com/justalexoki/status/2127397764250456277) · [HN](https://news.ycombinator.com/item?id=50701252) |
+| 2026-11-30 | Monday | 6 | Philip Emanuel Weidmann has died | 521 | 230 | Technology | [link](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/) · [HN](https://news.ycombinator.com/item?id=50704546) |
+| 2026-11-30 | Monday | 7 | We Must Pace the Frontier, Part 2 | 513 | 1023 | Technology | [link](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [HN](https://news.ycombinator.com/item?id=50699609) |
+| 2026-11-30 | Monday | 8 | I built an LLM where Gemini 4 wrote the initial weights as code | 513 | 173 | Technology | [link](https://weights-as-code.pages.dev/) · [HN](https://news.ycombinator.com/item?id=50699217) |
+| 2026-11-30 | Monday | 9 | CrowdGPT – A Collaboratively Trained AI | 477 | 186 | Technology | [link](https://www.crowdgpt.net/) · [HN](https://news.ycombinator.com/item?id=50705136) |
+| 2026-11-30 | Monday | 10 | Roc version 0.1.0, eight years in the making | 468 | 129 | Technology | [link](https://rtfeldman.com/roc-0.1.0) · [HN](https://news.ycombinator.com/item?id=50698834) |
 | 2026-11-29 | Sunday | 1 | Why I can't sell you a €1 email inbox | 862 | 390 | Technology | [link](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) · [HN](https://news.ycombinator.com/item?id=50690685) |
 | 2026-11-29 | Sunday | 2 | Google Antigravity ACP using "custom-agent" consumes 4x quota per token | 633 | 309 | Technology | [link](https://github.com/google-antigravity/antigravity-cli/issues/1890) · [HN](https://news.ycombinator.com/item?id=50686688) |
 | 2026-11-29 | Sunday | 3 | Banned from Google? | 615 | 310 | Technology | [link](https://bannedfromgoogle.com/) · [HN](https://news.ycombinator.com/item?id=50693315) |

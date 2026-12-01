@@ -1,9 +1,56 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-11-30 · 11909 items*
+*Last updated: 2026-12-01 · 11956 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-11-30 | People report Claude sabotages any ML-related projects/tasks | HN | Technology | tech | 2026-11-30 | [link](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) |
+| 2026-11-30 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | HN | Technology | tech | 2026-11-30 | [link](https://github.com/QuixiAI/nvdriver) |
+| 2026-11-30 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | HN | Technology | tech | 2026-11-30 | [link](https://news.ycombinator.com/item?id=50697631) |
+| 2026-11-30 | Initial Assessment of Anthropic's Findings on Lattice Cryptography | HN | Technology | tech | 2026-11-30 | [link](https://cirg.org/statements/1/) |
+| 2026-11-30 | Cryptanalytic result from Anthropic: paper title leaked | HN | Technology | tech | 2026-11-30 | [link](https://twitter.com/justalexoki/status/2127397764250456277) |
+| 2026-11-30 | Philip Emanuel Weidmann has died | HN | Technology | tech | 2026-11-30 | [link](https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/) |
+| 2026-11-30 | We Must Pace the Frontier, Part 2 | HN | Technology | tech | 2026-11-30 | [link](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) |
+| 2026-11-30 | I built an LLM where Gemini 4 wrote the initial weights as code | HN | Technology | tech | 2026-11-30 | [link](https://weights-as-code.pages.dev/) |
+| 2026-11-30 | CrowdGPT – A Collaboratively Trained AI | HN | Technology | tech | 2026-11-30 | [link](https://www.crowdgpt.net/) |
+| 2026-11-30 | Roc version 0.1.0, eight years in the making | HN | Technology | tech | 2026-11-30 | [link](https://rtfeldman.com/roc-0.1.0) |
+| 2026-11-30 | Best Buy Putting 4K UHD Discs Back on Store Shelves | HN | Technology | tech | 2026-11-30 | [link](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) |
+| 2026-11-30 | Uncovering Hidden TCP Throttling in the Linux Kernel | HN | Technology | tech | 2026-11-30 | [link](https://www.cdn77.com/blog/debugging-nginx-linux-contribution) |
+| 2026-11-30 | A 5090 has more transistors than existed on the planet in 1972 | HN | Technology | tech | 2026-11-30 | [link](https://piyh.github.io/transistor-history-vs-flagship-devices/) |
+| 2026-11-30 | Jensen Huang's Return Is a Disgrace to the Tech Industry | HN | Technology | tech | 2026-11-30 | [link](https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/) |
+| 2026-11-30 | A Visual Guide to Agent Harnesses | HN | Technology | tech | 2026-11-30 | [link](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) |
+| 2026-11-30 | Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system | HN | Technology | tech | 2026-11-30 | [link](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html) |
+| 2026-11-30 | ‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics | NYT · Business | Business | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html) |
+| 2026-11-30 | Trump Family’s Ties to Nvidia Draw Questions and Criticism | NYT · Politics | Politics | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html) |
+| 2026-11-30 | Jensen Huang in the Hot Seat | NYT · Business | Business | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html) |
+| 2026-11-30 | Democrats Are Quietly Rewriting Their Climate Agenda | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html) |
+| 2026-11-30 | Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels | NYT · Business | Business | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html) |
+| 2026-11-30 | Why A.I. Is Pitting Schools Against Google | NYT · Technology | Technology | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html) |
+| 2026-11-30 | Unions Put Health Care Atop Wish List for Democrats in Congress | NYT · Economy | Economy | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html) |
+| 2026-11-30 | You May Not Know It, but You Are Financing the A.I. Boom | NYT · Opinion | Opinion | opinion | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-costs.html) |
+| 2026-11-30 | Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose | NYT · Technology | Technology | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) |
+| 2026-11-30 | Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China | NYT · Politics | Politics | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html) |
+| 2026-11-30 | California Cities Are Adding Extra Insurance Against El Niño | NYT · Energy & Environment | Energy & Environment | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html) |
+| 2026-11-30 | What Taiwan Can Teach America About Building a Chip Industry | NYT · Business | Business | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html) |
+| 2026-11-30 | These Batteries Are Big. And They’re Revolutionizing America’s Power Supply. | NYT · Opinion | Opinion | opinion | 2026-11-30 | [link](https://www.nytimes.com/2026/11/26/opinion/electricity-batteries-commodity-economy.html) |
+| 2026-11-30 | DealBook Summit 2026: Groundbreakers Tell What Is On Their Minds | NYT · DealBook | DealBook | news | 2026-12-01 | [link](https://www.nytimes.com/2026/11/24/business/dealbook/dealbook-summit-groundbreakers.html) |
+| 2026-11-30 | Senate Passes Major Permitting Bill to Speed Up Energy Projects | NYT · Energy & Environment | Energy & Environment | news | 2026-11-20 | [link](https://www.nytimes.com/2026/11/19/climate/senate-passes-baaja-permitting-bill-energy.html) |
+| 2026-11-30 | America’s Power Is Eroding, One Bad Decision at a Time | NYT · Opinion | Opinion | opinion | 2026-11-30 | [link](https://www.nytimes.com/2026/11/28/opinion/trump-america-economic-power.html) |
+| 2026-11-30 | A.I. Is His Wingman | NYT · Technology | Technology | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html) |
+| 2026-11-30 | The Next Way to Talk to A.I. Might Be Not Talking at All | NYT · Technology | Technology | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html) |
+| 2026-11-30 | With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board | NYT · Technology | Technology | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html) |
+| 2026-11-30 | Anthropic’s Stock Debut Could Hurt Tech Start-Ups | NYT · Technology | Technology | news | 2026-11-25 | [link](https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html) |
+| 2026-11-30 | SNS Telecom & IT: Private 4G/5G networks hit 9,600 worldwide | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-11-30 | [link](https://www.datacenterdynamics.com/en/news/sns-telecom-it-private-4g5g-networks-hit-9600-worldwide/) |
+| 2026-11-30 | Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis | Troy Hunt · Security & Privacy | Security | tech | 2026-11-30 | [link](https://www.troyhunt.com/weekly-update-532/) |
+| 2026-11-30 | From servers to racks: how agentic AI is reshaping data centers | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-11-30 | [link](https://www.datacenterdynamics.com/en/opinions/from-servers-to-racks-how-agentic-ai-is-reshaping-data-centers/) |
+| 2026-11-30 | Why FERC Order 1920 demands a common language for transmission planning | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-11-30 | [link](https://www.utilitydive.com/spons/why-ferc-order-1920-demands-a-common-language-for-transmission-planning/874842/) |
+| 2026-11-30 | Why most MRO RFPs miss the point | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-11-30 | [link](https://www.utilitydive.com/spons/why-most-mro-rfps-miss-the-point/874859/) |
+| 2026-11-30 | What’s left of the federal government’s energy innovation staff | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-11-30 | [link](https://www.latitudemedia.com/news/whats-left-of-the-federal-governments-energy-innovation-staff/) |
+| 2026-11-30 | Can load growth be turned into an opportunity for all customers? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-11-30 | [link](https://www.latitudemedia.com/news/can-load-growth-be-turned-into-an-opportunity-for-all-customers/) |
+| 2026-11-30 | Week Progress | Simon Willison · Tech & Engineering | Technology | tech | 2026-11-30 | [link](https://simonwillison.net/2026/Nov/30/week-progress/) |
+| 2026-11-30 | A Closer Look at Claude’s Mac ‘Apps’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-11-30 | [link](https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/) |
+| 2026-11-30 | Concert Review: in the dark PULSE under Cutty Sark ★★★★★ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-11-30 | [link](https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/) |
+| 2026-11-30 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-11-29 | Why I can't sell you a €1 email inbox | HN | Technology | tech | 2026-11-29 | [link](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) |
 | 2026-11-29 | Google Antigravity ACP using "custom-agent" consumes 4x quota per token | HN | Technology | tech | 2026-11-29 | [link](https://github.com/google-antigravity/antigravity-cli/issues/1890) |
 | 2026-11-29 | Banned from Google? | HN | Technology | tech | 2026-11-29 | [link](https://bannedfromgoogle.com/) |
