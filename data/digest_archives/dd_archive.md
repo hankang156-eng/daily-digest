@@ -1,9 +1,57 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-01 · 11956 items*
+*Last updated: 2026-12-02 · 12004 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-01 | Warren Buffett has died | HN | Technology | tech | 2026-12-01 | [link](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) |
+| 2026-12-01 | Amazon Ergo: A fast, cost-effective open-weights model | HN | Technology | tech | 2026-12-01 | [link](https://www.aboutamazon.com/amazon-ergo) |
+| 2026-12-01 | Advent of Code 2026 | HN | Technology | tech | 2026-12-01 | [link](https://adventofcode.com/2026) |
+| 2026-12-01 | Michael Caine has died | HN | Technology | tech | 2026-12-01 | [link](https://deadline.com/2026/12/michael-caine-dead-2-1237237066/) |
+| 2026-12-01 | Cryptopocalypse | HN | Technology | tech | 2026-12-01 | [link](https://www.argmin.net/p/cryptopocalypse) |
+| 2026-12-01 | Ty 1.0: Fast Python type checker and language server | HN | Technology | tech | 2026-12-01 | [link](https://astral.sh/blog/ty-1.0) |
+| 2026-12-01 | Hetzner Inference API | HN | Technology | tech | 2026-12-01 | [link](https://www.hetzner.com/ai/inference-api/) |
+| 2026-12-01 | Bob's Company | HN | Technology | tech | 2026-12-01 | [link](https://lucumr.pocoo.org/2026/11/28/bob/) |
+| 2026-12-01 | Goals don't work. Rely on your values | HN | Technology | tech | 2026-12-01 | [link](https://adam.ci/train/goals-do-not-work/) |
+| 2026-12-01 | Anthropic suspended us in the busiest week of the year | HN | Technology | tech | 2026-12-01 | [link](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) |
+| 2026-12-01 | Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad | HN | Technology | tech | 2026-12-01 | [link](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/) |
+| 2026-12-01 | Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses | HN | Technology | tech | 2026-12-01 | [link](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) |
+| 2026-12-01 | Micromorts – visualizing your chances of dying doing everyday activities | HN | Technology | tech | 2026-12-01 | [link](https://hugo0.com/micromorts) |
+| 2026-12-01 | ATProto's private data protocol is now in beta | HN | Technology | tech | 2026-12-01 | [link](https://atproto.com/blog/the-spaces-public-beta-is-now-live) |
+| 2026-12-01 | Backblaze sending the names of files on B2 to an ad tracker again | HN | Technology | tech | 2026-12-01 | [link](https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b) |
+| 2026-12-01 | C++ needs to catch up | HN | Technology | tech | 2026-12-01 | [link](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast) |
+| 2026-12-01 | Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I. | NYT · Business | Business | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html) |
+| 2026-12-01 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-01 | Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors | NYT · Technology | Technology | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html) |
+| 2026-12-01 | Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair | NYT · Technology | Technology | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html) |
+| 2026-12-01 | Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No. | NYT · Energy & Environment | Energy & Environment | news | 2026-12-02 | [link](https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html) |
+| 2026-12-01 | Democrats Are Quietly Rewriting Their Climate Agenda | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html) |
+| 2026-12-01 | Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang | NYT · Technology | Technology | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html) |
+| 2026-12-01 | ‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics | NYT · Business | Business | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html) |
+| 2026-12-01 | Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar | NYT · Politics | Politics | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html) |
+| 2026-12-01 | Immigration Judge Says She Was Fired Over Photograph With Joan Baez | NYT · Politics | Politics | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/us/politics/immigration-judge-joan-baez-retaliation.html) |
+| 2026-12-01 | How Nvidia’s A.I. Chips Were Smuggled Into China | NYT · Business | Business | news | 2026-12-02 | [link](https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html) |
+| 2026-12-01 | Banks See Red Flags in U.S. Requests on Venezuela Money Transfers | NYT · Politics | Politics | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html) |
+| 2026-12-01 | Warren Buffett Wanted Most People Investing in Index Funds | NYT · Business | Business | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html) |
+| 2026-12-01 | A.I. Has a Terrorism Problem | NYT · Opinion | Opinion | opinion | 2026-12-02 | [link](https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html) |
+| 2026-12-01 | Jensen Huang’s Return Won’t Solve China’s A.I. Problems | NYT · Opinion | Opinion | opinion | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html) |
+| 2026-12-01 | Why A.I. Is Pitting Schools Against Google | NYT · Technology | Technology | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html) |
+| 2026-12-01 | Outrage Over Cuts in Food Stamps for Children | NYT · Opinion | Opinion | opinion | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/opinion/food-stamps-children-cuts.html) |
+| 2026-12-01 | You May Not Know It, but You Are Financing the A.I. Boom | NYT · Opinion | Opinion | opinion | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-costs.html) |
+| 2026-12-01 | The Next Way to Talk to A.I. Might Be Not Talking at All | NYT · Technology | Technology | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html) |
+| 2026-12-01 | OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion | NYT · Technology | Technology | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) |
+| 2026-12-01 | Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale deve | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-01 | [link](https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/) |
+| 2026-12-01 | Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-01 | [link](https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/) |
+| 2026-12-01 | SEIA ups 5-year US energy storage forecast amid industry tailwinds | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-01 | [link](https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/) |
+| 2026-12-01 | FirstEnergy Ohio defends rate hikes ahead of public hearings | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-01 | [link](https://www.utilitydive.com/news/firstenergy-ohio-defends-rate-hike-request-ahead-of-public-hearings/875985/) |
+| 2026-12-01 | House passes BAAJA permitting bill | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-01 | [link](https://www.latitudemedia.com/news/house-passes-baaja-permitting-bill/) |
+| 2026-12-01 | Are utilities ready for a cyberpocalypse? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-01 | [link](https://www.latitudemedia.com/news/open-circuit-are-utilities-ready-for-a-cyberpocalypse/) |
+| 2026-12-01 | ty 1.0 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-01 | [link](https://simonwillison.net/2026/Dec/1/ty/) |
+| 2026-12-01 | Warren Buffett Dies at 96 | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-01 | [link](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166) |
+| 2026-12-01 | Can Apple TV 4K + 4 HomePods Replace a Real Soundbar? | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-01 | [link](https://www.youtube.com/watch?v=2TFjTjwoOdc) |
+| 2026-12-01 | datasette 1.0a46 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-01 | [link](https://simonwillison.net/2026/Dec/1/datasette-2/) |
+| 2026-12-01 | Gadget Review: Meross MS700 and MS220 - paired with MSH450P ★⯪☆☆☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-01 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/) |
+| 2026-12-01 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-11-30 | People report Claude sabotages any ML-related projects/tasks | HN | Technology | tech | 2026-11-30 | [link](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) |
 | 2026-11-30 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | HN | Technology | tech | 2026-11-30 | [link](https://github.com/QuixiAI/nvdriver) |
 | 2026-11-30 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | HN | Technology | tech | 2026-11-30 | [link](https://news.ycombinator.com/item?id=50697631) |

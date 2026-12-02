@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-01 · 563 days · 5630 stories*
+*Last updated: 2026-12-02 · 564 days · 5640 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-01 | Tuesday | 1 | Warren Buffett has died | 1882 | 709 | Technology | [link](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) · [HN](https://news.ycombinator.com/item?id=50722317) |
+| 2026-12-01 | Tuesday | 2 | Amazon Ergo: A fast, cost-effective open-weights model | 1513 | 603 | Technology | [link](https://www.aboutamazon.com/amazon-ergo) · [HN](https://news.ycombinator.com/item?id=50718402) |
+| 2026-12-01 | Tuesday | 3 | Advent of Code 2026 | 752 | 6 | Technology | [link](https://adventofcode.com/2026) · [HN](https://news.ycombinator.com/item?id=50714945) |
+| 2026-12-01 | Tuesday | 4 | Michael Caine has died | 696 | 179 | Technology | [link](https://deadline.com/2026/12/michael-caine-dead-2-1237237066/) · [HN](https://news.ycombinator.com/item?id=50717648) |
+| 2026-12-01 | Tuesday | 5 | Cryptopocalypse | 631 | 330 | Technology | [link](https://www.argmin.net/p/cryptopocalypse) · [HN](https://news.ycombinator.com/item?id=50716305) |
+| 2026-12-01 | Tuesday | 6 | Ty 1.0: Fast Python type checker and language server | 605 | 138 | Technology | [link](https://astral.sh/blog/ty-1.0) · [HN](https://news.ycombinator.com/item?id=50717444) |
+| 2026-12-01 | Tuesday | 7 | Hetzner Inference API | 543 | 184 | Technology | [link](https://www.hetzner.com/ai/inference-api/) · [HN](https://news.ycombinator.com/item?id=50712416) |
+| 2026-12-01 | Tuesday | 8 | Bob's Company | 497 | 288 | Technology | [link](https://lucumr.pocoo.org/2026/11/28/bob/) · [HN](https://news.ycombinator.com/item?id=50712373) |
+| 2026-12-01 | Tuesday | 9 | Goals don't work. Rely on your values | 486 | 186 | Technology | [link](https://adam.ci/train/goals-do-not-work/) · [HN](https://news.ycombinator.com/item?id=50713342) |
+| 2026-12-01 | Tuesday | 10 | Anthropic suspended us in the busiest week of the year | 475 | 351 | Technology | [link](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) · [HN](https://news.ycombinator.com/item?id=50716345) |
 | 2026-11-30 | Monday | 1 | People report Claude sabotages any ML-related projects/tasks | 1071 | 362 | Technology | [link](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · [HN](https://news.ycombinator.com/item?id=50698797) |
 | 2026-11-30 | Monday | 2 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | 892 | 439 | Technology | [link](https://github.com/QuixiAI/nvdriver) · [HN](https://news.ycombinator.com/item?id=50698903) |
 | 2026-11-30 | Monday | 3 | Ask HN: Apple suspended my dev account 69 days ago and no human will respond | 691 | 226 | Technology | [link](https://news.ycombinator.com/item?id=50697631) · [HN](https://news.ycombinator.com/item?id=50697631) |
