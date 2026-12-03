@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-02 · 564 days · 5640 stories*
+*Last updated: 2026-12-03 · 565 days · 5650 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-02 | Wednesday | 1 | NSA advises immediate transition to post-quantum cryptography | 2314 | 1127 | Technology | [link](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) · [HN](https://news.ycombinator.com/item?id=50730738) |
+| 2026-12-02 | Wednesday | 2 | Don't Trust People Who Talk Like This | 1013 | 429 | Technology | [link](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this) · [HN](https://news.ycombinator.com/item?id=50728302) |
+| 2026-12-02 | Wednesday | 3 | What to Make of the NSA Advisory | 933 | 271 | Technology | [link](https://words.filippo.io/nsa-advisory/) · [HN](https://news.ycombinator.com/item?id=50734452) |
+| 2026-12-02 | Wednesday | 4 | Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth | 827 | 181 | Technology | [link](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · [HN](https://news.ycombinator.com/item?id=50736464) |
+| 2026-12-02 | Wednesday | 5 | Anthropic and OpenAI should release their secret internal models | 750 | 485 | Technology | [link](https://www.dwarkesh.com/p/no-internal-external-gap) · [HN](https://news.ycombinator.com/item?id=50735572) |
+| 2026-12-02 | Wednesday | 6 | CellGemma – Model built to help accelerate discovery of new cancer therapies | 574 | 113 | Technology | [link](https://deepmind.google/models/gemma/cellgemma/) · [HN](https://news.ycombinator.com/item?id=50726701) |
+| 2026-12-02 | Wednesday | 7 | The end of freelance web development | 520 | 441 | Technology | [link](https://marcarea.com/weblog/2026/11/04/ai-and-me) · [HN](https://news.ycombinator.com/item?id=50732864) |
+| 2026-12-02 | Wednesday | 8 | Objections to "AI" | 483 | 695 | Technology | [link](https://eugenrochko.com/robots) · [HN](https://news.ycombinator.com/item?id=50729515) |
+| 2026-12-02 | Wednesday | 9 | Nvidia partners with SpaceX to launch datacenters into space | 477 | 1309 | Technology | [link](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) · [HN](https://news.ycombinator.com/item?id=50730556) |
+| 2026-12-02 | Wednesday | 10 | The bitter lesson ate your AI factory | 386 | 286 | Technology | [link](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/) · [HN](https://news.ycombinator.com/item?id=50727922) |
 | 2026-12-01 | Tuesday | 1 | Warren Buffett has died | 1882 | 709 | Technology | [link](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) · [HN](https://news.ycombinator.com/item?id=50722317) |
 | 2026-12-01 | Tuesday | 2 | Amazon Ergo: A fast, cost-effective open-weights model | 1513 | 603 | Technology | [link](https://www.aboutamazon.com/amazon-ergo) · [HN](https://news.ycombinator.com/item?id=50718402) |
 | 2026-12-01 | Tuesday | 3 | Advent of Code 2026 | 752 | 6 | Technology | [link](https://adventofcode.com/2026) · [HN](https://news.ycombinator.com/item?id=50714945) |

@@ -1,9 +1,58 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-02 · 12004 items*
+*Last updated: 2026-12-03 · 12053 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-02 | NSA advises immediate transition to post-quantum cryptography | HN | Technology | tech | 2026-12-02 | [link](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) |
+| 2026-12-02 | Don't Trust People Who Talk Like This | HN | Technology | tech | 2026-12-02 | [link](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this) |
+| 2026-12-02 | What to Make of the NSA Advisory | HN | Technology | tech | 2026-12-02 | [link](https://words.filippo.io/nsa-advisory/) |
+| 2026-12-02 | Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth | HN | Technology | tech | 2026-12-02 | [link](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) |
+| 2026-12-02 | Anthropic and OpenAI should release their secret internal models | HN | Technology | tech | 2026-12-02 | [link](https://www.dwarkesh.com/p/no-internal-external-gap) |
+| 2026-12-02 | CellGemma – Model built to help accelerate discovery of new cancer therapies | HN | Technology | tech | 2026-12-02 | [link](https://deepmind.google/models/gemma/cellgemma/) |
+| 2026-12-02 | The end of freelance web development | HN | Technology | tech | 2026-12-02 | [link](https://marcarea.com/weblog/2026/11/04/ai-and-me) |
+| 2026-12-02 | Objections to "AI" | HN | Technology | tech | 2026-12-02 | [link](https://eugenrochko.com/robots) |
+| 2026-12-02 | Nvidia partners with SpaceX to launch datacenters into space | HN | Technology | tech | 2026-12-02 | [link](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) |
+| 2026-12-02 | The bitter lesson ate your AI factory | HN | Technology | tech | 2026-12-02 | [link](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/) |
+| 2026-12-02 | Joint statement on transition to post-quantum cryptography | HN | Technology | tech | 2026-12-02 | [link](https://openai.com/index/joint-statement-post-quantum-cryptography/) |
+| 2026-12-02 | Apple honors Warren Buffett on their homepage | HN | Technology | tech | 2026-12-02 | [link](https://www.apple.com) |
+| 2026-12-02 | OpenSSH Post-Quantum Cryptography | HN | Technology | tech | 2026-12-02 | [link](https://www.openssh.org/pq.html) |
+| 2026-12-02 | Zig gets improved float parser/formatter | HN | Technology | tech | 2026-12-02 | [link](https://codeberg.org/ziglang/zig/pulls/37793) |
+| 2026-12-02 | Laravel Go | HN | Technology | tech | 2026-12-02 | [link](https://github.com/laravel/go) |
+| 2026-12-02 | Amber Eye: a Slay the Spire engine approaching top-level play | HN | Technology | tech | 2026-12-02 | [link](https://8e9f.github.io/amber_eye/) |
+| 2026-12-02 | The Most Glaring Contradiction in Jensen Huang’s Interview With Congress | NYT · Economy | Economy | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html) |
+| 2026-12-02 | Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say | NYT · Technology | Technology | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html) |
+| 2026-12-02 | U.S. Manufacturing Show Signs of a Rebound Thanks to the A.I. Build-Out | NYT · U.S. | U.S. | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html) |
+| 2026-12-02 | Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I. | NYT · Business | Business | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html) |
+| 2026-12-02 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-02 | Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No. | NYT · Energy & Environment | Energy & Environment | news | 2026-12-02 | [link](https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html) |
+| 2026-12-02 | Why Washington Is Split Over Selling A.I. Chips to China | NYT · U.S. | U.S. | news | 2026-12-03 | [link](https://www.nytimes.com/video/us/100000011318935/why-washington-is-split-over-selling-ai-chips-to-china.html) |
+| 2026-12-02 | How Nvidia’s A.I. Chips Were Smuggled Into China | NYT · Business | Business | news | 2026-12-02 | [link](https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html) |
+| 2026-12-02 | Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang | NYT · Business | Business | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html) |
+| 2026-12-02 | U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds | NYT · Business | Business | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html) |
+| 2026-12-02 | Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter | NYT · Politics | Politics | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html) |
+| 2026-12-02 | Warren Buffett Wanted Most People Investing in Index Funds | NYT · Business | Business | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html) |
+| 2026-12-02 | A.I. Has a Terrorism Problem | NYT · Opinion | Opinion | opinion | 2026-12-02 | [link](https://www.nytimes.com/video/opinion/100000011320379/ai-has-a-terrorism-problem.html) |
+| 2026-12-02 | She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her. | NYT · Opinion | Opinion | opinion | 2026-12-02 | [link](https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html) |
+| 2026-12-02 | Jensen Huang’s Return Won’t Solve China’s A.I. Problems | NYT · Opinion | Opinion | opinion | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html) |
+| 2026-12-02 | Jensen Huang Just Proved Exactly Why He’s the Wrong Man for the Job | NYT · Opinion | Opinion | opinion | 2026-12-03 | [link](https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html) |
+| 2026-12-02 | Democrats Are Quietly Rewriting Their Climate Agenda | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html) |
+| 2026-12-02 | Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference | NYT · Technology | Technology | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html) |
+| 2026-12-02 | Why A.I. Is Pitting Schools Against Google | NYT · Technology | Technology | news | 2026-11-30 | [link](https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html) |
+| 2026-12-02 | OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion | NYT · Technology | Technology | news | 2026-12-02 | [link](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) |
+| 2026-12-02 | Worried About What AI Is Doing to Your Brain? Try These Two Course Corrections | MIT IDE · MIT Research & Insights | Research | research | 2026-12-02 | [link](https://ide.mit.edu/insights/worried-about-what-ai-is-doing-to-your-brain-try-these-two-course-corrections/) |
+| 2026-12-02 | Infleqtion to deploy neutral atom quantum computer at Nvidia’s Accelerated Quantum Research Center | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-02 | [link](https://www.datacenterdynamics.com/en/news/infleqtion-to-deploy-neutral-atom-quantum-computer-at-nvidias-accelerated-quantum-research-center/) |
+| 2026-12-02 | Millicom acquires Entel Peru for $1.7bn | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-02 | [link](https://www.datacenterdynamics.com/en/news/millicom-buys-entel-peru-for-1714-million-and-expands-tigo/) |
+| 2026-12-02 | What comes after SunZia? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-02 | [link](https://www.latitudemedia.com/news/what-comes-after-sunzia/) |
+| 2026-12-02 | Lawmakers Probe Data Security at ID Verification Firms | Krebs on Security · Security & Privacy | Security | tech | 2026-12-02 | [link](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/) |
+| 2026-12-02 | Ontario to stand up Canada’s ‘first multi-utility flexibility market’ | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-02 | [link](https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129/) |
+| 2026-12-02 | The venture studio building practical climate hardware | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-02 | [link](https://www.latitudemedia.com/news/green-blueprint-the-venture-studio-building-practical-climate-hardware/) |
+| 2026-12-02 | DC council passes sweeping energy, utility reform legislation | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-02 | [link](https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/) |
+| 2026-12-02 | Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committe | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-02 | [link](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee) |
+| 2026-12-02 | Christopher Nolan on Michael Caine | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-02 | [link](https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/) |
+| 2026-12-02 | Datasette Charts: Datasette Advent Day 2 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-02 | [link](https://simonwillison.net/2026/Dec/2/datasette-charts/) |
+| 2026-12-02 | datasette 1.0a47 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-02 | [link](https://simonwillison.net/2026/Dec/2/datasette/) |
+| 2026-12-02 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-01 | Warren Buffett has died | HN | Technology | tech | 2026-12-01 | [link](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) |
 | 2026-12-01 | Amazon Ergo: A fast, cost-effective open-weights model | HN | Technology | tech | 2026-12-01 | [link](https://www.aboutamazon.com/amazon-ergo) |
 | 2026-12-01 | Advent of Code 2026 | HN | Technology | tech | 2026-12-01 | [link](https://adventofcode.com/2026) |
