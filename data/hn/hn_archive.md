@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-03 · 565 days · 5650 stories*
+*Last updated: 2026-12-04 · 566 days · 5660 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-03 | Thursday | 1 | I wish we’d stop talking about how we’re going to cure cancer | 1271 | 806 | Technology | [link](https://www.science.org/content/blog-post/stop-it-just-stop-it) · [HN](https://news.ycombinator.com/item?id=50744748) |
+| 2026-12-03 | Thursday | 2 | Prelude 9B open European model | 904 | 232 | Technology | [link](https://openeurollm.eu/blog/prelude-announcement) · [HN](https://news.ycombinator.com/item?id=50749376) |
+| 2026-12-03 | Thursday | 3 | Rex is now available to everyone | 886 | 302 | Technology | [link](https://www.superlogical.com/updates/rex-available-to-everyone) · [HN](https://news.ycombinator.com/item?id=50749139) |
+| 2026-12-03 | Thursday | 4 | Cloudflare will be fully post-quantum in 2027 | 861 | 427 | Technology | [link](https://blog.cloudflare.com/project-quantum-leap/) · [HN](https://news.ycombinator.com/item?id=50744609) |
+| 2026-12-03 | Thursday | 5 | Qwen4-35B-A3B | 737 | 166 | Technology | [link](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [HN](https://news.ycombinator.com/item?id=50755448) |
+| 2026-12-03 | Thursday | 6 | How far behind are open-weight models? | 680 | 540 | Technology | [link](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) · [HN](https://news.ycombinator.com/item?id=50748168) |
+| 2026-12-03 | Thursday | 7 | I quit big tech to build with AI | 615 | 295 | Technology | [link](https://drawsolve.com/blog/building-with-ai) · [HN](https://news.ycombinator.com/item?id=50754860) |
+| 2026-12-03 | Thursday | 8 | A fictional, and simplified, account of an AI-enabled attack | 541 | 432 | Technology | [link](https://ai-killchain.airwars.org) · [HN](https://news.ycombinator.com/item?id=50742477) |
+| 2026-12-03 | Thursday | 9 | Bayer's 'Feed a Bee' campaign was used to fight bee protections | 525 | 184 | Technology | [link](https://www.grilled.media/feed-a-bee/) · [HN](https://news.ycombinator.com/item?id=50746447) |
+| 2026-12-03 | Thursday | 10 | MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model | 510 | 170 | Technology | [link](https://github.com/MiniMax-AI/MiniMax-M4) · [HN](https://news.ycombinator.com/item?id=50747624) |
 | 2026-12-02 | Wednesday | 1 | NSA advises immediate transition to post-quantum cryptography | 2314 | 1127 | Technology | [link](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) · [HN](https://news.ycombinator.com/item?id=50730738) |
 | 2026-12-02 | Wednesday | 2 | Don't Trust People Who Talk Like This | 1013 | 429 | Technology | [link](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this) · [HN](https://news.ycombinator.com/item?id=50728302) |
 | 2026-12-02 | Wednesday | 3 | What to Make of the NSA Advisory | 933 | 271 | Technology | [link](https://words.filippo.io/nsa-advisory/) · [HN](https://news.ycombinator.com/item?id=50734452) |

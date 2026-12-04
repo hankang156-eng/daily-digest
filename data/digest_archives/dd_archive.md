@@ -1,9 +1,57 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-03 · 12053 items*
+*Last updated: 2026-12-04 · 12101 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-03 | I wish we’d stop talking about how we’re going to cure cancer | HN | Technology | tech | 2026-12-03 | [link](https://www.science.org/content/blog-post/stop-it-just-stop-it) |
+| 2026-12-03 | Prelude 9B open European model | HN | Technology | tech | 2026-12-03 | [link](https://openeurollm.eu/blog/prelude-announcement) |
+| 2026-12-03 | Rex is now available to everyone | HN | Technology | tech | 2026-12-03 | [link](https://www.superlogical.com/updates/rex-available-to-everyone) |
+| 2026-12-03 | Cloudflare will be fully post-quantum in 2027 | HN | Technology | tech | 2026-12-03 | [link](https://blog.cloudflare.com/project-quantum-leap/) |
+| 2026-12-03 | Qwen4-35B-A3B | HN | Technology | tech | 2026-12-03 | [link](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| 2026-12-03 | How far behind are open-weight models? | HN | Technology | tech | 2026-12-03 | [link](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) |
+| 2026-12-03 | I quit big tech to build with AI | HN | Technology | tech | 2026-12-03 | [link](https://drawsolve.com/blog/building-with-ai) |
+| 2026-12-03 | A fictional, and simplified, account of an AI-enabled attack | HN | Technology | tech | 2026-12-03 | [link](https://ai-killchain.airwars.org) |
+| 2026-12-03 | Bayer's 'Feed a Bee' campaign was used to fight bee protections | HN | Technology | tech | 2026-12-03 | [link](https://www.grilled.media/feed-a-bee/) |
+| 2026-12-03 | MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model | HN | Technology | tech | 2026-12-03 | [link](https://github.com/MiniMax-AI/MiniMax-M4) |
+| 2026-12-03 | NixOS 26.11 | HN | Technology | tech | 2026-12-03 | [link](https://nixos.org/blog/announcements/2026/nixos-2611/) |
+| 2026-12-03 | Post-quantum key exchange in Tailscale v1.106 | HN | Technology | tech | 2026-12-03 | [link](https://tailscale.com/blog/pqc-key-exchange) |
+| 2026-12-03 | Laravel for COBOL | HN | Technology | tech | 2026-12-03 | [link](https://github.com/pihedy/laravel-cobol) |
+| 2026-12-03 | Workers' share of economic pie has slid to less than 50% | HN | Technology | tech | 2026-12-03 | [link](https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236) |
+| 2026-12-03 | Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 | HN | Technology | tech | 2026-12-03 | [link](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) |
+| 2026-12-03 | Adobe Acrobat Pro 2020 perpetual license no longer supported | HN | Technology | tech | 2026-12-03 | [link](https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778) |
+| 2026-12-03 | The Most Glaring Contradiction in Jensen Huang’s Interview With Congress | NYT · Economy | Economy | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html) |
+| 2026-12-03 | Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say | NYT · Technology | Technology | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html) |
+| 2026-12-03 | Are Tech Stocks a Bargain or Are They Heading for Trouble? | NYT · Business | Business | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html) |
+| 2026-12-03 | Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook | NYT · Technology | Technology | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) |
+| 2026-12-03 | Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption | NYT · Business | Business | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html) |
+| 2026-12-03 | Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term? | NYT · Technology | Technology | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html) |
+| 2026-12-03 | Scams, Lawsuits and Data Centers: The Man Married to Alice Huang | NYT · Business | Business | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html) |
+| 2026-12-03 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-03 | Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar | NYT · Energy & Environment | Energy & Environment | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html) |
+| 2026-12-03 | The Woman at the Center of the Nvidia Spy Saga | NYT · Technology | Technology | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html) |
+| 2026-12-03 | Do You Know What a Neocloud Is? Your Retirement Fund Might. | NYT · Opinion | Opinion | opinion | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html) |
+| 2026-12-03 | Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases | NYT · U.S. | U.S. | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html) |
+| 2026-12-03 | Jensen Huang’s New Jackets | NYT · Technology | Technology | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html) |
+| 2026-12-03 | Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns | NYT · Technology | Technology | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) |
+| 2026-12-03 | She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her. | NYT · Opinion | Opinion | opinion | 2026-12-03 | [link](https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html) |
+| 2026-12-03 | How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time | NYT · Technology | Technology | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html) |
+| 2026-12-03 | Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No. | NYT · Energy & Environment | Energy & Environment | news | 2026-12-02 | [link](https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html) |
+| 2026-12-03 | The Real Way A.I. Is Going to Ruin Our Lives | NYT · Opinion | Opinion | opinion | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html) |
+| 2026-12-03 | To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him | NYT · Opinion | Opinion | opinion | 2026-12-03 | [link](https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html) |
+| 2026-12-03 | Nvidia’s Future Is One of Unrelenting Scrutiny | NYT · Technology | Technology | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html) |
+| 2026-12-03 | Quoting Matthew Prince | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-03 | [link](https://simonwillison.net/2026/Dec/3/matthew-prince/) |
+| 2026-12-03 | Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-03 | [link](https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/) |
+| 2026-12-03 | Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – repor | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-03 | [link](https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/) |
+| 2026-12-03 | Designing the 1 MW AI Rack: Inside OCP Tech Day at Digital Infrastructure World 2027 | Open Compute Project · AI Infrastructure | Infrastructure | tech | 2026-12-03 | [link](https://www.opencompute.org/news/designing-the-1-mw-ai-rack-inside-ocp-tech-day-at-digital-infrastructure-world-2027/) |
+| 2026-12-03 | ISO-NE aims at market reforms that enable power plant investment | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-03 | [link](https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/) |
+| 2026-12-03 | AI’s looming impact on grid cybersecurity | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-03 | [link](https://www.latitudemedia.com/news/catalyst-ais-looming-impact-on-grid-cybersecurity/) |
+| 2026-12-03 | Not every planned data center is a reliable infrastructure investment: NextEra business manager | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-03 | [link](https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/) |
+| 2026-12-03 | Joint Statement on Transition to Post-Quantum Cryptography | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-03 | [link](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) |
+| 2026-12-03 | Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-03 | [link](https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers) |
+| 2026-12-03 | datasette-graphql 3.1a0 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-03 | [link](https://simonwillison.net/2026/Dec/3/datasette-graphql/) |
+| 2026-12-03 | The Internet of Letterboxes - ZG-102ZM review ★★★☆☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-03 | [link](https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/) |
+| 2026-12-03 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-02 | NSA advises immediate transition to post-quantum cryptography | HN | Technology | tech | 2026-12-02 | [link](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) |
 | 2026-12-02 | Don't Trust People Who Talk Like This | HN | Technology | tech | 2026-12-02 | [link](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this) |
 | 2026-12-02 | What to Make of the NSA Advisory | HN | Technology | tech | 2026-12-02 | [link](https://words.filippo.io/nsa-advisory/) |
