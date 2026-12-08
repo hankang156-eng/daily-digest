@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-04 · 566 days · 5660 stories*
+*Last updated: 2026-12-08 · 567 days · 5670 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-07 | Monday | 1 | Thank You HN: Six Years of Mathematics | 1074 | 125 | Technology | [link](https://news.ycombinator.com/item?id=50798828) · [HN](https://news.ycombinator.com/item?id=50798828) |
+| 2026-12-07 | Monday | 2 | Materia-UI: A Final Fantasy VII UI component library | 744 | 155 | Technology | [link](https://www.materia-ui.com/) · [HN](https://news.ycombinator.com/item?id=50795676) |
+| 2026-12-07 | Monday | 3 | Ask HN: Is learning a waste of time? | 739 | 637 | Technology | [link](https://news.ycombinator.com/item?id=50797973) · [HN](https://news.ycombinator.com/item?id=50797973) |
+| 2026-12-07 | Monday | 4 | Unprivileged users can hijack TCP ports on Linux kernels since 4.11 | 636 | 148 | Technology | [link](https://www.openwall.com/lists/oss-security/2026/12/07/3) · [HN](https://news.ycombinator.com/item?id=50800677) |
+| 2026-12-07 | Monday | 5 | So all software is free as in money now? | 588 | 454 | Technology | [link](https://matduggan.com/so-all-software-is-free-as-in-money-now/) · [HN](https://news.ycombinator.com/item?id=50792816) |
+| 2026-12-07 | Monday | 6 | They are vibecoding in the field | 577 | 316 | Technology | [link](https://fig.blue/posts/they-are-vibecoding-in-the-field/) · [HN](https://news.ycombinator.com/item?id=50797510) |
+| 2026-12-07 | Monday | 7 | No Internet, No Problem: LoRa for an Off-Grid Alpine Hut | 563 | 187 | Technology | [link](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) · [HN](https://news.ycombinator.com/item?id=50793627) |
+| 2026-12-07 | Monday | 8 | Ask HN: Were you notified by DoorDash about its 274M-account data breach? | 560 | 163 | Technology | [link](https://news.ycombinator.com/item?id=50795410) · [HN](https://news.ycombinator.com/item?id=50795410) |
+| 2026-12-07 | Monday | 9 | Critical Vulnerability Chain in TeamViewer Clients | 556 | 149 | Technology | [link](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) · [HN](https://news.ycombinator.com/item?id=50793983) |
+| 2026-12-07 | Monday | 10 | P-256, Workhorse Elliptic Curve, Dies at 29 | 460 | 164 | Technology | [link](https://www.int08h.com/post/p-256-obituary/) · [HN](https://news.ycombinator.com/item?id=50794739) |
 | 2026-12-03 | Thursday | 1 | I wish we’d stop talking about how we’re going to cure cancer | 1271 | 806 | Technology | [link](https://www.science.org/content/blog-post/stop-it-just-stop-it) · [HN](https://news.ycombinator.com/item?id=50744748) |
 | 2026-12-03 | Thursday | 2 | Prelude 9B open European model | 904 | 232 | Technology | [link](https://openeurollm.eu/blog/prelude-announcement) · [HN](https://news.ycombinator.com/item?id=50749376) |
 | 2026-12-03 | Thursday | 3 | Rex is now available to everyone | 886 | 302 | Technology | [link](https://www.superlogical.com/updates/rex-available-to-everyone) · [HN](https://news.ycombinator.com/item?id=50749139) |

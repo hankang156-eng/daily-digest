@@ -1,9 +1,57 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-04 · 12101 items*
+*Last updated: 2026-12-08 · 12149 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-07 | Thank You HN: Six Years of Mathematics | HN | Technology | tech | 2026-12-07 | [link](https://news.ycombinator.com/item?id=50798828) |
+| 2026-12-07 | Materia-UI: A Final Fantasy VII UI component library | HN | Technology | tech | 2026-12-07 | [link](https://www.materia-ui.com/) |
+| 2026-12-07 | Ask HN: Is learning a waste of time? | HN | Technology | tech | 2026-12-07 | [link](https://news.ycombinator.com/item?id=50797973) |
+| 2026-12-07 | Unprivileged users can hijack TCP ports on Linux kernels since 4.11 | HN | Technology | tech | 2026-12-07 | [link](https://www.openwall.com/lists/oss-security/2026/12/07/3) |
+| 2026-12-07 | So all software is free as in money now? | HN | Technology | tech | 2026-12-07 | [link](https://matduggan.com/so-all-software-is-free-as-in-money-now/) |
+| 2026-12-07 | They are vibecoding in the field | HN | Technology | tech | 2026-12-07 | [link](https://fig.blue/posts/they-are-vibecoding-in-the-field/) |
+| 2026-12-07 | No Internet, No Problem: LoRa for an Off-Grid Alpine Hut | HN | Technology | tech | 2026-12-07 | [link](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) |
+| 2026-12-07 | Ask HN: Were you notified by DoorDash about its 274M-account data breach? | HN | Technology | tech | 2026-12-07 | [link](https://news.ycombinator.com/item?id=50795410) |
+| 2026-12-07 | Critical Vulnerability Chain in TeamViewer Clients | HN | Technology | tech | 2026-12-07 | [link](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) |
+| 2026-12-07 | P-256, Workhorse Elliptic Curve, Dies at 29 | HN | Technology | tech | 2026-12-07 | [link](https://www.int08h.com/post/p-256-obituary/) |
+| 2026-12-07 | Small acts of kindness matter more than you think (2023) | HN | Technology | tech | 2026-12-07 | [link](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap) |
+| 2026-12-07 | Ask HN: Is AI "Skill" Irrelevant? | HN | Technology | tech | 2026-12-07 | [link](https://news.ycombinator.com/item?id=50796504) |
+| 2026-12-07 | Cohere Transcribe 2: Open-Weight Speech Recognition | HN | Technology | tech | 2026-12-07 | [link](https://cohere.com/blog/transcribe-2) |
+| 2026-12-07 | Show HN: I found a dead Microsoft URL on a $3 shirt and registered it | HN | Technology | tech | 2026-12-07 | [link](https://defyallchallenges.com/) |
+| 2026-12-07 | Tesla and SpaceX end talks over merger | HN | Technology | tech | 2026-12-07 | [link](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2) |
+| 2026-12-07 | Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures | HN | Technology | tech | 2026-12-07 | [link](https://twitter.com/__alpoge__/status/2130080183470411888) |
+| 2026-12-07 | Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America | NYT · Business | Business | news | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html) |
+| 2026-12-07 | As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace | NYT · Economy | Economy | news | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html) |
+| 2026-12-07 | Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls | NYT · Politics | Politics | news | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html) |
+| 2026-12-07 | How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) |
+| 2026-12-07 | The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html) |
+| 2026-12-07 | How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares | NYT · Economy | Economy | news | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html) |
+| 2026-12-07 | The Public Interrogation of Jensen Huang | NYT · Technology | Technology | news | 2026-12-07 | [link](https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html) |
+| 2026-12-07 | So Your Flight Got Canceled. Be Grateful. | NYT · Opinion | Opinion | opinion | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html) |
+| 2026-12-07 | The Secret Money Behind Trump’s D.C. Makeover | NYT · Business | Business | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html) |
+| 2026-12-07 | Gaming Out the Fates of SpaceX and Tesla | NYT · Business | Business | news | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html) |
+| 2026-12-07 | Meta Ends Confidentiality Agreements for Data Center Projects | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html) |
+| 2026-12-07 | Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading | NYT · Business | Business | news | 2026-12-07 | [link](https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html) |
+| 2026-12-07 | U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous | NYT · Technology | Technology | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html) |
+| 2026-12-07 | How Big Tech Can Thrive Under Regulations | NYT · Opinion | Opinion | opinion | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/opinion/big-tech-regulations-apple.html) |
+| 2026-12-07 | Nvidia Lays Out Internal Failures in Communications and Controls | NYT · Technology | Technology | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html) |
+| 2026-12-07 | Democrats Are Quietly Rewriting Their Climate Agenda | NYT · Energy & Environment | Energy & Environment | news | 2026-12-06 | [link](https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html) |
+| 2026-12-07 | Senate Passes Major Permitting Bill to Speed Up Energy Projects | NYT · Energy & Environment | Energy & Environment | news | 2026-11-20 | [link](https://www.nytimes.com/2026/11/19/climate/senate-passes-baaja-permitting-bill-energy.html) |
+| 2026-12-07 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-07 | Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say | NYT · Technology | Technology | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html) |
+| 2026-12-07 | Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html) |
+| 2026-12-07 | Building the intelligent data center | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-07 | [link](https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/) |
+| 2026-12-07 | Solidigm cancels planned $45bn memory chip fab in Marcy, New York | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-07 | [link](https://www.datacenterdynamics.com/en/news/solidigm-cancels-planned-45bn-memory-chip-fab-in-marcy-new-york/) |
+| 2026-12-07 | LLM UI Smells & How to Avoid Them | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-07 | [link](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) |
+| 2026-12-07 | PPL utilities disclose 19% cost increase for Kentucky gas-fired power project | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-07 | [link](https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540/) |
+| 2026-12-07 | How will the Nvidia investigations affect energy? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-07 | [link](https://www.latitudemedia.com/news/how-will-the-nvidia-investigations-affect-energy/) |
+| 2026-12-07 | Texas has a plan to commercialize advanced nuclear | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-07 | [link](https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/) |
+| 2026-12-07 | Can data center VPPs actually lower customer bills? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-07 | [link](https://www.latitudemedia.com/news/can-data-center-vpps-actually-lower-customer-bills/) |
+| 2026-12-07 | [Sponsor] Copilot Money | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-07 | [link](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING) |
+| 2026-12-07 | The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent  | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-07 | [link](https://simonwillison.net/2026/Dec/7/llm/) |
+| 2026-12-07 | Tesla and SpaceX End Merger Talks, for Now | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60) |
+| 2026-12-07 | Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-07 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/) |
+| 2026-12-07 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-03 | I wish we’d stop talking about how we’re going to cure cancer | HN | Technology | tech | 2026-12-03 | [link](https://www.science.org/content/blog-post/stop-it-just-stop-it) |
 | 2026-12-03 | Prelude 9B open European model | HN | Technology | tech | 2026-12-03 | [link](https://openeurollm.eu/blog/prelude-announcement) |
 | 2026-12-03 | Rex is now available to everyone | HN | Technology | tech | 2026-12-03 | [link](https://www.superlogical.com/updates/rex-available-to-everyone) |
