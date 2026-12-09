@@ -1,9 +1,58 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-08 · 12149 items*
+*Last updated: 2026-12-09 · 12198 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-08 | Tell HN: Ten years ago I asked HN for help | HN | Technology | tech | 2026-12-08 | [link](https://news.ycombinator.com/item?id=50805617) |
+| 2026-12-08 | Nano Banana 3 | HN | Technology | tech | 2026-12-08 | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) |
+| 2026-12-08 | Ask HN: I'm burned out | HN | Technology | tech | 2026-12-08 | [link](https://news.ycombinator.com/item?id=50808749) |
+| 2026-12-08 | The EU is sneaking Chat Control through the backdoor | HN | Technology | tech | 2026-12-08 | [link](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance) |
+| 2026-12-08 | On Donald Knuth’s lecture “Claude and The Art of Computer Programming” | HN | Technology | tech | 2026-12-08 | [link](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) |
+| 2026-12-08 | Security Update Regarding HashiCorp CI Systems | HN | Technology | tech | 2026-12-08 | [link](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) |
+| 2026-12-08 | Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations | HN | Technology | tech | 2026-12-08 | [link](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) |
+| 2026-12-08 | State of AI, 2026 | HN | Technology | tech | 2026-12-08 | [link](https://openrouter.ai/state-of-ai/2026) |
+| 2026-12-08 | Vega | HN | Technology | tech | 2026-12-08 | [link](https://www.nianticspatial.com/blog/vega) |
+| 2026-12-08 | Local LLM development is here? | HN | Technology | tech | 2026-12-08 | [link](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) |
+| 2026-12-08 | Anneal – Formal verification for Rust programs in Lean 4 | HN | Technology | tech | 2026-12-08 | [link](https://github.com/google/anneal) |
+| 2026-12-08 | Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad | HN | Technology | tech | 2026-12-08 | [link](https://web.eecs.umich.edu/~paulgrub/essay.html) |
+| 2026-12-08 | After the Lead Detonation in Iowa | HN | Technology | tech | 2026-12-08 | [link](https://www.science.org/content/blog-post/after-lead-detonation-iowa) |
+| 2026-12-08 | Record number of downloads and donations for LibreOffice | HN | Technology | tech | 2026-12-08 | [link](https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/) |
+| 2026-12-08 | Frank Miller has died | HN | Technology | tech | 2026-12-08 | [link](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/) |
+| 2026-12-08 | 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down | HN | Technology | tech | 2026-12-08 | [link](https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en) |
+| 2026-12-08 | U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China | NYT · Business | Business | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html) |
+| 2026-12-08 | How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) |
+| 2026-12-08 | Nvidia Lays Out Internal Failures in Communications and Controls | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html) |
+| 2026-12-08 | Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America | NYT · Business | Business | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html) |
+| 2026-12-08 | U.S. Trade Deficit Spikes in October, Defying Trump’s Goals | NYT · Economy | Economy | news | 2026-12-09 | [link](https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html) |
+| 2026-12-08 | The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html) |
+| 2026-12-08 | As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace | NYT · Economy | Economy | news | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html) |
+| 2026-12-08 | JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal | NYT · Politics | Politics | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html) |
+| 2026-12-08 | The Secret Money Behind Trump’s D.C. Makeover | NYT · Business | Business | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html) |
+| 2026-12-08 | What Did Jensen Huang Know, and When? | NYT · Business | Business | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html) |
+| 2026-12-08 | Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case | NYT · Politics | Politics | news | 2026-12-09 | [link](https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html) |
+| 2026-12-08 | Meta Ends Confidentiality Agreements for Data Center Projects | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html) |
+| 2026-12-08 | Europe Forced Apple to Use Just One Charger, and the World Didn’t End | NYT · Opinion | Opinion | opinion | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/opinion/big-tech-regulations-apple.html) |
+| 2026-12-08 | The Public Interrogation of Jensen Huang | NYT · Technology | Technology | news | 2026-12-07 | [link](https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html) |
+| 2026-12-08 | U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous | NYT · Technology | Technology | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html) |
+| 2026-12-08 | Barack Obama’s Advice to the Incoming Democrats | NYT · Opinion | Opinion | opinion | 2026-12-09 | [link](https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html) |
+| 2026-12-08 | So Your Flight Got Canceled. Be Grateful. | NYT · Opinion | Opinion | opinion | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html) |
+| 2026-12-08 | Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html) |
+| 2026-12-08 | Break Glass Now. The A.I. Emergency Is Here. | NYT · Opinion | Opinion | opinion | 2026-12-09 | [link](https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html) |
+| 2026-12-08 | Senate Passes Major Permitting Bill to Speed Up Energy Projects | NYT · Energy & Environment | Energy & Environment | news | 2026-11-20 | [link](https://www.nytimes.com/2026/11/19/climate/senate-passes-baaja-permitting-bill-energy.html) |
+| 2026-12-08 | Quoting Anthropic | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-08 | [link](https://simonwillison.net/2026/Dec/8/anthropic/) |
+| 2026-12-08 | Sponsored: Why your liquid cooling investment needs dedicated power protection | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-08 | [link](https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection/) |
+| 2026-12-08 | Beacon Photonics emerges from stealth with $20m for scalable laser technology | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-08 | [link](https://www.datacenterdynamics.com/en/news/beacon-photonics-emerges-from-stealth-with-20m-raise-for-scalable-laser-technology/) |
+| 2026-12-08 | Finland Looks to Stake a Claim in Small Modular Reactors | IEEE Spectrum Energy · AI Infrastructure | Infrastructure | tech | 2026-12-08 | [link](https://spectrum.ieee.org/finland-small-modular-nuclear-reactors) |
+| 2026-12-08 | Carbon capture not financially viable without strict regulation, stakeholders say | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-08 | [link](https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/) |
+| 2026-12-08 | Enhanced geothermal is too risky to finance, but too important not to | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-08 | [link](https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/) |
+| 2026-12-08 | Was the permitting bill a start of a new political era? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-08 | [link](https://www.latitudemedia.com/news/open-circuit-was-the-permitting-bill-a-start-of-a-new-political-era/) |
+| 2026-12-08 | Weekly Update 533: The LifeStance Breach | Troy Hunt · Security & Privacy | Security | tech | 2026-12-08 | [link](https://www.troyhunt.com/weekly-update-533/) |
+| 2026-12-08 | Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO) |
+| 2026-12-08 | Earshot: speech to text that stays on your device | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-08 | [link](https://simonwillison.net/2026/Dec/8/earshot/) |
+| 2026-12-08 | More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-08 | [link](https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/) |
+| 2026-12-08 | Gig Review: BareNaked Ladies - Yuletide Ride London ★★★★⯪ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-08 | [link](https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/) |
+| 2026-12-08 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-07 | Thank You HN: Six Years of Mathematics | HN | Technology | tech | 2026-12-07 | [link](https://news.ycombinator.com/item?id=50798828) |
 | 2026-12-07 | Materia-UI: A Final Fantasy VII UI component library | HN | Technology | tech | 2026-12-07 | [link](https://www.materia-ui.com/) |
 | 2026-12-07 | Ask HN: Is learning a waste of time? | HN | Technology | tech | 2026-12-07 | [link](https://news.ycombinator.com/item?id=50797973) |

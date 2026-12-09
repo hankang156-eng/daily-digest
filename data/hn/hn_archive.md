@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-08 · 567 days · 5670 stories*
+*Last updated: 2026-12-09 · 568 days · 5680 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-08 | Tuesday | 1 | Tell HN: Ten years ago I asked HN for help | 1482 | 251 | Technology | [link](https://news.ycombinator.com/item?id=50805617) · [HN](https://news.ycombinator.com/item?id=50805617) |
+| 2026-12-08 | Tuesday | 2 | Nano Banana 3 | 1088 | 513 | Technology | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [HN](https://news.ycombinator.com/item?id=50810966) |
+| 2026-12-08 | Tuesday | 3 | Ask HN: I'm burned out | 909 | 498 | Technology | [link](https://news.ycombinator.com/item?id=50808749) · [HN](https://news.ycombinator.com/item?id=50808749) |
+| 2026-12-08 | Tuesday | 4 | The EU is sneaking Chat Control through the backdoor | 908 | 369 | Technology | [link](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance) · [HN](https://news.ycombinator.com/item?id=50810882) |
+| 2026-12-08 | Tuesday | 5 | On Donald Knuth’s lecture “Claude and The Art of Computer Programming” | 895 | 582 | Technology | [link](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · [HN](https://news.ycombinator.com/item?id=50809071) |
+| 2026-12-08 | Tuesday | 6 | Security Update Regarding HashiCorp CI Systems | 786 | 337 | Technology | [link](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) · [HN](https://news.ycombinator.com/item?id=50807594) |
+| 2026-12-08 | Tuesday | 7 | Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations | 565 | 299 | Technology | [link](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) · [HN](https://news.ycombinator.com/item?id=50812001) |
+| 2026-12-08 | Tuesday | 8 | State of AI, 2026 | 477 | 164 | Technology | [link](https://openrouter.ai/state-of-ai/2026) · [HN](https://news.ycombinator.com/item?id=50810899) |
+| 2026-12-08 | Tuesday | 9 | Vega | 421 | 97 | Technology | [link](https://www.nianticspatial.com/blog/vega) · [HN](https://news.ycombinator.com/item?id=50813095) |
+| 2026-12-08 | Tuesday | 10 | Local LLM development is here? | 385 | 339 | Technology | [link](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) · [HN](https://news.ycombinator.com/item?id=50806994) |
 | 2026-12-07 | Monday | 1 | Thank You HN: Six Years of Mathematics | 1074 | 125 | Technology | [link](https://news.ycombinator.com/item?id=50798828) · [HN](https://news.ycombinator.com/item?id=50798828) |
 | 2026-12-07 | Monday | 2 | Materia-UI: A Final Fantasy VII UI component library | 744 | 155 | Technology | [link](https://www.materia-ui.com/) · [HN](https://news.ycombinator.com/item?id=50795676) |
 | 2026-12-07 | Monday | 3 | Ask HN: Is learning a waste of time? | 739 | 637 | Technology | [link](https://news.ycombinator.com/item?id=50797973) · [HN](https://news.ycombinator.com/item?id=50797973) |
