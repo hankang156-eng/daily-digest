@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-09 · 568 days · 5680 stories*
+*Last updated: 2026-12-10 · 569 days · 5690 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-09 | Wednesday | 1 | The internet needs new locks. Don't let NSA pick them | 1112 | 430 | Technology | [link](https://soghoian.net/blog/internet-needs-new-locks/) · [HN](https://news.ycombinator.com/item?id=50826306) |
+| 2026-12-09 | Wednesday | 2 | Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say | 999 | 545 | Technology | [link](https://twitter.com/i/trending/2130681329087906197) · [HN](https://news.ycombinator.com/item?id=50826766) |
+| 2026-12-09 | Wednesday | 3 | Why are we taking AI executives seriously? | 803 | 746 | Technology | [link](https://news.ycombinator.com/item?id=50822944) · [HN](https://news.ycombinator.com/item?id=50822944) |
+| 2026-12-09 | Wednesday | 4 | After Oakland installed classroom air purifiers, kids missed less school | 615 | 296 | Technology | [link](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) · [HN](https://news.ycombinator.com/item?id=50828982) |
+| 2026-12-09 | Wednesday | 5 | LibreOffice downloads and donations surge as Europe grows wary of US tech | 585 | 228 | Technology | [link](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394) · [HN](https://news.ycombinator.com/item?id=50827884) |
+| 2026-12-09 | Wednesday | 6 | Theta – A foundation model trained on neural network weights directly | 556 | 180 | Technology | [link](https://weightspacelabs.ai/theta/) · [HN](https://news.ycombinator.com/item?id=50823377) |
+| 2026-12-09 | Wednesday | 7 | Solitaire shows ads on Windows 11, charges $19.99 a year to remove them | 528 | 369 | Technology | [link](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/) · [HN](https://news.ycombinator.com/item?id=50825765) |
+| 2026-12-09 | Wednesday | 8 | Kodak Revives Microfilm for Long-Term Records Preservation | 488 | 258 | Technology | [link](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) · [HN](https://news.ycombinator.com/item?id=50818663) |
+| 2026-12-09 | Wednesday | 9 | HashiCorp has identified unauthorized access to HCP Terraform | 468 | 162 | Technology | [link](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) · [HN](https://news.ycombinator.com/item?id=50825254) |
+| 2026-12-09 | Wednesday | 10 | Olo – A whole desktop for Linux, in the spirit of BeOS | 453 | 225 | Technology | [link](https://olo-desktop.com/) · [HN](https://news.ycombinator.com/item?id=50829167) |
 | 2026-12-08 | Tuesday | 1 | Tell HN: Ten years ago I asked HN for help | 1482 | 251 | Technology | [link](https://news.ycombinator.com/item?id=50805617) · [HN](https://news.ycombinator.com/item?id=50805617) |
 | 2026-12-08 | Tuesday | 2 | Nano Banana 3 | 1088 | 513 | Technology | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [HN](https://news.ycombinator.com/item?id=50810966) |
 | 2026-12-08 | Tuesday | 3 | Ask HN: I'm burned out | 909 | 498 | Technology | [link](https://news.ycombinator.com/item?id=50808749) · [HN](https://news.ycombinator.com/item?id=50808749) |

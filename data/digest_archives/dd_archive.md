@@ -1,9 +1,59 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-09 · 12198 items*
+*Last updated: 2026-12-10 · 12248 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-09 | The internet needs new locks. Don't let NSA pick them | HN | Technology | tech | 2026-12-09 | [link](https://soghoian.net/blog/internet-needs-new-locks/) |
+| 2026-12-09 | Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say | HN | Technology | tech | 2026-12-09 | [link](https://twitter.com/i/trending/2130681329087906197) |
+| 2026-12-09 | Why are we taking AI executives seriously? | HN | Technology | tech | 2026-12-09 | [link](https://news.ycombinator.com/item?id=50822944) |
+| 2026-12-09 | After Oakland installed classroom air purifiers, kids missed less school | HN | Technology | tech | 2026-12-09 | [link](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) |
+| 2026-12-09 | LibreOffice downloads and donations surge as Europe grows wary of US tech | HN | Technology | tech | 2026-12-09 | [link](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394) |
+| 2026-12-09 | Theta – A foundation model trained on neural network weights directly | HN | Technology | tech | 2026-12-09 | [link](https://weightspacelabs.ai/theta/) |
+| 2026-12-09 | Solitaire shows ads on Windows 11, charges $19.99 a year to remove them | HN | Technology | tech | 2026-12-09 | [link](https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/) |
+| 2026-12-09 | Kodak Revives Microfilm for Long-Term Records Preservation | HN | Technology | tech | 2026-12-09 | [link](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) |
+| 2026-12-09 | HashiCorp has identified unauthorized access to HCP Terraform | HN | Technology | tech | 2026-12-09 | [link](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) |
+| 2026-12-09 | Olo – A whole desktop for Linux, in the spirit of BeOS | HN | Technology | tech | 2026-12-09 | [link](https://olo-desktop.com/) |
+| 2026-12-09 | Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges | HN | Technology | tech | 2026-12-09 | [link](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) |
+| 2026-12-09 | Ask HN: What are the best resources/examples for writing well? | HN | Technology | tech | 2026-12-09 | [link](https://news.ycombinator.com/item?id=50820868) |
+| 2026-12-09 | A bill to provide for federal oversight of frontier AI [pdf] | HN | Technology | tech | 2026-12-09 | [link](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) |
+| 2026-12-09 | Run iOS 27 as an App on Android | HN | Technology | tech | 2026-12-09 | [link](https://github.com/tiann/iDroid) |
+| 2026-12-09 | Backblaze customer found a tracking pixel that sent user file names to LinkedIn | HN | Technology | tech | 2026-12-09 | [link](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/) |
+| 2026-12-09 | GPUI Has Its Own Repository | HN | Technology | tech | 2026-12-09 | [link](https://zed.dev/blog/gpui-own-repository) |
+| 2026-12-09 | Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout | NYT · Politics | Politics | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html) |
+| 2026-12-09 | U.S. Trade Deficit Spikes in October, Defying Trump’s Goals | NYT · Economy | Economy | news | 2026-12-09 | [link](https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html) |
+| 2026-12-09 | House Passes Bill Limiting Stock Trades Across the Government | NYT · Politics | Politics | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html) |
+| 2026-12-09 | Reading the Fed’s Projections Like a Pro. | NYT · Economy | Economy | news | 2026-12-09 | [link](https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro) |
+| 2026-12-09 | U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China | NYT · Business | Business | news | 2026-12-09 | [link](https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html) |
+| 2026-12-09 | How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) |
+| 2026-12-09 | Nvidia Lays Out Internal Failures in Communications and Controls | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html) |
+| 2026-12-09 | Barack Obama’s Advice to the Incoming Democrats | NYT · Opinion | Opinion | opinion | 2026-12-09 | [link](https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html) |
+| 2026-12-09 | Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America | NYT · Business | Business | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html) |
+| 2026-12-09 | What a Fed rate increase means for credit cards, mortgages and more. | NYT · Economy | Economy | news | 2026-12-09 | [link](https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html) |
+| 2026-12-09 | November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates | NYT · Economy | Economy | news | 2026-12-09 | [link](https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html) |
+| 2026-12-09 | Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html) |
+| 2026-12-09 | 5 Takeaways From Ezra Klein’s Interview With Barack Obama | NYT · Opinion | Opinion | opinion | 2026-12-09 | [link](https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama-takeaways.html) |
+| 2026-12-09 | Obama on Jensen Huang and the U.S.-China Race | NYT · Opinion | Opinion | opinion | 2026-12-09 | [link](https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html) |
+| 2026-12-09 | Newly Powerful, State Democrats Collide With Fresh Challenges | NYT · Politics | Politics | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html) |
+| 2026-12-09 | Obama on Musk, Altman and the Future of A.I. | NYT · Opinion | Opinion | opinion | 2026-12-09 | [link](https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html) |
+| 2026-12-09 | Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports | NYT · Politics | Politics | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html) |
+| 2026-12-09 | Nvidia Outlines New Risks to Its Business in Filing | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html) |
+| 2026-12-09 | Senate Passes Major Permitting Bill to Speed Up Energy Projects | NYT · Energy & Environment | Energy & Environment | news | 2026-11-20 | [link](https://www.nytimes.com/2026/11/19/climate/senate-passes-baaja-permitting-bill-energy.html) |
+| 2026-12-09 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-09 | CODE@MIT 2026: Five Takeaways on the Future of Digital Experimentation | MIT IDE · MIT Research & Insights | Research | research | 2026-12-09 | [link](https://ide.mit.edu/insights/codemit-2026-five-takeaways-on-the-future-of-digital-experimentation/) |
+| 2026-12-09 | Sponsored: NSA data destruction requirements for digital media and paper documents | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-09 | [link](https://www.datacenterdynamics.com/en/opinions/nsa-data-destruction-requirements-for-digital-media-and-paper-documents/) |
+| 2026-12-09 | Guide to APAC data center expansion | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-09 | [link](https://www.datacenterdynamics.com/en/whitepapers/guide-to-apac-data-center-expansion/) |
+| 2026-12-09 | dbshare.town publishes SQLite databases via AT Protocol and Bluesky | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-09 | [link](https://simonwillison.net/2026/Dec/9/dbshare-town/) |
+| 2026-12-09 | What 400,000 devices have taught us about getting data into VPPs | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-09 | [link](https://www.latitudemedia.com/news/what-400000-devices-have-taught-us-about-getting-data-into-vpps/) |
+| 2026-12-09 | New Data Center Demos an Energy-Saving Mode | IEEE Spectrum Energy · AI Infrastructure | Infrastructure | tech | 2026-12-09 | [link](https://spectrum.ieee.org/aurora-energy-flexible-data-center) |
+| 2026-12-09 | Frontier Forum: VPPs are entering a new era | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-09 | [link](https://www.latitudemedia.com/news/frontier-forum-vpps-are-entering-a-new-era/) |
+| 2026-12-09 | [Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-09 | [link](https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/) |
+| 2026-12-09 | Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-09 | [link](https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/) |
+| 2026-12-09 | datasette-llama-server 0.1a0 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-09 | [link](https://simonwillison.net/2026/Dec/9/datasette-llama-server/) |
+| 2026-12-09 | ★ Britches Resizing | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-09 | [link](https://daringfireball.net/2026/12/britches_resizing) |
+| 2026-12-09 | Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day | Krebs on Security · Security & Privacy | Security | tech | 2026-12-09 | [link](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/) |
+| 2026-12-09 | Simple Self-Sovereign OpenBadges (V2) | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-09 | [link](https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/) |
+| 2026-12-09 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-08 | Tell HN: Ten years ago I asked HN for help | HN | Technology | tech | 2026-12-08 | [link](https://news.ycombinator.com/item?id=50805617) |
 | 2026-12-08 | Nano Banana 3 | HN | Technology | tech | 2026-12-08 | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) |
 | 2026-12-08 | Ask HN: I'm burned out | HN | Technology | tech | 2026-12-08 | [link](https://news.ycombinator.com/item?id=50808749) |
