@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-10 · 569 days · 5690 stories*
+*Last updated: 2026-12-11 · 570 days · 5700 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-10 | Thursday | 1 | GitHub Sponsors took a $1k fee on a $1k donation | 3024 | 843 | Technology | [link](https://hyperknot.com/blog/github-sponsors-fee-bug/) · [HN](https://news.ycombinator.com/item?id=50837118) |
+| 2026-12-10 | Thursday | 2 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | 1155 | 705 | Technology | [link](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) · [HN](https://news.ycombinator.com/item?id=50836021) |
+| 2026-12-10 | Thursday | 3 | New Danish social network Theta reaches 86k users in two days | 942 | 426 | Technology | [link](https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/) · [HN](https://news.ycombinator.com/item?id=50836606) |
+| 2026-12-10 | Thursday | 4 | Evangelion UI | 762 | 141 | Technology | [link](https://www.ff.bio/ui/evangelion) · [HN](https://news.ycombinator.com/item?id=50842081) |
+| 2026-12-10 | Thursday | 5 | Qwen-SVG | 726 | 103 | Technology | [link](https://github.com/QwenLM/Qwen-SVG) · [HN](https://news.ycombinator.com/item?id=50837516) |
+| 2026-12-10 | Thursday | 6 | Worst Car Rental Ever | 666 | 384 | Technology | [link](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html) · [HN](https://news.ycombinator.com/item?id=50843242) |
+| 2026-12-10 | Thursday | 7 | GitLab pushes a prompt injection to every instance | 648 | 344 | Technology | [link](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) · [HN](https://news.ycombinator.com/item?id=50843712) |
+| 2026-12-10 | Thursday | 8 | Attention really is all you need | 624 | 206 | Technology | [link](https://nickalexander.org/attention-really-is-all-you-need.html) · [HN](https://news.ycombinator.com/item?id=50843521) |
+| 2026-12-10 | Thursday | 9 | US govt and frontier AI labs plotting to kill off open-weight AI models? | 623 | 321 | Technology | [link](https://twitter.com/franzbruckhoff/status/2130839147124519241) · [HN](https://news.ycombinator.com/item?id=50847856) |
+| 2026-12-10 | Thursday | 10 | Private equity is making pet care worse, vets and owners say | 540 | 407 | Technology | [link](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) · [HN](https://news.ycombinator.com/item?id=50842022) |
 | 2026-12-09 | Wednesday | 1 | The internet needs new locks. Don't let NSA pick them | 1112 | 430 | Technology | [link](https://soghoian.net/blog/internet-needs-new-locks/) · [HN](https://news.ycombinator.com/item?id=50826306) |
 | 2026-12-09 | Wednesday | 2 | Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say | 999 | 545 | Technology | [link](https://twitter.com/i/trending/2130681329087906197) · [HN](https://news.ycombinator.com/item?id=50826766) |
 | 2026-12-09 | Wednesday | 3 | Why are we taking AI executives seriously? | 803 | 746 | Technology | [link](https://news.ycombinator.com/item?id=50822944) · [HN](https://news.ycombinator.com/item?id=50822944) |

@@ -1,9 +1,57 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-10 · 12248 items*
+*Last updated: 2026-12-11 · 12296 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-10 | GitHub Sponsors took a $1k fee on a $1k donation | HN | Technology | tech | 2026-12-10 | [link](https://hyperknot.com/blog/github-sponsors-fee-bug/) |
+| 2026-12-10 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | HN | Technology | tech | 2026-12-10 | [link](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) |
+| 2026-12-10 | New Danish social network Theta reaches 86k users in two days | HN | Technology | tech | 2026-12-10 | [link](https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/) |
+| 2026-12-10 | Evangelion UI | HN | Technology | tech | 2026-12-10 | [link](https://www.ff.bio/ui/evangelion) |
+| 2026-12-10 | Qwen-SVG | HN | Technology | tech | 2026-12-10 | [link](https://github.com/QwenLM/Qwen-SVG) |
+| 2026-12-10 | Worst Car Rental Ever | HN | Technology | tech | 2026-12-10 | [link](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html) |
+| 2026-12-10 | GitLab pushes a prompt injection to every instance | HN | Technology | tech | 2026-12-10 | [link](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) |
+| 2026-12-10 | Attention really is all you need | HN | Technology | tech | 2026-12-10 | [link](https://nickalexander.org/attention-really-is-all-you-need.html) |
+| 2026-12-10 | US govt and frontier AI labs plotting to kill off open-weight AI models? | HN | Technology | tech | 2026-12-10 | [link](https://twitter.com/franzbruckhoff/status/2130839147124519241) |
+| 2026-12-10 | Private equity is making pet care worse, vets and owners say | HN | Technology | tech | 2026-12-10 | [link](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) |
+| 2026-12-10 | Gemini Transcribe 1 | HN | Technology | tech | 2026-12-10 | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) |
+| 2026-12-10 | Bring back netbooks please | HN | Technology | tech | 2026-12-10 | [link](https://jetgirl.art/bring-back-netbooks-please/) |
+| 2026-12-10 | Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel | HN | Technology | tech | 2026-12-10 | [link](https://www.bbc.com/news/articles/cvj6lg1nk2p2o) |
+| 2026-12-10 | DeepSeek weighs $250B IPO valuation, filing by early February, sources say | HN | Technology | tech | 2026-12-10 | [link](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) |
+| 2026-12-10 | The vulnerability flood is 40 years of technical debt [pdf] | HN | Technology | tech | 2026-12-10 | [link](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf) |
+| 2026-12-10 | AlphaFold Kinome: Mapping the internal wiring of the cell | HN | Technology | tech | 2026-12-10 | [link](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) |
+| 2026-12-10 | Nvidia’s Stock Erases Gains Since Jensen Huang’s Return | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html) |
+| 2026-12-10 | Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout | NYT · Politics | Politics | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html) |
+| 2026-12-10 | U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China | NYT · Business | Business | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html) |
+| 2026-12-10 | Divided Fed Finalizes Looser Capital Rules for Banks | NYT · Economy | Economy | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html) |
+| 2026-12-10 | Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s | NYT · Business | Business | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html) |
+| 2026-12-10 | Stocks Sink on Inflation Fears and Sign of A.I. Slowdown | NYT · Business | Business | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html) |
+| 2026-12-10 | Fed Raises Rates as Officials Signal More Increases Ahead | NYT · Economy | Economy | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html) |
+| 2026-12-10 | A Hard Look at the Supreme Court | NYT · Opinion | Opinion | opinion | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html) |
+| 2026-12-10 | Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington | NYT · Politics | Politics | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html) |
+| 2026-12-10 | Can State Democrats Really Make American Life More Affordable? | NYT · Politics | Politics | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html) |
+| 2026-12-10 | Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) |
+| 2026-12-10 | How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) |
+| 2026-12-10 | Nvidia Lays Out Internal Failures in Communications and Controls | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html) |
+| 2026-12-10 | Obama on Jensen Huang and the U.S.-China Race | NYT · Opinion | Opinion | opinion | 2026-12-11 | [link](https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html) |
+| 2026-12-10 | Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings | NYT · Technology | Technology | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html) |
+| 2026-12-10 | Barack Obama’s Advice to the Incoming Democrats | NYT · Opinion | Opinion | opinion | 2026-12-09 | [link](https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html) |
+| 2026-12-10 | Trump and the Art of a Deal That Makes No Sense | NYT · Opinion | Opinion | opinion | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/opinion/trump-rare-earths-ai.html) |
+| 2026-12-10 | Chicago’s Finances Are a Mess. Taxpayers Could Pay the Price. | NYT · U.S. | U.S. | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/11/us/chicago-budget-credit-brandon-johnson.html) |
+| 2026-12-10 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-10 | The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html) |
+| 2026-12-10 | OpenAI’s energy disclosure is a mixed bag | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-10 | [link](https://www.latitudemedia.com/news/openais-energy-disclosure-is-a-mixed-bag/) |
+| 2026-12-10 | Nscale to develop data center project at North Sea Energy Park in Norway | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-10 | [link](https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway/) |
+| 2026-12-10 | EdgeConneX plans Finnish data center campus in Vaasa | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-10 | [link](https://www.datacenterdynamics.com/en/news/edgeconnex-plans-finnish-data-center-campus-in-vaasa/) |
+| 2026-12-10 | NYPA proposes 3.8 GW of new renewables projects, mostly storage | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-10 | [link](https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/) |
+| 2026-12-10 | Nuclear developers vying to build in New York outline risk mitigation strategies | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-10 | [link](https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/) |
+| 2026-12-10 | Energy’s copper crunch is here | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-10 | [link](https://www.latitudemedia.com/news/energys-copper-crunch-is-here/) |
+| 2026-12-10 | The Talk Show: ‘Make Oscar Sing’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-10 | [link](https://daringfireball.net/thetalkshow/2026/12/04/ep-459) |
+| 2026-12-10 | Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-10 | [link](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/) |
+| 2026-12-10 | Quoting Claude Model 4 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-10 | [link](https://simonwillison.net/2026/Dec/10/claude-model-4/) |
+| 2026-12-10 | uvx livereload is the easiest server for testing static HTML pages | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-10 | [link](https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/) |
+| 2026-12-10 | sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-10 | [link](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) |
+| 2026-12-10 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-09 | The internet needs new locks. Don't let NSA pick them | HN | Technology | tech | 2026-12-09 | [link](https://soghoian.net/blog/internet-needs-new-locks/) |
 | 2026-12-09 | Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say | HN | Technology | tech | 2026-12-09 | [link](https://twitter.com/i/trending/2130681329087906197) |
 | 2026-12-09 | Why are we taking AI executives seriously? | HN | Technology | tech | 2026-12-09 | [link](https://news.ycombinator.com/item?id=50822944) |
