@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-11 · 570 days · 5700 stories*
+*Last updated: 2026-12-12 · 571 days · 5710 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-11 | Friday | 1 | Dario Amodei wants to destroy open LLMs through the TRACE Act? | 1996 | 962 | Technology | [link](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · [HN](https://news.ycombinator.com/item?id=50852005) |
+| 2026-12-11 | Friday | 2 | GPT-6.3 Astra | 1477 | 800 | Technology | [link](https://openai.com/index/introducing-gpt-6-3-astra/) · [HN](https://news.ycombinator.com/item?id=50857431) |
+| 2026-12-11 | Friday | 3 | Is your son an open source AI hacker? | 1122 | 196 | Technology | [link](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · [HN](https://news.ycombinator.com/item?id=50848787) |
+| 2026-12-11 | Friday | 4 | OpenFace – A permanent archive for open-source AI models | 957 | 184 | Technology | [link](https://openface.co/) · [HN](https://news.ycombinator.com/item?id=50850418) |
+| 2026-12-11 | Friday | 5 | Stop the STOP CSAM Act | 784 | 252 | Technology | [link](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) · [HN](https://news.ycombinator.com/item?id=50854703) |
+| 2026-12-11 | Friday | 6 | MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead | 589 | 353 | Technology | [link](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/) · [HN](https://news.ycombinator.com/item?id=50856761) |
+| 2026-12-11 | Friday | 7 | Compromising Global Passport, Visa and Immigration Systems | 498 | 170 | Technology | [link](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) · [HN](https://news.ycombinator.com/item?id=50850084) |
+| 2026-12-11 | Friday | 8 | Claude suspected I was removing DRM from Kindle books I own and shut itself down | 456 | 315 | Technology | [link](https://twitter.com/jcenters/status/2131159012800626885) · [HN](https://news.ycombinator.com/item?id=50855390) |
+| 2026-12-11 | Friday | 9 | A Statement from Cryptography Researchers | 453 | 135 | Technology | [link](https://cryptography-letter.ai) · [HN](https://news.ycombinator.com/item?id=50852427) |
+| 2026-12-11 | Friday | 10 | Portable Markdown – A PDF Alternative | 424 | 189 | Technology | [link](https://portablemarkdown.com) · [HN](https://news.ycombinator.com/item?id=50859578) |
 | 2026-12-10 | Thursday | 1 | GitHub Sponsors took a $1k fee on a $1k donation | 3024 | 843 | Technology | [link](https://hyperknot.com/blog/github-sponsors-fee-bug/) · [HN](https://news.ycombinator.com/item?id=50837118) |
 | 2026-12-10 | Thursday | 2 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | 1155 | 705 | Technology | [link](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) · [HN](https://news.ycombinator.com/item?id=50836021) |
 | 2026-12-10 | Thursday | 3 | New Danish social network Theta reaches 86k users in two days | 942 | 426 | Technology | [link](https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/) · [HN](https://news.ycombinator.com/item?id=50836606) |

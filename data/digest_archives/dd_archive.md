@@ -1,9 +1,57 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-11 · 12296 items*
+*Last updated: 2026-12-12 · 12344 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-11 | Dario Amodei wants to destroy open LLMs through the TRACE Act? | HN | Technology | tech | 2026-12-11 | [link](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) |
+| 2026-12-11 | GPT-6.3 Astra | HN | Technology | tech | 2026-12-11 | [link](https://openai.com/index/introducing-gpt-6-3-astra/) |
+| 2026-12-11 | Is your son an open source AI hacker? | HN | Technology | tech | 2026-12-11 | [link](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) |
+| 2026-12-11 | OpenFace – A permanent archive for open-source AI models | HN | Technology | tech | 2026-12-11 | [link](https://openface.co/) |
+| 2026-12-11 | Stop the STOP CSAM Act | HN | Technology | tech | 2026-12-11 | [link](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) |
+| 2026-12-11 | MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead | HN | Technology | tech | 2026-12-11 | [link](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/) |
+| 2026-12-11 | Compromising Global Passport, Visa and Immigration Systems | HN | Technology | tech | 2026-12-11 | [link](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) |
+| 2026-12-11 | Claude suspected I was removing DRM from Kindle books I own and shut itself down | HN | Technology | tech | 2026-12-11 | [link](https://twitter.com/jcenters/status/2131159012800626885) |
+| 2026-12-11 | A Statement from Cryptography Researchers | HN | Technology | tech | 2026-12-11 | [link](https://cryptography-letter.ai) |
+| 2026-12-11 | Portable Markdown – A PDF Alternative | HN | Technology | tech | 2026-12-11 | [link](https://portablemarkdown.com) |
+| 2026-12-11 | GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task | HN | Technology | tech | 2026-12-11 | [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) |
+| 2026-12-11 | IBM banning communications about HashiCorp incident | HN | Technology | tech | 2026-12-11 | [link](https://twitter.com/GergelyOrosz/status/2131474363119800642) |
+| 2026-12-11 | Whoops We All Relied on Microsoft and Got Burned Again | HN | Technology | tech | 2026-12-11 | [link](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) |
+| 2026-12-11 | HashiCorp hasn't updated about the breach since 44 hours | HN | Technology | tech | 2026-12-11 | [link](https://twitter.com/GergelyOrosz/status/2131369752366821563) |
+| 2026-12-11 | Jank is being renamed to ClojureNative | HN | Technology | tech | 2026-12-11 | [link](https://jank-lang.org/blog/2026-12-11-clojurenative/) |
+| 2026-12-11 | UK police are using phone-extraction technology against activists | HN | Technology | tech | 2026-12-11 | [link](https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/) |
+| 2026-12-11 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-11 | Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’ | NYT · Business | Business | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html) |
+| 2026-12-11 | Barack Obama’s Advice to the Incoming Democrats | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-12 | [link](https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html) |
+| 2026-12-11 | Trump Expands Use of Political Appointees Across Federal Government | NYT · Politics | Politics | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html) |
+| 2026-12-11 | Nvidia’s Stock Erases Gains Since Jensen Huang’s Return | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html) |
+| 2026-12-11 | Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears | NYT · Politics | Politics | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html) |
+| 2026-12-11 | U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening | NYT · Business | Business | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html) |
+| 2026-12-11 | Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) |
+| 2026-12-11 | Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime | NYT · Technology | Technology | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html) |
+| 2026-12-11 | Obama on Jensen Huang and the U.S.-China Race | NYT · Opinion | Opinion | opinion | 2026-12-11 | [link](https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html) |
+| 2026-12-11 | Divided Fed Finalizes Looser Capital Rules for Banks | NYT · Economy | Economy | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html) |
+| 2026-12-11 | Stocks Sink on Inflation Fears and Sign of A.I. Slowdown | NYT · Business | Business | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html) |
+| 2026-12-11 | The Electrical Grid That Couldn’t Stay Current | NYT · Business | Business | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html) |
+| 2026-12-11 | Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings | NYT · Technology | Technology | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html) |
+| 2026-12-11 | How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) |
+| 2026-12-11 | A Hard Look at the Supreme Court | NYT · Opinion | Opinion | opinion | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html) |
+| 2026-12-11 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-11 | Supreme Court Will Review Trump’s U.S. Attorney Appointments | NYT · Politics | Politics | opinion | 2026-12-11 | [link](https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html) |
+| 2026-12-11 | The Chips at the Center of Everything | NYT · Technology | Technology | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html) |
+| 2026-12-11 | The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html) |
+| 2026-12-11 | Samsung powers Verizon toward 6G with vRAN deployment | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-11 | [link](https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/) |
+| 2026-12-11 | Sponsored: Rear-door heat exchangers explained: Cooling capacity, applications, and key consideratio | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-11 | [link](https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/) |
+| 2026-12-11 | Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model | Krebs on Security · Security & Privacy | Security | tech | 2026-12-11 | [link](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/) |
+| 2026-12-11 | A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom | IEEE Spectrum Energy · AI Infrastructure | Infrastructure | tech | 2026-12-11 | [link](https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria) |
+| 2026-12-11 | Is the transparency tide turning on tech’s energy use? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-11 | [link](https://www.latitudemedia.com/news/is-the-transparency-tide-turning-on-techs-energy-use/) |
+| 2026-12-11 | Most data centers planned in Texas ‘have no end-use customer under contract’ | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-11 | [link](https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/) |
+| 2026-12-11 | FERC to flex new transmission powers, but staffing could pose challenge | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-11 | [link](https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/) |
+| 2026-12-11 | Unpatched critical vulnerabilities in orjson | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-11 | [link](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) |
+| 2026-12-11 | GPT-6.3 Astra | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-11 | [link](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) |
+| 2026-12-11 | Simple Self-Sovereign OpenBadges (V3) | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-11 | [link](https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/) |
+| 2026-12-11 | ‘Rebuild What, Exactly?’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-11 | [link](https://samhenri.gold/blog/20261209-rebuild-what-exactly/) |
+| 2026-12-11 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-10 | GitHub Sponsors took a $1k fee on a $1k donation | HN | Technology | tech | 2026-12-10 | [link](https://hyperknot.com/blog/github-sponsors-fee-bug/) |
 | 2026-12-10 | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | HN | Technology | tech | 2026-12-10 | [link](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) |
 | 2026-12-10 | New Danish social network Theta reaches 86k users in two days | HN | Technology | tech | 2026-12-10 | [link](https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/) |
