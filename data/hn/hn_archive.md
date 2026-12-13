@@ -1,6 +1,6 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-12 · 572 days · 5720 stories*
+*Last updated: 2026-12-12 · 573 days · 5730 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
@@ -54,6 +54,16 @@
 | 2026-12-07 | Monday | 8 | Ask HN: Were you notified by DoorDash about its 274M-account data breach? | 560 | 163 | Technology | [link](https://news.ycombinator.com/item?id=50795410) · [HN](https://news.ycombinator.com/item?id=50795410) |
 | 2026-12-07 | Monday | 9 | Critical Vulnerability Chain in TeamViewer Clients | 556 | 149 | Technology | [link](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) · [HN](https://news.ycombinator.com/item?id=50793983) |
 | 2026-12-07 | Monday | 10 | P-256, Workhorse Elliptic Curve, Dies at 29 | 460 | 164 | Technology | [link](https://www.int08h.com/post/p-256-obituary/) · [HN](https://news.ycombinator.com/item?id=50794739) |
+| 2026-12-05 | Saturday | 1 | Your Attention Costs $100k | 1293 | 508 | Technology | [link](https://tornikeo.com/your-attention-costs-100k/) · [HN](https://news.ycombinator.com/item?id=50772169) |
+| 2026-12-05 | Saturday | 2 | Joint statement from Anthropic and OpenAI on recent advances in cryptography | 1261 | 837 | Technology | [link](https://www.anthropic.com/news/joint-statement-cryptography) · [HN](https://news.ycombinator.com/item?id=50775641) |
+| 2026-12-05 | Saturday | 3 | Google Play Integrity locks out alternative operating systems | 892 | 500 | Technology | [link](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) · [HN](https://news.ycombinator.com/item?id=50770970) |
+| 2026-12-05 | Saturday | 4 | California to require businesses to provide customers with human support | 724 | 434 | Technology | [link](https://calmatters.digitaldemocracy.org/bills/b-29278) · [HN](https://news.ycombinator.com/item?id=50771319) |
+| 2026-12-05 | Saturday | 5 | The bitter lesson for agent memory | 718 | 214 | Technology | [link](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · [HN](https://news.ycombinator.com/item?id=50779419) |
+| 2026-12-05 | Saturday | 6 | OpenSSH: "switch default key type generated to ECDSA NISTP384" | 636 | 345 | Technology | [link](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) · [HN](https://news.ycombinator.com/item?id=50772977) |
+| 2026-12-05 | Saturday | 7 | OpenBridge, a modern standard for industrial UIs | 538 | 128 | Technology | [link](https://www.openbridge.no) · [HN](https://news.ycombinator.com/item?id=50778049) |
+| 2026-12-05 | Saturday | 8 | Mistral Vibe: The coding agent for chonky codebases | 489 | 171 | Technology | [link](https://mistral.ai/products/vibe/) · [HN](https://news.ycombinator.com/item?id=50774578) |
+| 2026-12-05 | Saturday | 9 | The need for at least a third mobile OS option | 476 | 461 | Technology | [link](https://blog.ovalerio.net/archives/3359) · [HN](https://news.ycombinator.com/item?id=50776982) |
+| 2026-12-05 | Saturday | 10 | FreeHand | 446 | 203 | Technology | [link](https://microsoft.github.io/FreeHand/) · [HN](https://news.ycombinator.com/item?id=50770612) |
 | 2026-12-04 | Friday | 1 | Did AI rediscover a cryptographic attack NSA had known since 2015? | 1009 | 680 | Technology | [link](https://an.dywa.ng/ecc.html) · [HN](https://news.ycombinator.com/item?id=50762585) |
 | 2026-12-04 | Friday | 2 | My OpenAI Dot made a discovery without me asking | 818 | 440 | Technology | [link](https://echo.ls/dots-cwc/) · [HN](https://news.ycombinator.com/item?id=50768834) |
 | 2026-12-04 | Friday | 3 | Intellectual Debt After Generative AI | 750 | 500 | Technology | [link](https://www.noemamag.com/intellectual-debt-after-generative-ai/) · [HN](https://news.ycombinator.com/item?id=50757517) |

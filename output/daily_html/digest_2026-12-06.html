@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Digest — Sunday, December 6, 2026 — NYT Archive pending</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f6f6f0;
+  --paper: #fbf9f3;
+  --ink: #14130f;
+  --ink-soft: #2f2c26;
+  --mute: #6a6760;
+  --faint: #a09a8e;
+  --rule: rgba(20, 19, 15, 0.14);
+  --rule-soft: rgba(20, 19, 15, 0.07);
+  --accent: #8a1a1a;
+  --hover: #8a1a1a;
+  --font-body: 'Lora', 'Iowan Old Style', Georgia, serif;
+  --font-meta: 'DM Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --col: 700px;
+  --body-size: 13px;
+  --row-pad: 10px;
+}
+
+[data-theme="dark"] {
+  --bg: #111216;
+  --paper: #1a1b20;
+  --ink: #b5b5b5;
+  --ink-soft: #9e9e9e;
+  --mute: #7a7a7a;
+  --faint: #5a5a5a;
+  --rule: rgba(181, 181, 181, 0.20);
+  --rule-soft: rgba(181, 181, 181, 0.10);
+  --accent: #d68c8c;
+  --hover: #d68c8c;
+}
+
+[data-font="sans"] { --font-body: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; }
+
+* { box-sizing: border-box; }
+html { background: var(--bg); scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+[data-font="sans"] body { letter-spacing: -0.005em; line-height: 1.52; }
+::selection { background: var(--accent); color: var(--paper); }
+a { color: inherit; text-decoration: none; }
+
+/* Layout */
+.page { max-width: var(--col); margin: 0 auto; padding: 24px 24px 56px; }
+
+/* Toolbar */
+.toolbar {
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 10px 0; margin: 0 0 4px;
+  border-bottom: 1px solid var(--rule-soft);
+  font-family: var(--font-meta);
+  font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--mute);
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: saturate(140%) blur(8px);
+  -webkit-backdrop-filter: saturate(140%) blur(8px);
+}
+.toolbar a { color: var(--mute); transition: color 120ms ease; }
+.toolbar a:hover { color: var(--ink); }
+.toolbar a.archive { letter-spacing: 0.06em; }
+.controls { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.btn {
+  background: transparent; border: 1px solid var(--rule); color: var(--mute);
+  font: inherit; letter-spacing: inherit; text-transform: inherit;
+  padding: 4px 9px; cursor: pointer; border-radius: 2px;
+  transition: color 120ms ease, border-color 120ms ease, background-color 120ms ease;
+}
+.btn:hover { color: var(--ink); border-color: var(--ink-soft); }
+.btn[aria-pressed="true"] { color: var(--ink); border-color: var(--ink-soft); background: var(--paper); }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 2px; overflow: hidden; }
+.seg .btn { border: none; border-radius: 0; padding: 4px 9px; color: var(--mute); }
+.seg .btn + .btn { border-left: 1px solid var(--rule); }
+.seg .btn:hover { color: var(--ink); }
+.seg .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+/* Masthead */
+.masthead {
+  text-align: left; padding: 28px 0 18px;
+  border-bottom: 1px solid var(--rule); margin-bottom: 24px;
+}
+.masthead .kicker {
+  font-family: var(--font-meta); font-size: 10.5px;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--mute); margin-bottom: 8px;
+}
+.wordmark {
+  font-family: var(--font-body); font-weight: 600;
+  font-size: clamp(30px, 5vw, 40px); line-height: 1.05;
+  letter-spacing: -0.018em; margin: 0; color: var(--ink);
+}
+[data-font="sans"] .wordmark { font-weight: 600; letter-spacing: -0.028em; }
+.fetched {
+  font-family: var(--font-meta); font-size: 11px;
+  letter-spacing: 0.06em; color: var(--mute); margin-top: 10px;
+}
+
+/* Per-section accents */
+details.section#hn        { --accent: #b8501c; --hover: #b8501c; }
+details.section#nyt       { --accent: #4a4a48; --hover: #4a4a48; }
+details.section#research  { --accent: #2a6b66; --hover: #2a6b66; }
+details.section#blogs     { --accent: #4f6b3e; --hover: #4f6b3e; }
+details.section#linkedin  { --accent: #2a5a8a; --hover: #2a5a8a; }
+[data-theme="dark"] details.section#hn        { --accent: #e09b6b; --hover: #e09b6b; }
+[data-theme="dark"] details.section#nyt       { --accent: #9a958a; --hover: #9a958a; }
+[data-theme="dark"] details.section#research  { --accent: #7fb8b0; --hover: #7fb8b0; }
+[data-theme="dark"] details.section#blogs     { --accent: #a8c08c; --hover: #a8c08c; }
+[data-theme="dark"] details.section#linkedin  { --accent: #7ba6d4; --hover: #7ba6d4; }
+
+/* Section */
+.section { margin-top: 32px; scroll-margin-top: 60px; }
+.section:first-of-type { margin-top: 8px; }
+.section-head {
+  margin-bottom: 14px; padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 16px; cursor: pointer; list-style: none; user-select: none;
+  transition: color 120ms ease;
+}
+.section-head::-webkit-details-marker { display: none; }
+.section-head:hover h2 { color: var(--accent); }
+.section:not([open]) > .section-head { margin-bottom: 0; }
+.section-head h2 {
+  font-family: var(--font-body); font-weight: 500;
+  font-size: 22px; line-height: 1.15; margin: 0;
+  letter-spacing: -0.012em; transition: color 120ms ease; flex: 1;
+  text-decoration: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 1.5px; text-underline-offset: 6px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+[data-font="sans"] .section-head h2 { font-weight: 600; letter-spacing: -0.022em; }
+.section-head::after {
+  content: "▾"; font-family: var(--font-meta); font-size: 11px;
+  color: var(--accent); transition: transform 180ms ease;
+  display: inline-block; transform-origin: center;
+  flex-shrink: 0; margin-left: 12px; align-self: center;
+}
+.section:not([open]) > .section-head::after { transform: rotate(-90deg); }
+
+/* Subsection */
+.subsection { margin-top: 18px; }
+.subsection:first-of-type { margin-top: 6px; }
+.subhead {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 0 6px; cursor: pointer; list-style: none; user-select: none;
+  transition: color 120ms ease;
+}
+.subhead::-webkit-details-marker { display: none; }
+.subhead::before {
+  content: "▾"; font-size: 9px; color: var(--mute);
+  transition: transform 180ms ease;
+  display: inline-block; transform-origin: center; flex-shrink: 0;
+}
+.subsection:not([open]) > .subhead::before { transform: rotate(-90deg); }
+.subsection:not([open]) > .subhead { margin-bottom: 0; }
+.subhead:hover h3 { color: var(--ink); }
+.subhead::after {
+  content: ""; flex: 1; height: 1px; background: var(--rule-soft);
+}
+.subhead h3 {
+  font-family: var(--font-meta); font-size: 10.5px;
+  font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink-soft); margin: 0; transition: color 120ms ease;
+  text-decoration: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 1px; text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+/* Article */
+.article {
+  display: grid; grid-template-columns: 26px 1fr;
+  gap: 2px 12px; padding: var(--row-pad) 0 calc(var(--row-pad) + 1px);
+  border-bottom: 1px solid var(--rule-soft);
+}
+.article:last-child { border-bottom: none; }
+.article .num {
+  font-family: var(--font-meta); font-size: 11px;
+  color: var(--faint); font-feature-settings: "tnum";
+  padding-top: 4px; text-align: right;
+}
+.article .body { min-width: 0; }
+.article h4 {
+  margin: 0 0 4px; font-family: var(--font-body);
+  font-weight: 500; font-size: 20px; line-height: 1.25;
+  letter-spacing: -0.008em; text-wrap: pretty;
+}
+[data-font="sans"] .article h4 { font-weight: 600; letter-spacing: -0.015em; }
+.article h4 a {
+  background-image: linear-gradient(var(--ink), var(--ink));
+  background-repeat: no-repeat; background-position: 0 100%;
+  background-size: 0 1px;
+  transition: background-size 180ms ease, color 120ms ease;
+}
+.article h4 a:hover {
+  color: var(--hover);
+  background-image: linear-gradient(var(--hover), var(--hover));
+  background-size: 100% 1px;
+}
+
+/* Meta line — picks up the section accent */
+.meta {
+  font-family: var(--font-meta); font-size: 10px;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--accent);
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 0 6px; line-height: 1.4;
+}
+.meta .sep { color: var(--accent); opacity: 0.55; }
+.meta a { color: #ed702e; border-bottom: 1px solid transparent; padding-bottom: 1px; }
+.meta a:hover { color: #ff8a3c; border-color: currentColor; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.meta .cat { color: var(--accent); }
+.meta .reason {
+  width: 100%; color: var(--faint); font-style: italic;
+  text-transform: none; letter-spacing: 0;
+  font-size: 11px; font-family: var(--font-body); margin-top: 1px;
+}
+
+/* Article collapsibles */
+.article details { margin-top: 5px; }
+.article details summary {
+  list-style: none; cursor: pointer;
+  font-family: var(--font-meta); font-size: 10px;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--accent);
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 2px 0; transition: color 120ms ease; user-select: none;
+  text-decoration: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 1px; text-underline-offset: 3px;
+  text-decoration-color: currentColor;
+}
+.article details summary::-webkit-details-marker { display: none; }
+.article details summary:hover { color: var(--hover); }
+.article details summary::before {
+  content: "+"; display: inline-block; width: 9px;
+  text-align: center; color: var(--faint);
+  font-family: var(--font-meta);
+  transition: transform 150ms ease, color 120ms ease;
+}
+.article details[open] summary::before { content: "−"; color: var(--accent); }
+.article details[open] summary { color: var(--accent); }
+.article details .panel {
+  font-family: var(--font-body); font-size: 14px;
+  font-weight: 500; line-height: 1.25;
+  color: var(--panel-ink, var(--ink-soft));
+  margin: 5px 0 4px; text-wrap: pretty;
+}
+[data-theme="dark"] { --panel-ink: #b5b5b5; }
+.article details.abstract .panel { font-style: italic; color: var(--mute); }
+details.section#nyt .article details.abstract .panel { font-style: normal; }
+
+/* Side-by-side details (Abstract + Overview on NYT) */
+.details-row { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 4px; }
+.details-row details { margin-top: 0; }
+
+/* "More" chunk toggles (HN list): indent ONLY the button so expanded content is full-width */
+.more { margin: 6px 0 0 0; }
+.more > summary { display: inline-block; margin-left: 32px; padding: 4px 10px; border: 1px solid var(--rule); border-radius: 2px; color: var(--mute); cursor: pointer; font-size: 12px; letter-spacing: 0.04em; }
+.more > summary:hover { color: var(--ink); border-color: var(--ink-soft); }
+.more[open] > summary { margin-bottom: 6px; }
+
+/* Toolbar icon glyphs */
+.toolbar .ico { display: inline-block; min-width: 1em; text-align: center; }
+.toolbar .ico-serif { font-family: 'Lora', Georgia, serif; font-weight: 600; }
+.toolbar .ico-sans { font-family: 'Inter', -apple-system, sans-serif; font-weight: 600; }
+
+/* Small screens: icons-only toolbar, fit one line */
+@media (max-width: 560px) {
+  .page { padding: 16px 16px 40px; }
+  .masthead { padding: 20px 0 16px; margin-bottom: 22px; }
+  .article { grid-template-columns: 22px 1fr; gap: 2px 10px; }
+  .article h4 { font-size: 18px; }
+  .toolbar { font-size: 11px; flex-wrap: nowrap; gap: 6px; align-items: center; }
+  .toolbar .lbl { display: none; }
+  .toolbar .archive { padding: 2px 4px; }
+  .toolbar .btn { padding: 4px 6px; font-size: 12px; }
+  .toolbar .seg .btn { padding: 4px 7px; }
+  .controls { gap: 4px; flex-wrap: nowrap; }
+  .section-head { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
+
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 1px; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Reading marks. Feed the comprehension layer's sense of what already landed;
+   harvested via the toolbar's Save marks download. */
+.marks { display: flex; gap: 5px; margin: 4px 0 0; flex-wrap: wrap; }
+.marks .mk {
+  font-family: var(--font-meta); font-size: 10px; font-weight: 500;
+  letter-spacing: .04em; color: var(--mute);
+  background: none; border: 1px solid var(--rule-soft); border-radius: 999px;
+  padding: 1px 8px; cursor: pointer; line-height: 1.6;
+}
+.marks .mk:hover { color: var(--hover); border-color: var(--hover); }
+.marks .mk[aria-pressed="true"] {
+  color: var(--paper); background: var(--accent); border-color: var(--accent);
+}
+.article[data-marked="knew-this"], .thread[data-marked="knew-this"] { opacity: .55; }
+.article[data-marked="knew-this"]:hover, .thread[data-marked="knew-this"]:hover { opacity: 1; }
+@media (max-width: 640px) { .marks .mk { font-size: 11px; padding: 2px 9px; } }
+
+</style>
+</head>
+<body>
+<div class="page" data-digest-date="2026-12-06">
+  <div class="toolbar">
+    <a class="archive" href="../../digest_archive.html" title="Read past daily digests"><span class="ico" aria-hidden="true">←</span><span class="lbl"> Read past daily digests</span></a>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Font">
+        <button class="btn" data-tg="font" data-val="serif" aria-pressed="true" title="Serif"><span class="ico ico-serif" aria-hidden="true">A</span><span class="lbl"> Serif</span></button>
+        <button class="btn" data-tg="font" data-val="sans" aria-pressed="false" title="Sans"><span class="ico ico-sans" aria-hidden="true">A</span><span class="lbl"> Sans</span></button>
+      </div>
+      <div class="seg" role="group" aria-label="Theme">
+        <button class="btn" data-tg="theme" data-val="light" aria-pressed="true" title="Light"><span class="ico" aria-hidden="true">☀</span><span class="lbl"> Light</span></button>
+        <button class="btn" data-tg="theme" data-val="dark" aria-pressed="false" title="Dark"><span class="ico" aria-hidden="true">☾</span><span class="lbl"> Dark</span></button>
+      </div>
+      <button class="btn" id="expandAll" title="Expand all"><span class="ico" aria-hidden="true">▾</span><span class="lbl"> Expand all</span></button>
+      <button class="btn" id="collapseAll" title="Collapse all"><span class="ico" aria-hidden="true">▴</span><span class="lbl"> Collapse all</span></button>
+      <button class="btn" id="saveMarks" title="Download your reading marks so the next digest can use them"><span class="ico" aria-hidden="true">⇩</span><span class="lbl"> Save marks</span></button>
+      <a class="btn" href="../comprehension/comprehension_2026-12-06.html" title="What today's news means — the running threads"><span class="ico" aria-hidden="true">✦</span><span class="lbl"> What it means</span></a>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="kicker">Your Morning Read</div>
+    <h1 class="wordmark">Sunday, December 6, 2026 — NYT Archive pending</h1>
+    <div class="fetched">Fetched: Saturday, Dec 12, 2026 at 19:41</div>
+  </header>
+
+<details class="section" id="hn" open>
+  <summary class="section-head"><h2>Yesterday on Hacker News</h2></summary>
+<article class="article" data-item-key="https://tornikeo.com/your-attention-costs-100k">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://tornikeo.com/your-attention-costs-100k/" target="_blank">Your Attention Costs $100k</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50772169" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>639 words · 3 min read</span><span class="sep">·</span><span>1293 pts</span><span class="sep">·</span><span>508 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the revelation that a successful viral launch on X (formerly Twitter) now effectively requires a $100k–$200k investment in coordinated influencer marketing. Users debate whether this high barrier to entry acts as a legitimate &quot;proof of stake&quot; for serious businesses or if it merely filters out honest, bootstrapped entrepreneurs in favor of wellfunded, potentially deceptive &quot;slop.&quot;</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.anthropic.com/news/joint-statement-cryptography">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50775641" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>322 words · 2 min read</span><span class="sep">·</span><span>1261 pts</span><span class="sep">·</span><span>837 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">Anthropic and OpenAI have issued a joint statement claiming their AI models discovered significant vulnerabilities in current cryptographic standards, specifically hinting at weaknesses in elliptic curve cryptography (ECC). The Hacker News community is deeply divided, with many experts and practitioners expressing frustration over the lack of technical transparency, suspecting the announcement is driven by marketing hype or a desire for regulatory capture rather than genuine security guidance.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems" target="_blank">Google Play Integrity locks out alternative operating systems</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50770970" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>986 words · 5 min read</span><span class="sep">·</span><span>892 pts</span><span class="sep">·</span><span>500 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the increasing use of Google’s Play Integrity API, which allows apps—particularly banking, government, and automotive services—to verify the &quot;integrity&quot; of an Android device. This effectively locks out users of custom ROMs (like GrapheneOS), rooted devices, or older hardware, creating a &quot;digital leper&quot; scenario for power users. The thread debates whether this is a necessary security measure to protect vulnerable users from malware or a calculated move by a duopoly to cement control over the computing ecosystem.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://calmatters.digitaldemocracy.org/bills/b-29278">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://calmatters.digitaldemocracy.org/bills/b-29278" target="_blank">California to require businesses to provide customers with human support</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50771319" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>724 pts</span><span class="sep">·</span><span>434 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a new California law requiring large businesses to provide customers with access to human support. While many users express deep frustration with current automated support systems—often citing &quot;nightmare&quot; scenarios of being locked out of accounts with no recourse—there is significant debate over whether this legislation is an effective solution or a superficial fix that fails to address the root causes of poor customer service, such as market monopolies and corporate costcutting.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">
+  <div class="num">05</div>
+  <div class="body">
+    <h4><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank">The bitter lesson for agent memory</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50779419" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>3,652 words · 16 min read</span><span class="sep">·</span><span>718 pts</span><span class="sep">·</span><span>214 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the author&#x27;s thesis that complex, engineered &quot;memory&quot; systems for AI agents—such as semantic compaction, vector databases, and &quot;dreaming&quot;—are often inferior to simply searching raw, uncompressed event logs. The community largely validates this &quot;bitter lesson,&quot; sharing widespread frustration with current &quot;automemory&quot; features and proposing simpler, more transparent, and humancurated alternatives for managing agent context.</div></details>
+    
+  </div>
+</article>
+<details class="more"><summary>More</summary>
+<article class="article" data-item-key="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">
+  <div class="num">06</div>
+  <div class="body">
+    <h4><a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8" target="_blank">OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50772977" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>257 words · 2 min read</span><span class="sep">·</span><span>636 pts</span><span class="sep">·</span><span>345 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">OpenSSH has updated its default key generation to ECDSA NISTP384, signaling a broader industry shift away from 256bit elliptic curves. The discussion explores the motivations behind this change—driven by concerns over the security of smaller curves and NSA recommendations—while highlighting the significant operational burden of migrating infrastructure. A substantial portion of the thread also debates the existential implications of these cryptographic shifts for Bitcoin and expresses deepseated skepticism regarding NISTstandardized algorithms.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.openbridge.no">
+  <div class="num">07</div>
+  <div class="body">
+    <h4><a href="https://www.openbridge.no" target="_blank">OpenBridge, a modern standard for industrial UIs</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50778049" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>429 words · 2 min read</span><span class="sep">·</span><span>538 pts</span><span class="sep">·</span><span>128 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on &quot;OpenBridge,&quot; a design system intended for maritime industrial user interfaces. While proponents highlight the project&#x27;s serious research backing and alignment with maritime standards, a significant portion of the community—particularly those with experience in industrial design—critiques the UI for prioritizing modern web aesthetics over the highcontrast, safetycritical requirements of maritime and industrial environments.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://mistral.ai/products/vibe">
+  <div class="num">08</div>
+  <div class="body">
+    <h4><a href="https://mistral.ai/products/vibe/" target="_blank">Mistral Vibe: The coding agent for chonky codebases</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50774578" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>2,401 words · 11 min read</span><span class="sep">·</span><span>489 pts</span><span class="sep">·</span><span>171 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the release of Mistral&#x27;s &quot;Vibe,&quot; a coding agent and harness that replaces their previous &quot;Le Chat&quot; interface. While users generally find the models capable and costeffective for standard development tasks, the community is sharply divided over Mistral&#x27;s recent decision to restrict API credits to their own proprietary harness. The thread also features a recurring debate regarding the value of Mistral’s &quot;European&quot; branding versus the reality of its underlying infrastructure.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://blog.ovalerio.net/archives/3359">
+  <div class="num">09</div>
+  <div class="body">
+    <h4><a href="https://blog.ovalerio.net/archives/3359" target="_blank">The need for at least a third mobile OS option</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50776982" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>832 words · 4 min read</span><span class="sep">·</span><span>476 pts</span><span class="sep">·</span><span>461 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the feasibility of establishing a third mobile operating system to challenge the iOS/Android duopoly. While many contributors believe that technical barriers—such as driver support and app development—are becoming easier to overcome due to AI and opensource advancements, the consensus is that the &quot;app gap&quot; and the entrenched security requirements of modern banking and government services create a moat that is nearly impossible to cross without vertical integration or heavyhanded regulation.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://microsoft.github.io/FreeHand">
+  <div class="num">10</div>
+  <div class="body">
+    <h4><a href="https://microsoft.github.io/FreeHand/" target="_blank">FreeHand</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50770612" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>944 words · 5 min read</span><span class="sep">·</span><span>446 pts</span><span class="sep">·</span><span>203 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on Microsoft&#x27;s &quot;FreeHand,&quot; a minimalist AI agent harness that prioritizes giving models direct access to a Unix shell and memory over rigid, predefined toolsets. While some users appreciate the &quot;back to basics&quot; approach, the thread is heavily colored by skepticism regarding the project&#x27;s &quot;AIgenerated&quot; documentation style, concerns about security and sandboxing, and frustration over the name collision with the classic graphic design software.</div></details>
+    
+  </div>
+</article>
+<details class="more"><summary>More</summary>
+<article class="article" data-item-key="https://microsoft.ai/news/mai-transcribe-2-5">
+  <div class="num">11</div>
+  <div class="body">
+    <h4><a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank">MAI Transcribe 2.5: The new frontier of speech recognition</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50780836" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>19 words · 1 min read</span><span class="sep">·</span><span>428 pts</span><span class="sep">·</span><span>135 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the release of MAI Transcribe 2.5, with users debating its performance, utility, and the broader implications of using proprietary versus openweight speechtotext (STT) models. While many users praise the model&#x27;s speed, accuracy, and ability to handle mixedlanguage audio, a significant portion of the community expresses skepticism regarding its closedsource nature, privacy concerns, and the reliability of benchmarks.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.int08h.com/post/how-cooked-are-your-keys">
+  <div class="num">12</div>
+  <div class="body">
+    <h4><a href="https://www.int08h.com/post/how-cooked-are-your-keys/" target="_blank">Yes, P-256 is probably cooked</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50775795" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>1,502 words · 7 min read</span><span class="sep">·</span><span>412 pts</span><span class="sep">·</span><span>246 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the growing consensus that the P256 elliptic curve is effectively compromised, likely due to a &quot;littleb&quot; break—a mathematical breakthrough that reduces the security margin without completely shattering the algorithm. Users are debating the implications for global infrastructure (eSIMs, TLS, 2FA), the role of AI in accelerating cryptanalysis, and the urgency of transitioning to postquantum or more robust cryptographic standards.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals">
+  <div class="num">13</div>
+  <div class="body">
+    <h4><a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals" target="_blank">Anthropic is not living up to its ideals</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50777628" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>11,096 words · 49 min read</span><span class="sep">·</span><span>410 pts</span><span class="sep">·</span><span>294 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The Hacker News discussion reveals a profound sense of disillusionment with Anthropic, with many users arguing that the company has abandoned its stated safetyfirst ideals in favor of standard corporate profitseeking. Commenters largely view the company&#x27;s &quot;safety&quot; rhetoric as a marketing strategy or a mechanism for regulatory capture, leading to a wave of subscription cancellations and a broader rejection of the &quot;AI doomer&quot; philosophical framework.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://fragcoord.xyz/t/tf1bv2g5">
+  <div class="num">14</div>
+  <div class="body">
+    <h4><a href="https://fragcoord.xyz/t/tf1bv2g5" target="_blank">The 10 Levels of Shader Math</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50780575" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>397 pts</span><span class="sep">·</span><span>87 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the impact of AI on specialized technical skills, specifically shader programming. While some users fear that relying on AI to generate code will atrophy human expertise and innovation, others argue that the core craft will persist, or that AI can serve as a powerful tool for learning and debugging if used with a critical eye.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://toolbox.rss.here.now">
+  <div class="num">15</div>
+  <div class="body">
+    <h4><a href="https://toolbox.rss.here.now/" target="_blank">RSS Still Works</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50778105" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>24 words · 1 min read</span><span class="sep">·</span><span>365 pts</span><span class="sep">·</span><span>136 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The Hacker News community strongly advocates for RSS as a resilient, usercentric alternative to modern algorithmic feeds. The discussion highlights a vibrant &quot;DIY&quot; culture where users are building custom readers to escape &quot;cognitive noise&quot; and engagementbait, while simultaneously debating the technical tradeoffs between providing fulltext feeds versus encouraging clickthroughs to original websites.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond">
+  <div class="num">16</div>
+  <div class="body">
+    <h4><a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank">Gaia unveils two-billion-star map of our galaxy and beyond</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50780204" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>9 words · 1 min read</span><span class="sep">·</span><span>359 pts</span><span class="sep">·</span><span>130 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The release of the Gaia mission&#x27;s twobillionstar map sparked a wideranging discussion that quickly moved beyond the technical achievement of the data release. While users appreciated the scientific milestone, the conversation primarily focused on the feasibility of interstellar travel to newly discovered nearby black holes, the statistical likelihood of extraterrestrial life, and the practical challenges of mapping the galaxy from within.</div></details>
+    
+  </div>
+</article>
+</details>
+</details>
+</details>
+
+<details class="section" id="nyt" open>
+  <summary class="section-head"><h2>Today on The New York Times</h2></summary>
+<p class="empty-note" style="margin:8px 0 0;color:var(--mute);font-size:14px;line-height:1.5">The NYT Archive API has not yet indexed articles for 2026-12-06. NYT typically lags ~1–2 days in production; this snapshot is lagging further. Re-run this date later to populate this section.</p>
+</details>
+
+<details class="section" id="blogs" open>
+  <summary class="section-head"><h2>Blog Posts</h2></summary>
+<article class="article" data-item-key="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/" target="_blank">Quoting Joint statement from OpenAI and Anthropic</a></h4>
+    <div class="meta"><span class="src">Simon Willison</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>249 words · 2 min read</span><span class="sep">·</span><span>139.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">In this post, Simon Willison highlights a joint statement from OpenAI and Anthropic detailing how researchers from both labs independently discovered long-standing mathematical vulnerabilities in foundational internet cryptography while testing unreleased AI models. Although these weaknesses do not jeopardize NIST&#x27;s post-quantum standards or pose an immediate public threat, the findings underscore the emerging role of advanced AI in automated vulnerability research and reinforce the urgent necessity for governments and organizations to accelerate their transition to post-quantum cryptographic protocols.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://simonwillison.net/2026/Dec/5/datasette-agent">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></h4>
+    <div class="meta"><span class="src">Simon Willison</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>426 words · 2 min read</span><span class="sep">·</span><span>118.7</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">Datasette Agent is an innovative AI assistant designed to streamline data exploration and analysis within SQLite databases. This video demonstration showcases how the tool leverages large language models to interpret complex datasets, generate insights, and integrate seamlessly with Datasette Charts. By enabling users to interact with data through natural language—including adding contextual annotations to visualizations—the agent significantly lowers the barrier to entry for data analysis. It represents a powerful evolution in how developers and analysts can query, visualize, and explain information stored in SQLite.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/" target="_blank">OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement</a></h4>
+    <div class="meta"><span class="src">Daring Fireball</span><span class="sep">·</span><span class="cat">Strategy</span><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>15 words · 1 min read</span><span class="sep">·</span><span>105.5</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This Daring Fireball piece addresses OpenAI’s decision to retire the ChatGPT Classic app on January 30, 2027, forcing users to migrate to a unified application that integrates chat and work features. The author expresses significant dissatisfaction with this transition, arguing that the new interface fails to replicate the streamlined experience of the original. This commentary is important because it highlights the friction users face when software consolidation prioritizes feature expansion over the refined, focused utility that defined the classic version’s appeal.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/" target="_blank">Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆</a></h4>
+    <div class="meta"><span class="src">Shkspr.mobi</span><span class="sep">·</span><span class="cat">Strategy</span><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>430 words · 2 min read</span><span class="sep">·</span><span>91.6</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this review of Joel Morris’s Be Funny or Die, the author explores the mechanics of comedy through a highly analytical lens. Rather than serving as a practical guide for aspiring sitcom writers, the book functions as a deep dive into the chemical composition of humor, explaining how and why specific comedic structures succeed. It is a valuable resource for those interested in the theory and craft of comedy, offering a sophisticated look at the underlying principles that make humor resonate with audiences.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://x.com/Acyn/status/2128521225047790006">
+  <div class="num">05</div>
+  <div class="body">
+    <h4><a href="https://x.com/Acyn/status/2128521225047790006" target="_blank">Jensen Huang’s Week Before Congress Went Terribly</a></h4>
+    <div class="meta"><span class="src">Daring Fireball</span><span class="sep">·</span><span class="cat">Strategy</span><span class="sep">·</span><span>Sat, Dec 5</span><span class="sep">·</span><span>44 words · 1 min read</span><span class="sep">·</span><span>89.4</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This Daring Fireball entry highlights a 76-second clip from Nvidia CEO Jensen Huang’s testimony before the Senate Banking Committee. The excerpt features Senator Mark Warner questioning Huang regarding his personal and professional relationship with the President, specifically noting the President’s family and associates as significant investors in Nvidia. This interaction is critical for understanding the intersection of corporate leadership, high-stakes government oversight, and the potential conflicts of interest that arise when major technology executives maintain close ties with political figures in the current regulatory climate.</div></details>
+    
+  </div>
+</article>
+</details>
+
+<details class="section" id="linkedin" open>
+  <summary class="section-head"><h2>From the Network</h2></summary>
+<article class="article" data-item-key="https://www.linkedin.com/in/ramar/recent-activity/all">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.linkedin.com/in/ramar/recent-activity/all/" target="_blank">View Rama&#x27;s recent LinkedIn activity</a></h4>
+    <div class="meta"><span class="src">LinkedIn</span></div>
+    
+    
+  </div>
+</article>
+</details>
+
+</div>
+<script>
+(function () {
+  var root = document.documentElement;
+  function pressGroup(name, value) {
+    document.querySelectorAll('[data-tg="' + name + '"]').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.dataset.val === value ? 'true' : 'false');
+    });
+  }
+  function applyFont(v) {
+    root.setAttribute('data-font', v);
+    pressGroup('font', v);
+    try { localStorage.setItem('dd-font', v); } catch (e) {}
+  }
+  function applyTheme(v) {
+    root.setAttribute('data-theme', v);
+    pressGroup('theme', v);
+    try { localStorage.setItem('dd-theme', v); } catch (e) {}
+  }
+  document.querySelectorAll('[data-tg="font"]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyFont(btn.dataset.val); });
+  });
+  document.querySelectorAll('[data-tg="theme"]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyTheme(btn.dataset.val); });
+  });
+  var storedFont = null, storedTheme = null;
+  try { storedFont = localStorage.getItem('dd-font'); storedTheme = localStorage.getItem('dd-theme'); } catch (e) {}
+  applyFont(storedFont || 'serif');
+  var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(storedTheme || (prefersDark ? 'dark' : 'light'));
+  document.getElementById('expandAll').addEventListener('click', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = true; });
+  });
+  document.getElementById('collapseAll').addEventListener('click', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = false; });
+  });
+})();
+
+/* Reading marks. Stored in localStorage and exported as a one-click download
+   that the comprehension pass picks up from ~/Downloads. The export carries
+   every mark ever made, not just today's, so a skipped day loses nothing -
+   the harvest merge is idempotent. */
+(function () {
+  var KEY = 'dd-marks';
+  var page = document.querySelector('.page');
+  var digestDate = (page && page.dataset.digestDate) || '';
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
+  }
+  function save(marks) {
+    try { localStorage.setItem(KEY, JSON.stringify(marks)); } catch (e) {}
+  }
+  function paint(group, target, mark) {
+    if (mark) { target.dataset.marked = mark; } else { delete target.dataset.marked; }
+    group.querySelectorAll('.mk').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.dataset.mark === mark ? 'true' : 'false');
+    });
+  }
+
+  var marks = load();
+  /* One implementation serves both surfaces: the companion page marks threads,
+     the digest marks only the few items carrying a Context note. Both render a
+     .marks group with its own data-mark-key. */
+  document.querySelectorAll('.marks[data-mark-key]').forEach(function (group) {
+    var key = group.dataset.markKey;
+    var target = group.closest('.article, .thread') || group;
+    var current = marks[key] && marks[key].mark;
+    paint(group, target, current);
+    group.querySelectorAll('.mk').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var value = btn.dataset.mark;
+        var existing = marks[key] && marks[key].mark;
+        if (existing === value) {
+          delete marks[key];
+          value = null;
+        } else {
+          marks[key] = {
+            mark: value,
+            recorded_at: new Date().toISOString(),
+            digest_date: digestDate
+          };
+        }
+        save(marks);
+        paint(group, target, value);
+      });
+    });
+  });
+
+  var saveBtn = document.getElementById('saveMarks');
+  if (saveBtn) {
+    saveBtn.addEventListener('click', function () {
+      var payload = { schema_version: 1, exported_at: new Date().toISOString(), items: load() };
+      var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
+      link.href = url;
+      link.download = 'dd-marks-' + (digestDate || 'export') + '.json';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+    });
+  }
+})();
+
+</script>
+</body>
+</html>

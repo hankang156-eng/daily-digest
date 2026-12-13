@@ -1,6 +1,6 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-12 · 12365 items*
+*Last updated: 2026-12-12 · 12387 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
@@ -247,6 +247,28 @@
 | 2026-12-07 | Tesla and SpaceX End Merger Talks, for Now | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60) |
 | 2026-12-07 | Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-07 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/) |
 | 2026-12-07 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
+| 2026-12-05 | Your Attention Costs $100k | HN | Technology | tech | 2026-12-05 | [link](https://tornikeo.com/your-attention-costs-100k/) |
+| 2026-12-05 | Joint statement from Anthropic and OpenAI on recent advances in cryptography | HN | Technology | tech | 2026-12-05 | [link](https://www.anthropic.com/news/joint-statement-cryptography) |
+| 2026-12-05 | Google Play Integrity locks out alternative operating systems | HN | Technology | tech | 2026-12-05 | [link](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) |
+| 2026-12-05 | California to require businesses to provide customers with human support | HN | Technology | tech | 2026-12-05 | [link](https://calmatters.digitaldemocracy.org/bills/b-29278) |
+| 2026-12-05 | The bitter lesson for agent memory | HN | Technology | tech | 2026-12-05 | [link](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) |
+| 2026-12-05 | OpenSSH: "switch default key type generated to ECDSA NISTP384" | HN | Technology | tech | 2026-12-05 | [link](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) |
+| 2026-12-05 | OpenBridge, a modern standard for industrial UIs | HN | Technology | tech | 2026-12-05 | [link](https://www.openbridge.no) |
+| 2026-12-05 | Mistral Vibe: The coding agent for chonky codebases | HN | Technology | tech | 2026-12-05 | [link](https://mistral.ai/products/vibe/) |
+| 2026-12-05 | The need for at least a third mobile OS option | HN | Technology | tech | 2026-12-05 | [link](https://blog.ovalerio.net/archives/3359) |
+| 2026-12-05 | FreeHand | HN | Technology | tech | 2026-12-05 | [link](https://microsoft.github.io/FreeHand/) |
+| 2026-12-05 | MAI Transcribe 2.5: The new frontier of speech recognition | HN | Technology | tech | 2026-12-05 | [link](https://microsoft.ai/news/mai-transcribe-2-5/) |
+| 2026-12-05 | Yes, P-256 is probably cooked | HN | Technology | tech | 2026-12-05 | [link](https://www.int08h.com/post/how-cooked-are-your-keys/) |
+| 2026-12-05 | Anthropic is not living up to its ideals | HN | Technology | tech | 2026-12-05 | [link](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) |
+| 2026-12-05 | The 10 Levels of Shader Math | HN | Technology | tech | 2026-12-05 | [link](https://fragcoord.xyz/t/tf1bv2g5) |
+| 2026-12-05 | RSS Still Works | HN | Technology | tech | 2026-12-05 | [link](https://toolbox.rss.here.now/) |
+| 2026-12-05 | Gaia unveils two-billion-star map of our galaxy and beyond | HN | Technology | tech | 2026-12-05 | [link](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) |
+| 2026-12-05 | Quoting Joint statement from OpenAI and Anthropic | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-05 | [link](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) |
+| 2026-12-05 | Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-05 | [link](https://simonwillison.net/2026/Dec/5/datasette-agent/) |
+| 2026-12-05 | OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguel | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-05 | [link](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/) |
+| 2026-12-05 | Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-05 | [link](https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/) |
+| 2026-12-05 | Jensen Huang’s Week Before Congress Went Terribly | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-05 | [link](https://x.com/Acyn/status/2128521225047790006) |
+| 2026-12-05 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-04 | Did AI rediscover a cryptographic attack NSA had known since 2015? | HN | Technology | tech | 2026-12-04 | [link](https://an.dywa.ng/ecc.html) |
 | 2026-12-04 | My OpenAI Dot made a discovery without me asking | HN | Technology | tech | 2026-12-04 | [link](https://echo.ls/dots-cwc/) |
 | 2026-12-04 | Intellectual Debt After Generative AI | HN | Technology | tech | 2026-12-04 | [link](https://www.noemamag.com/intellectual-debt-after-generative-ai/) |
