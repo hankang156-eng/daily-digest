@@ -10,6 +10,7 @@ import json
 import logging
 import os
 import re
+import time
 from dataclasses import dataclass, field
 from difflib import SequenceMatcher
 from pathlib import Path
@@ -393,6 +394,95 @@ def _load_archive_month(year: int, month: int, api_key: str) -> list[dict[str, A
     return docs
 
 
+# Article Search stands in for a month whose Archive file NYT has not published yet
+# (it 403s with a Cloud Storage AccessDenied until then). Its docs share the Archive
+# schema, so archive_candidates scores them unchanged. 10 docs a page, 5 requests a
+# minute on the public tier: a 3-day window is ~25 pages, about five minutes.
+NYT_ARTICLE_SEARCH_URL = "https://api.nytimes.com/svc/search/v2/articlesearch.json"
+SEARCH_CACHE_DIR_NAME = "search"
+SEARCH_PAGE_SIZE = 10
+SEARCH_MAX_PAGES = 100  # the API refuses page > 100
+SEARCH_MIN_INTERVAL = 12.0
+SEARCH_429_BACKOFF = 60.0
+_last_search_call = 0.0
+
+
+def _throttle_search() -> None:
+    global _last_search_call
+    wait = SEARCH_MIN_INTERVAL - (time.monotonic() - _last_search_call)
+    if wait > 0:
+        time.sleep(wait)
+    _last_search_call = time.monotonic()
+
+
+def _search_page(day: dt.date, page: int, api_key: str) -> dict[str, Any]:
+    stamp = day.strftime("%Y%m%d")
+    params = {"begin_date": stamp, "end_date": stamp, "sort": "oldest", "page": page, "api-key": api_key}
+    for attempt in range(2):
+        _throttle_search()
+        response = requests.get(NYT_ARTICLE_SEARCH_URL, params=params, timeout=60)
+        if response.status_code == 429 and attempt == 0:
+            time.sleep(SEARCH_429_BACKOFF)
+            continue
+        response.raise_for_status()
+        return response.json().get("response") or {}
+    return {}
+
+
+def _search_day_docs(day: dt.date, api_key: str) -> list[dict[str, Any]] | None:
+    """Every Article Search doc published on `day`, or None if the search failed.
+
+    Days at least two days old are cached: the search index lags a little, and a
+    partial result is never written.
+    """
+    cache_path = ARCHIVE_CACHE_DIR / SEARCH_CACHE_DIR_NAME / f"{day.isoformat()}.json"
+    if cache_path.exists():
+        try:
+            return json.loads(cache_path.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    if not HAS_REQUESTS or not api_key:
+        return None
+    docs: list[dict[str, Any]] = []
+    try:
+        for page in range(SEARCH_MAX_PAGES):
+            body = _search_page(day, page, api_key)
+            batch = body.get("docs") or []
+            docs.extend(batch)
+            hits = int((body.get("metadata") or body.get("meta") or {}).get("hits") or 0)
+            if len(batch) < SEARCH_PAGE_SIZE or (page + 1) * SEARCH_PAGE_SIZE >= hits:
+                break
+    except Exception as exc:
+        message = re.sub(r"(api-key=)[^&\s'\"()]+", r"\1REDACTED", str(exc))
+        logging.warning("[Article Search] %s fetch failed: %s", day.isoformat(), message)
+        return None
+    if day <= dt.date.today() - dt.timedelta(days=2):
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        cache_path.write_text(json.dumps(docs), encoding="utf-8")
+    return docs
+
+
+def _window_docs(earliest: dt.date, news_date: dt.date, api_key: str) -> list[dict[str, Any]]:
+    """Archive docs covering [earliest, news_date], month by month.
+
+    A month whose Archive file is unavailable is filled day by day from Article
+    Search, so a backfill early in the current month still gets its NYT section.
+    """
+    days = [earliest + dt.timedelta(days=n) for n in range((news_date - earliest).days + 1)]
+    docs: list[dict[str, Any]] = []
+    for year, month in sorted({(d.year, d.month) for d in days}):
+        month_docs = _load_archive_month(year, month, api_key)
+        if month_docs is None:
+            month_days = [d for d in days if (d.year, d.month) == (year, month)]
+            print(f"NYT Archive {year:04d}-{month:02d} unavailable; using Article Search "
+                  f"for {month_days[0].isoformat()} .. {month_days[-1].isoformat()}")
+            month_docs = []
+            for day in month_days:
+                month_docs.extend(_search_day_docs(day, api_key) or [])
+        docs.extend(month_docs)
+    return docs
+
+
 def _archive_prominence(doc: dict[str, Any]) -> float:
     if (doc.get("print_section") or "").upper() != "A":
         return 0.0
@@ -413,12 +503,8 @@ ARCHIVE_WINDOW_DAYS = 2  # also include articles published up to this many days 
 
 
 def archive_candidates(news_date: dt.date, api_key: str, window_days: int = ARCHIVE_WINDOW_DAYS) -> list[Candidate]:
-    docs = _load_archive_month(news_date.year, news_date.month, api_key)
     earliest = news_date - dt.timedelta(days=window_days)
-    # If the window straddles a month boundary, also pull the prior month.
-    if earliest.month != news_date.month:
-        prev_docs = _load_archive_month(earliest.year, earliest.month, api_key) or []
-        docs = (docs or []) + prev_docs
+    docs = _window_docs(earliest, news_date, api_key)
     if not docs:
         return []
     out: list[Candidate] = []
