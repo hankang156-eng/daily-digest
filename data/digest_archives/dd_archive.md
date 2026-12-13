@@ -13,8 +13,8 @@
 | 2026-12-12 | Cat Petting Simulator | HN | Technology | tech | 2026-12-12 | [link](https://pet-the-cat.pages.dev/) |
 | 2026-12-12 | MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more | HN | Technology | tech | 2026-12-12 | [link](https://www.openwall.com/lists/oss-security/2026/12/12/5) |
 | 2026-12-12 | TableTop-Beamer: Atmospheric projection mapping for tabletop board games | HN | Technology | tech | 2026-12-12 | [link](https://github.com/McFredward/TableTop-Beamer) |
-| 2026-12-12 | Notes on the TRACE Act | HN | Technology | tech | 2026-12-12 | [link](https://neilmacintyre.com/posts/trace-act/) |
 | 2026-12-12 | Ask HN: What are you optimistic about? | HN | Technology | tech | 2026-12-12 | [link](https://news.ycombinator.com/item?id=50872798) |
+| 2026-12-12 | Notes on the TRACE Act | HN | Technology | tech | 2026-12-12 | [link](https://neilmacintyre.com/posts/trace-act/) |
 | 2026-12-12 | Critical security update in Home Assistant 2026.12.2 | HN | Technology | tech | 2026-12-12 | [link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) |
 | 2026-12-12 | Installing PWA just became way easier | HN | Technology | tech | 2026-12-12 | [link](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) |
 | 2026-12-12 | Seagate has sold out all of next years HDD supply, raising prices to test demand | HN | Technology | tech | 2026-12-12 | [link](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage) |
