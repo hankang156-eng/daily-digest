@@ -1,6 +1,6 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-12 · 12387 items*
+*Last updated: 2026-12-12 · 12406 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
@@ -285,9 +285,28 @@
 | 2026-12-04 | How I almost found the eMudhra d=4 Private Key | HN | Technology | tech | 2026-12-04 | [link](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) |
 | 2026-12-04 | Why aren't we working less? | HN | Technology | tech | 2026-12-04 | [link](https://teodordermendzhiev.com/writing/why-arent-we-working-less/) |
 | 2026-12-04 | How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 | HN | Technology | tech | 2026-12-04 | [link](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) |
+| 2026-12-04 | Scams, Lawsuits and Data Centers: The Man Married to Alice Huang | NYT · Business | Business | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html) |
+| 2026-12-04 | Mamdani Has an Expensive Agenda. A Shaky Economy Could Pose Obstacles. | NYT · U.S. | U.S. | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/nyregion/mamdani-nyc-budget-ai.html) |
+| 2026-12-04 | U.S.-China A.I. Race Creates a World of Nervous Spectators | NYT · U.S. | U.S. | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html) |
+| 2026-12-04 | Congress Isn’t Done With Jensen Huang | NYT · DealBook | DealBook | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html) |
+| 2026-12-04 | Are Tech Stocks a Bargain or Are They Heading for Trouble? | NYT · Business | Business | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html) |
+| 2026-12-04 | Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term? | NYT · Technology | Technology | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html) |
+| 2026-12-04 | Grand Theft Chips | NYT · Opinion | Opinion | opinion | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html) |
+| 2026-12-04 | The Fake A.I. Freakout We Fall for Every Time | NYT · Opinion | Opinion | opinion | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html) |
+| 2026-12-04 | King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait. | NYT · U.S. | U.S. | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html) |
+| 2026-12-04 | The Public Interrogation of Jensen Huang | NYT · U.S. | U.S. | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html) |
+| 2026-12-04 | Sympathy and Indignation in China After Huang’s Grilling in Congress | NYT · U.S. | U.S. | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html) |
+| 2026-12-04 | ‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St. | NYT · Business | Business | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html) |
+| 2026-12-04 | A Stinging Defeat Forces Green Groups to Rethink Their Playbook | NYT · Energy & Environment | Energy & Environment | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html) |
+| 2026-12-04 | Nvidia Lays Out Internal Failures in Communications and Controls | NYT · Technology | Technology | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html) |
+| 2026-12-04 | Supreme Court Allows Execution of Fort Hood Shooter | NYT · Politics | Politics | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html) |
+| 2026-12-04 | A Boom Built on Borrowed Money | NYT · Opinion | Opinion | opinion | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html) |
+| 2026-12-04 | Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea? | NYT · Technology | Technology | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html) |
+| 2026-12-04 | Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption | NYT · Business | Business | news | 2026-12-03 | [link](https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html) |
+| 2026-12-04 | How a Falling Unemployment Rate Squares With a Drop in Hiring | NYT · Economy | Economy | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html) |
+| 2026-12-04 | Mangione Asks for 25-Year Sentence and Says He Is ‘Not a Hero’ | NYT · U.S. | U.S. | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html) |
 | 2026-12-04 | The Future of Transistor Wires Is the Topological Conductor | IEEE Spectrum Semiconductors · AI Infrastructure | Infrastructure | tech | 2026-12-04 | [link](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors) |
 | 2026-12-04 | Talk Python: Hello Python 3.15, now we can use 3.11 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-04 | [link](https://simonwillison.net/2026/Dec/4/talk-python/) |
-| 2026-12-04 | Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-04 | [link](https://simonwillison.net/2026/Dec/4/datasette-lite/) |
 | 2026-12-04 | Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-04 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/) |
 | 2026-12-04 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-03 | I wish we’d stop talking about how we’re going to cure cancer | HN | Technology | tech | 2026-12-03 | [link](https://www.science.org/content/blog-post/stop-it-just-stop-it) |
