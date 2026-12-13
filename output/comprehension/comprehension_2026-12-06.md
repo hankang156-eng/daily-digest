@@ -1,51 +1,75 @@
 # AI Comprehension — Sunday, December 6, 2026
 
-*Threads that moved: 3 · quiet: 26*
+*Threads that moved: 5 · quiet: 24*
 
 ---
 
 ### AI at large
 
+#### Jensen Huang's ouster roils Nvidia and Washington AI politics
+*112 items · 4 new today · tracked since 2026-11-14*
+
+**Espionage link to Alice Huang confirmed; Huang's own testimony riddled with evasions**
+
+The story escalates on two fronts simultaneously: CIA Director Ratcliffe publicly confirmed Alice Huang's ties to Chinese intelligence, hardening the espionage angle beyond rumor, while a closed-door transcript shows Jensen Huang saying 'I do not recall' 138 times under questioning. Meanwhile AG Blanche pushed back publicly, saying there's no evidence Huang himself was a national-security risk, and the Senate Banking Committee opened a new line of attack on his ties to the President's family as Nvidia investors.
+
+**Why it matters:** The administration and Congress are now visibly split — DOJ downplaying the security risk while legislators dig into political conflicts of interest — which matters because it determines whether this ends in criminal/export-control consequences or just reputational damage. The 138-count evasion detail is significant because it undercuts any 'I was unaware' defense Huang might need if smuggling-knowledge allegations proceed. Watch whether the conflict-of-interest thread (Trump family as Nvidia investors) becomes its own separate investigation.
+
+- [Jensen Huang’s Week Before Congress Went Terribly](https://x.com/Acyn/status/2128521225047790006) — Daring Fireball
+- [Blanche Says There Is No Evidence Nvidia C.E.O. Was National Security Risk](https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html) — NYT
+- [C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence](https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html) — NYT
+- [In Interview With Lawmakers, Nvidia’s C.E.O. Said ‘I Do Not Recall’ 138 Times](https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html) — NYT
+
 #### AI-assisted proofs threaten cryptographic hardness assumptions
 *33 items · 4 new today · tracked since 2026-11-26*
 
-**OpenAI and Anthropic jointly confirm the P-256 break rumor — but industry response is already underway**
+**OpenAI and Anthropic jointly confirm AI found real crypto weaknesses, but HN calls foul on transparency**
 
-The rumor mill resolved into an official joint statement: researchers at both labs say their unreleased models independently found long-standing weaknesses in foundational internet cryptography while testing. The labs frame it as not an immediate public threat and not a break of NIST's post-quantum standards, but HN consensus has hardened toward a 'little-b' break of P-256 — a partial reduction in security margin rather than a full shattering. Concrete infrastructure response is already visible: OpenSSH just switched its default key generation from P-256 to ECDSA NISTP384.
+What was rumor and speculation is now a formal joint disclosure: OpenAI and Anthropic confirm their unreleased models independently found genuine, long-standing weaknesses in ECC-based cryptography, converging with the P-256 rumors. But the labs say this doesn't threaten post-quantum standards, and HN's reaction split between alarm and accusations that the statement is vague marketing. Infrastructure is already moving — OpenSSH switched its default key type to ECDSA NISTP384 in response.
 
-**Why it matters:** 'Little-b break' is the load-bearing term here — it means the curve isn't trivially crackable but its safety margin has shrunk enough that well-resourced attackers (likely including AI-assisted ones) could feasibly close the rest of the gap, which is why infra is migrating now rather than waiting for a full break. The HN skepticism about 'lack of technical transparency' matters too: without published methodology, the community can't verify whether this is a genuine mathematical advance or an overstated marketing claim ahead of the labs' next releases. Watch for whether Google's Chrome P256 deprecation and OpenSSH's move become the template other vendors follow, and whether the labs ever publish the actual technique.
+**Why it matters:** This is a 'little-b' break — a partial weakening of security margin, not a total collapse, but still a credibility event for AI-driven cryptanalysis: it's the first time two frontier labs have jointly validated a security claim this attention-grabbing, rather than just one lab publishing. The transparency complaint matters because without technical detail, defenders can't verify severity or patch precisely, which is exactly why practitioners are defaulting to blanket curve migrations instead of targeted fixes.
 
 - [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) — Simon Willison
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — HackerNews
 - [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) — HackerNews
 - [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) — HackerNews
 
+#### AI backlash organizes into politics and policy
+*210 items · 1 new today · tracked since 2026-06-20*
+
+**NYT opinion floats FDA-style pre-market testing regime for AI companies**
+
+Beyond the bills and state-level activity already tracked, the backlash now has a concrete regulatory model on the table: treat AI labs like pharma, requiring safety trials before deployment rather than after-the-fact oversight.
+
+**Why it matters:** An FDA analogy is a meaningfully different ask than the bailout-resolution or frontier-oversight-bill proposals already in play — it would shift burden of proof onto labs to prove safety pre-release, which is a much heavier lift than disclosure or audit requirements. Whether this framing gains traction is worth watching as a signal of how far the backlash could push beyond symbolic resolutions into binding pre-market review.
+
+- [A.I. Companies Are Doing Science Experiments. Regulate Them That Way.](https://www.nytimes.com/2026/12/06/opinion/ai-regulation-science-fda.html) — NYT
+
+#### AI coding tools spark productivity-vs-craftsmanship debate
+*227 items · 1 new today · tracked since 2026-07-15*
+
+**Craftsmanship debate extends into shader programming**
+
+The recurring productivity-vs-craft argument picked up a new specialized battleground: shader math, where HN users debate whether AI-generated code erodes a niche technical skill or serves as a useful learning/debugging aid.
+
+**Why it matters:** This is a minor extension of an already well-established thread rather than a new development — useful mainly as another data point showing the debate recurring domain by domain (UI design, CS fundamentals, now graphics programming) rather than resolving. The pattern itself — each specialized community re-litigating the same question — is the notable thing.
+
+- [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5) — HackerNews
+
 #### Dario Amodei's 'pace the frontier' call meets industry skepticism
-*72 items · 1 new today · tracked since 2026-09-13*
+*73 items · 1 new today · tracked since 2026-09-13*
 
-**Anthropic faces a credibility backlash severe enough to cost it subscribers**
+**HN sentiment turns on Anthropic itself, not just Amodei's rhetoric**
 
-The 'regulatory capture vs. genuine fear' debate that's simmered for weeks tipped into open backlash: a widely-discussed HN post argues Anthropic has abandoned its founding safety ideals for ordinary profit-seeking, and commenters report actually cancelling subscriptions over it. This is the first sign of the skepticism translating into customer-facing consequences rather than just commentary.
+The skepticism that's been building toward Amodei's 'pace the frontier' calls now extends to the company as a whole: HN commenters argue Anthropic has abandoned its stated safety-first identity for ordinary profit-seeking, with some reporting they're cancelling subscriptions over it.
 
-**Why it matters:** This matters less for Anthropic's revenue and more as a signal of where sentiment has settled: the 'AI doomer' framing that underpinned Amodei's pacing calls is now being treated by a vocal technical audience as corporate theater rather than principled caution. That shift affects how much weight Amodei's statements carry with regulators and press going forward — credibility, once spent, is hard to rebuild, and it weakens the broader safety-slowdown coalition's leverage just as legislative fights (like the TRACE Act) are live.
+**Why it matters:** This marks a shift from 'is Amodei's rhetoric regulatory capture' to 'is Anthropic's entire brand identity now untrustworthy' — a reputational risk that's commercial, not just political, since it's showing up as customer churn. If this sentiment spreads beyond HN, it could complicate Anthropic's positioning as the industry's safety-conscious alternative to OpenAI, which has been central to its fundraising and policy credibility.
 
 - [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) — HackerNews
-
-#### Jensen Huang's ouster roils Nvidia and Washington AI politics
-*106 items · 1 new today · tracked since 2026-11-14*
-
-**Congress pivots from export-control scrutiny to Huang's political ties**
-
-After a string of hearings focused on smuggling and export-control failures, the Senate Banking Committee's questioning shifted to something new: Huang's personal and professional relationship with the President, and the fact that the President's family and associates are significant Nvidia investors. This is a distinct line of attack from the chip-diversion scandal that's dominated the thread so far.
-
-**Why it matters:** This reframes the story from 'Nvidia has a compliance problem' to 'Nvidia's leadership has a conflict-of-interest problem,' which is a harder political fire to put out because it touches the White House directly rather than just corporate controls. For a company already dealing with interagency splits (per Rubio) over how to handle the scandal, an emerging conflict-of-interest angle raises the stakes on succession and governance — watch for whether this becomes a formal ethics inquiry or stays rhetorical.
-
-- [Jensen Huang’s Week Before Congress Went Terribly](https://x.com/Acyn/status/2128521225047790006) — Daring Fireball
 
 ### Quiet threads
 
 - Data-center buildout meets grid and community friction — last moved 2026-12-12
-- AI backlash organizes into politics and policy — last moved 2026-12-12
 - Newer flagship models show worse tool-use reliability — last moved 2026-12-12
 - Big Tech splits over open vs closed AI power — last moved 2026-12-12
 - AI training-data copyright lawsuits multiply — last moved 2026-12-12
@@ -58,7 +82,6 @@ After a string of hearings focused on smuggling and export-control failures, the
 - Cheaper AI compute alternatives gain traction — last moved 2026-12-10
 - Models learn to read and write their own weights — last moved 2026-12-10
 - Hyperscalers position themselves as grid demand-response partners — last moved 2026-12-10
-- AI coding tools spark productivity-vs-craftsmanship debate — last moved 2026-12-09
 - AI economy fuels record dealmaking and debt financing — last moved 2026-12-09
 - AI models claim to crack unsolved math problems — last moved 2026-12-08
 - 800V DC becomes the industry standard for AI racks — last moved 2026-12-04
