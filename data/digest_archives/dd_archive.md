@@ -1,9 +1,52 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-12 · 12426 items*
+*Last updated: 2026-12-13 · 12469 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-12 | Search smuggling: AI rigs its research to prove its point | HN | Technology | tech | 2026-12-12 | [link](https://www.danshapiro.com/blog/2026/12/search-smuggling/) |
+| 2026-12-12 | The abc conjecture [pdf] | HN | Technology | tech | 2026-12-12 | [link](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) |
+| 2026-12-12 | I found re-used images in Alzheimer's papers | HN | Technology | tech | 2026-12-12 | [link](https://science.caseyhandmer.com/alzheimers/) |
+| 2026-12-12 | Apple Store subscription trial sign-ups | HN | Technology | tech | 2026-12-12 | [link](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) |
+| 2026-12-12 | Ask HN: What are your favorite niche books? | HN | Technology | tech | 2026-12-12 | [link](https://news.ycombinator.com/item?id=50865757) |
+| 2026-12-12 | The extended Riemann hypothesis | HN | Technology | tech | 2026-12-12 | [link](https://math.mit.edu/~drew/erh/) |
+| 2026-12-12 | Notes on the TRACE Act | HN | Technology | tech | 2026-12-12 | [link](https://neilmacintyre.com/posts/trace-act/) |
+| 2026-12-12 | MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more | HN | Technology | tech | 2026-12-12 | [link](https://www.openwall.com/lists/oss-security/2026/12/12/5) |
+| 2026-12-12 | TableTop-Beamer: Atmospheric projection mapping for tabletop board games | HN | Technology | tech | 2026-12-12 | [link](https://github.com/McFredward/TableTop-Beamer) |
+| 2026-12-12 | Cat Petting Simulator | HN | Technology | tech | 2026-12-12 | [link](https://pet-the-cat.pages.dev/) |
+| 2026-12-12 | Critical security update in Home Assistant 2026.12.2 | HN | Technology | tech | 2026-12-12 | [link](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) |
+| 2026-12-12 | Show HN: Building a peer to peer "internet" | HN | Technology | tech | 2026-12-12 | [link](https://github.com/plainprince/pwb) |
+| 2026-12-12 | Seagate has sold out all of next years HDD supply, raising prices to test demand | HN | Technology | tech | 2026-12-12 | [link](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage) |
+| 2026-12-12 | Southern Ocean nears shell-dissolving threshold | HN | Technology | tech | 2026-12-12 | [link](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold) |
+| 2026-12-12 | Installing PWA just became way easier | HN | Technology | tech | 2026-12-12 | [link](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) |
+| 2026-12-12 | Where we live, and where we don't | HN | Technology | tech | 2026-12-12 | [link](https://wherewelive.bogachev.fr/) |
+| 2026-12-12 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-12 | Barack Obama’s Advice to the Incoming Democrats | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-12 | [link](https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html) |
+| 2026-12-12 | Trump Expands Use of Political Appointees Across Federal Government | NYT · Politics | Politics | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html) |
+| 2026-12-12 | Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears | NYT · Politics | Politics | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html) |
+| 2026-12-12 | U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening | NYT · Business | Business | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html) |
+| 2026-12-12 | Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’ | NYT · Business | Business | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html) |
+| 2026-12-12 | Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime | NYT · Technology | Technology | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html) |
+| 2026-12-12 | ICE Claims Authority to Investigate Its Own Shootings | NYT · Politics | Politics | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html) |
+| 2026-12-12 | The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too | NYT · Business | Business | news | 2026-12-13 | [link](https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html) |
+| 2026-12-12 | San Francisco Hosts a Jensen Huang Look-Alike Contest | NYT · Technology | Technology | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) |
+| 2026-12-12 | Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) |
+| 2026-12-12 | Nvidia’s Stock Erases Gains Since Jensen Huang’s Return | NYT · Business | Business | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html) |
+| 2026-12-12 | The Electrical Grid That Couldn’t Stay Current | NYT · Business | Business | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html) |
+| 2026-12-12 | Obama on Musk, Altman and the Future of A.I. | NYT · Opinion | Opinion | opinion | 2026-12-12 | [link](https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html) |
+| 2026-12-12 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-12 | How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money | NYT · Technology | Technology | news | 2026-12-08 | [link](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) |
+| 2026-12-12 | A Hard Look at the Supreme Court | NYT · Opinion | Opinion | opinion | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html) |
+| 2026-12-12 | Obama on Jensen Huang and the U.S.-China Race | NYT · Opinion | Opinion | opinion | 2026-12-11 | [link](https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html) |
+| 2026-12-12 | Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings | NYT · Technology | Technology | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html) |
+| 2026-12-12 | Putting Socially Conscious Investments in 401(k) Plans Could Get Harder | NYT · Your Money | Your Money | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/24/your-money/401k-esg-rules.html) |
+| 2026-12-12 | Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027 | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-12 | [link](https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/) |
+| 2026-12-12 | Copilot Money | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-12 | [link](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING) |
+| 2026-12-12 | datasette-auth-atproto 0.1 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-12 | [link](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) |
+| 2026-12-12 | SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-12 | [link](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/) |
+| 2026-12-12 | Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-12 | [link](https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/) |
+| 2026-12-12 | Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-12 | [link](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) |
+| 2026-12-12 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-11 | Dario Amodei wants to destroy open LLMs through the TRACE Act? | HN | Technology | tech | 2026-12-11 | [link](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) |
 | 2026-12-11 | GPT-6.3 Astra | HN | Technology | tech | 2026-12-11 | [link](https://openai.com/index/introducing-gpt-6-3-astra/) |
 | 2026-12-11 | Is your son an open source AI hacker? | HN | Technology | tech | 2026-12-11 | [link](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) |

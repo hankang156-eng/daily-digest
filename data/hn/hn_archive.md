@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-12 · 573 days · 5730 stories*
+*Last updated: 2026-12-13 · 574 days · 5740 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-12 | Saturday | 1 | Search smuggling: AI rigs its research to prove its point | 731 | 205 | Technology | [link](https://www.danshapiro.com/blog/2026/12/search-smuggling/) · [HN](https://news.ycombinator.com/item?id=50863065) |
+| 2026-12-12 | Saturday | 2 | The abc conjecture [pdf] | 563 | 525 | Technology | [link](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · [HN](https://news.ycombinator.com/item?id=50867875) |
+| 2026-12-12 | Saturday | 3 | I found re-used images in Alzheimer's papers | 546 | 246 | Technology | [link](https://science.caseyhandmer.com/alzheimers/) · [HN](https://news.ycombinator.com/item?id=50870018) |
+| 2026-12-12 | Saturday | 4 | Apple Store subscription trial sign-ups | 482 | 283 | Technology | [link](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) · [HN](https://news.ycombinator.com/item?id=50864336) |
+| 2026-12-12 | Saturday | 5 | Ask HN: What are your favorite niche books? | 409 | 455 | Technology | [link](https://news.ycombinator.com/item?id=50865757) · [HN](https://news.ycombinator.com/item?id=50865757) |
+| 2026-12-12 | Saturday | 6 | The extended Riemann hypothesis | 380 | 201 | Technology | [link](https://math.mit.edu/~drew/erh/) · [HN](https://news.ycombinator.com/item?id=50870672) |
+| 2026-12-12 | Saturday | 7 | Notes on the TRACE Act | 349 | 146 | Technology | [link](https://neilmacintyre.com/posts/trace-act/) · [HN](https://news.ycombinator.com/item?id=50862859) |
+| 2026-12-12 | Saturday | 8 | MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more | 349 | 103 | Technology | [link](https://www.openwall.com/lists/oss-security/2026/12/12/5) · [HN](https://news.ycombinator.com/item?id=50867581) |
+| 2026-12-12 | Saturday | 9 | TableTop-Beamer: Atmospheric projection mapping for tabletop board games | 346 | 71 | Technology | [link](https://github.com/McFredward/TableTop-Beamer) · [HN](https://news.ycombinator.com/item?id=50867196) |
+| 2026-12-12 | Saturday | 10 | Cat Petting Simulator | 321 | 103 | Technology | [link](https://pet-the-cat.pages.dev/) · [HN](https://news.ycombinator.com/item?id=50869171) |
 | 2026-12-11 | Friday | 1 | Dario Amodei wants to destroy open LLMs through the TRACE Act? | 1996 | 962 | Technology | [link](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · [HN](https://news.ycombinator.com/item?id=50852005) |
 | 2026-12-11 | Friday | 2 | GPT-6.3 Astra | 1477 | 800 | Technology | [link](https://openai.com/index/introducing-gpt-6-3-astra/) · [HN](https://news.ycombinator.com/item?id=50857431) |
 | 2026-12-11 | Friday | 3 | Is your son an open source AI hacker? | 1122 | 196 | Technology | [link](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · [HN](https://news.ycombinator.com/item?id=50848787) |

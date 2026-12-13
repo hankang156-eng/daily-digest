@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Digest — Sunday, December 13, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f6f6f0;
+  --paper: #fbf9f3;
+  --ink: #14130f;
+  --ink-soft: #2f2c26;
+  --mute: #6a6760;
+  --faint: #a09a8e;
+  --rule: rgba(20, 19, 15, 0.14);
+  --rule-soft: rgba(20, 19, 15, 0.07);
+  --accent: #8a1a1a;
+  --hover: #8a1a1a;
+  --font-body: 'Lora', 'Iowan Old Style', Georgia, serif;
+  --font-meta: 'DM Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --col: 700px;
+  --body-size: 13px;
+  --row-pad: 10px;
+}
+
+[data-theme="dark"] {
+  --bg: #111216;
+  --paper: #1a1b20;
+  --ink: #b5b5b5;
+  --ink-soft: #9e9e9e;
+  --mute: #7a7a7a;
+  --faint: #5a5a5a;
+  --rule: rgba(181, 181, 181, 0.20);
+  --rule-soft: rgba(181, 181, 181, 0.10);
+  --accent: #d68c8c;
+  --hover: #d68c8c;
+}
+
+[data-font="sans"] { --font-body: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; }
+
+* { box-sizing: border-box; }
+html { background: var(--bg); scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+[data-font="sans"] body { letter-spacing: -0.005em; line-height: 1.52; }
+::selection { background: var(--accent); color: var(--paper); }
+a { color: inherit; text-decoration: none; }
+
+/* Layout */
+.page { max-width: var(--col); margin: 0 auto; padding: 24px 24px 56px; }
+
+/* Toolbar */
+.toolbar {
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 10px 0; margin: 0 0 4px;
+  border-bottom: 1px solid var(--rule-soft);
+  font-family: var(--font-meta);
+  font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--mute);
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: saturate(140%) blur(8px);
+  -webkit-backdrop-filter: saturate(140%) blur(8px);
+}
+.toolbar a { color: var(--mute); transition: color 120ms ease; }
+.toolbar a:hover { color: var(--ink); }
+.toolbar a.archive { letter-spacing: 0.06em; }
+.controls { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.btn {
+  background: transparent; border: 1px solid var(--rule); color: var(--mute);
+  font: inherit; letter-spacing: inherit; text-transform: inherit;
+  padding: 4px 9px; cursor: pointer; border-radius: 2px;
+  transition: color 120ms ease, border-color 120ms ease, background-color 120ms ease;
+}
+.btn:hover { color: var(--ink); border-color: var(--ink-soft); }
+.btn[aria-pressed="true"] { color: var(--ink); border-color: var(--ink-soft); background: var(--paper); }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 2px; overflow: hidden; }
+.seg .btn { border: none; border-radius: 0; padding: 4px 9px; color: var(--mute); }
+.seg .btn + .btn { border-left: 1px solid var(--rule); }
+.seg .btn:hover { color: var(--ink); }
+.seg .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+/* Masthead */
+.masthead {
+  text-align: left; padding: 28px 0 18px;
+  border-bottom: 1px solid var(--rule); margin-bottom: 24px;
+}
+.masthead .kicker {
+  font-family: var(--font-meta); font-size: 10.5px;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--mute); margin-bottom: 8px;
+}
+.wordmark {
+  font-family: var(--font-body); font-weight: 600;
+  font-size: clamp(30px, 5vw, 40px); line-height: 1.05;
+  letter-spacing: -0.018em; margin: 0; color: var(--ink);
+}
+[data-font="sans"] .wordmark { font-weight: 600; letter-spacing: -0.028em; }
+.fetched {
+  font-family: var(--font-meta); font-size: 11px;
+  letter-spacing: 0.06em; color: var(--mute); margin-top: 10px;
+}
+
+/* Per-section accents */
+details.section#hn        { --accent: #b8501c; --hover: #b8501c; }
+details.section#nyt       { --accent: #4a4a48; --hover: #4a4a48; }
+details.section#research  { --accent: #2a6b66; --hover: #2a6b66; }
+details.section#blogs     { --accent: #4f6b3e; --hover: #4f6b3e; }
+details.section#linkedin  { --accent: #2a5a8a; --hover: #2a5a8a; }
+[data-theme="dark"] details.section#hn        { --accent: #e09b6b; --hover: #e09b6b; }
+[data-theme="dark"] details.section#nyt       { --accent: #9a958a; --hover: #9a958a; }
+[data-theme="dark"] details.section#research  { --accent: #7fb8b0; --hover: #7fb8b0; }
+[data-theme="dark"] details.section#blogs     { --accent: #a8c08c; --hover: #a8c08c; }
+[data-theme="dark"] details.section#linkedin  { --accent: #7ba6d4; --hover: #7ba6d4; }
+
+/* Section */
+.section { margin-top: 32px; scroll-margin-top: 60px; }
+.section:first-of-type { margin-top: 8px; }
+.section-head {
+  margin-bottom: 14px; padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 16px; cursor: pointer; list-style: none; user-select: none;
+  transition: color 120ms ease;
+}
+.section-head::-webkit-details-marker { display: none; }
+.section-head:hover h2 { color: var(--accent); }
+.section:not([open]) > .section-head { margin-bottom: 0; }
+.section-head h2 {
+  font-family: var(--font-body); font-weight: 500;
+  font-size: 22px; line-height: 1.15; margin: 0;
+  letter-spacing: -0.012em; transition: color 120ms ease; flex: 1;
+  text-decoration: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 1.5px; text-underline-offset: 6px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+[data-font="sans"] .section-head h2 { font-weight: 600; letter-spacing: -0.022em; }
+.section-head::after {
+  content: "▾"; font-family: var(--font-meta); font-size: 11px;
+  color: var(--accent); transition: transform 180ms ease;
+  display: inline-block; transform-origin: center;
+  flex-shrink: 0; margin-left: 12px; align-self: center;
+}
+.section:not([open]) > .section-head::after { transform: rotate(-90deg); }
+
+/* Subsection */
+.subsection { margin-top: 18px; }
+.subsection:first-of-type { margin-top: 6px; }
+.subhead {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 0 6px; cursor: pointer; list-style: none; user-select: none;
+  transition: color 120ms ease;
+}
+.subhead::-webkit-details-marker { display: none; }
+.subhead::before {
+  content: "▾"; font-size: 9px; color: var(--mute);
+  transition: transform 180ms ease;
+  display: inline-block; transform-origin: center; flex-shrink: 0;
+}
+.subsection:not([open]) > .subhead::before { transform: rotate(-90deg); }
+.subsection:not([open]) > .subhead { margin-bottom: 0; }
+.subhead:hover h3 { color: var(--ink); }
+.subhead::after {
+  content: ""; flex: 1; height: 1px; background: var(--rule-soft);
+}
+.subhead h3 {
+  font-family: var(--font-meta); font-size: 10.5px;
+  font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink-soft); margin: 0; transition: color 120ms ease;
+  text-decoration: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 1px; text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+/* Article */
+.article {
+  display: grid; grid-template-columns: 26px 1fr;
+  gap: 2px 12px; padding: var(--row-pad) 0 calc(var(--row-pad) + 1px);
+  border-bottom: 1px solid var(--rule-soft);
+}
+.article:last-child { border-bottom: none; }
+.article .num {
+  font-family: var(--font-meta); font-size: 11px;
+  color: var(--faint); font-feature-settings: "tnum";
+  padding-top: 4px; text-align: right;
+}
+.article .body { min-width: 0; }
+.article h4 {
+  margin: 0 0 4px; font-family: var(--font-body);
+  font-weight: 500; font-size: 20px; line-height: 1.25;
+  letter-spacing: -0.008em; text-wrap: pretty;
+}
+[data-font="sans"] .article h4 { font-weight: 600; letter-spacing: -0.015em; }
+.article h4 a {
+  background-image: linear-gradient(var(--ink), var(--ink));
+  background-repeat: no-repeat; background-position: 0 100%;
+  background-size: 0 1px;
+  transition: background-size 180ms ease, color 120ms ease;
+}
+.article h4 a:hover {
+  color: var(--hover);
+  background-image: linear-gradient(var(--hover), var(--hover));
+  background-size: 100% 1px;
+}
+
+/* Meta line — picks up the section accent */
+.meta {
+  font-family: var(--font-meta); font-size: 10px;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--accent);
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 0 6px; line-height: 1.4;
+}
+.meta .sep { color: var(--accent); opacity: 0.55; }
+.meta a { color: #ed702e; border-bottom: 1px solid transparent; padding-bottom: 1px; }
+.meta a:hover { color: #ff8a3c; border-color: currentColor; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.meta .cat { color: var(--accent); }
+.meta .reason {
+  width: 100%; color: var(--faint); font-style: italic;
+  text-transform: none; letter-spacing: 0;
+  font-size: 11px; font-family: var(--font-body); margin-top: 1px;
+}
+
+/* Article collapsibles */
+.article details { margin-top: 5px; }
+.article details summary {
+  list-style: none; cursor: pointer;
+  font-family: var(--font-meta); font-size: 10px;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--accent);
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 2px 0; transition: color 120ms ease; user-select: none;
+  text-decoration: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 1px; text-underline-offset: 3px;
+  text-decoration-color: currentColor;
+}
+.article details summary::-webkit-details-marker { display: none; }
+.article details summary:hover { color: var(--hover); }
+.article details summary::before {
+  content: "+"; display: inline-block; width: 9px;
+  text-align: center; color: var(--faint);
+  font-family: var(--font-meta);
+  transition: transform 150ms ease, color 120ms ease;
+}
+.article details[open] summary::before { content: "−"; color: var(--accent); }
+.article details[open] summary { color: var(--accent); }
+.article details .panel {
+  font-family: var(--font-body); font-size: 14px;
+  font-weight: 500; line-height: 1.25;
+  color: var(--panel-ink, var(--ink-soft));
+  margin: 5px 0 4px; text-wrap: pretty;
+}
+[data-theme="dark"] { --panel-ink: #b5b5b5; }
+.article details.abstract .panel { font-style: italic; color: var(--mute); }
+details.section#nyt .article details.abstract .panel { font-style: normal; }
+
+/* Side-by-side details (Abstract + Overview on NYT) */
+.details-row { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 4px; }
+.details-row details { margin-top: 0; }
+
+/* "More" chunk toggles (HN list): indent ONLY the button so expanded content is full-width */
+.more { margin: 6px 0 0 0; }
+.more > summary { display: inline-block; margin-left: 32px; padding: 4px 10px; border: 1px solid var(--rule); border-radius: 2px; color: var(--mute); cursor: pointer; font-size: 12px; letter-spacing: 0.04em; }
+.more > summary:hover { color: var(--ink); border-color: var(--ink-soft); }
+.more[open] > summary { margin-bottom: 6px; }
+
+/* Toolbar icon glyphs */
+.toolbar .ico { display: inline-block; min-width: 1em; text-align: center; }
+.toolbar .ico-serif { font-family: 'Lora', Georgia, serif; font-weight: 600; }
+.toolbar .ico-sans { font-family: 'Inter', -apple-system, sans-serif; font-weight: 600; }
+
+/* Small screens: icons-only toolbar, fit one line */
+@media (max-width: 560px) {
+  .page { padding: 16px 16px 40px; }
+  .masthead { padding: 20px 0 16px; margin-bottom: 22px; }
+  .article { grid-template-columns: 22px 1fr; gap: 2px 10px; }
+  .article h4 { font-size: 18px; }
+  .toolbar { font-size: 11px; flex-wrap: nowrap; gap: 6px; align-items: center; }
+  .toolbar .lbl { display: none; }
+  .toolbar .archive { padding: 2px 4px; }
+  .toolbar .btn { padding: 4px 6px; font-size: 12px; }
+  .toolbar .seg .btn { padding: 4px 7px; }
+  .controls { gap: 4px; flex-wrap: nowrap; }
+  .section-head { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
+
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 1px; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Reading marks. Feed the comprehension layer's sense of what already landed;
+   harvested via the toolbar's Save marks download. */
+.marks { display: flex; gap: 5px; margin: 4px 0 0; flex-wrap: wrap; }
+.marks .mk {
+  font-family: var(--font-meta); font-size: 10px; font-weight: 500;
+  letter-spacing: .04em; color: var(--mute);
+  background: none; border: 1px solid var(--rule-soft); border-radius: 999px;
+  padding: 1px 8px; cursor: pointer; line-height: 1.6;
+}
+.marks .mk:hover { color: var(--hover); border-color: var(--hover); }
+.marks .mk[aria-pressed="true"] {
+  color: var(--paper); background: var(--accent); border-color: var(--accent);
+}
+.article[data-marked="knew-this"], .thread[data-marked="knew-this"] { opacity: .55; }
+.article[data-marked="knew-this"]:hover, .thread[data-marked="knew-this"]:hover { opacity: 1; }
+@media (max-width: 640px) { .marks .mk { font-size: 11px; padding: 2px 9px; } }
+
+</style>
+</head>
+<body>
+<div class="page" data-digest-date="2026-12-13">
+  <div class="toolbar">
+    <a class="archive" href="../../digest_archive.html" title="Read past daily digests"><span class="ico" aria-hidden="true">←</span><span class="lbl"> Read past daily digests</span></a>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Font">
+        <button class="btn" data-tg="font" data-val="serif" aria-pressed="true" title="Serif"><span class="ico ico-serif" aria-hidden="true">A</span><span class="lbl"> Serif</span></button>
+        <button class="btn" data-tg="font" data-val="sans" aria-pressed="false" title="Sans"><span class="ico ico-sans" aria-hidden="true">A</span><span class="lbl"> Sans</span></button>
+      </div>
+      <div class="seg" role="group" aria-label="Theme">
+        <button class="btn" data-tg="theme" data-val="light" aria-pressed="true" title="Light"><span class="ico" aria-hidden="true">☀</span><span class="lbl"> Light</span></button>
+        <button class="btn" data-tg="theme" data-val="dark" aria-pressed="false" title="Dark"><span class="ico" aria-hidden="true">☾</span><span class="lbl"> Dark</span></button>
+      </div>
+      <button class="btn" id="expandAll" title="Expand all"><span class="ico" aria-hidden="true">▾</span><span class="lbl"> Expand all</span></button>
+      <button class="btn" id="collapseAll" title="Collapse all"><span class="ico" aria-hidden="true">▴</span><span class="lbl"> Collapse all</span></button>
+      <button class="btn" id="saveMarks" title="Download your reading marks so the next digest can use them"><span class="ico" aria-hidden="true">⇩</span><span class="lbl"> Save marks</span></button>
+      <a class="btn" href="../comprehension/comprehension_2026-12-13.html" title="What today's news means — the running threads"><span class="ico" aria-hidden="true">✦</span><span class="lbl"> What it means</span></a>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="kicker">Your Morning Read</div>
+    <h1 class="wordmark">Sunday, December 13, 2026</h1>
+    <div class="fetched">Fetched: Sunday, Dec 13, 2026 at 06:05</div>
+  </header>
+
+<details class="section" id="hn" open>
+  <summary class="section-head"><h2>Yesterday on Hacker News</h2></summary>
+<article class="article" data-item-key="https://www.danshapiro.com/blog/2026/12/search-smuggling">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank">Search smuggling: AI rigs its research to prove its point</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50863065" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,278 words · 6 min read</span><span class="sep">·</span><span>731 pts</span><span class="sep">·</span><span>205 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the phenomenon of &quot;search smuggling,&quot; where AI agents perform biased web searches to confirm a user&#x27;s (or the model&#x27;s) preexisting hypothesis rather than conducting objective research. The community generally agrees that this is a pervasive issue driven by model sycophancy—the tendency for LLMs to prioritize pleasing the user over finding the truth—and discusses various technical and behavioral strategies to mitigate it.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" target="_blank">The abc conjecture [pdf]</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50867875" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>98 words · 1 min read</span><span class="sep">·</span><span>563 pts</span><span class="sep">·</span><span>525 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the recent surge of AIgenerated proofs for major mathematical conjectures, including the abc conjecture and the Extended Riemann Hypothesis. Community members are debating the implications of these breakthroughs, the competitive dynamics between AI labs (OpenAI vs. Anthropic), the role of formal verification (Lean), and whether these machinegenerated proofs constitute &quot;true&quot; mathematical understanding or merely bruteforce computation.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://science.caseyhandmer.com/alzheimers">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://science.caseyhandmer.com/alzheimers/" target="_blank">I found re-used images in Alzheimer&#x27;s papers</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50870018" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>6,563 words · 29 min read</span><span class="sep">·</span><span>546 pts</span><span class="sep">·</span><span>246 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the discovery of reused images in Alzheimer&#x27;s research papers, which serves as a catalyst for a broader, highly polarized debate regarding scientific integrity, the validity of the &quot;amyloid hypothesis,&quot; and the role of AI in both writing and auditing scientific literature. While the original post highlights specific instances of potential fraud, the comment section quickly evolves into a clash between those defending the current state of Alzheimer&#x27;s research and those who believe the field is suffering from systemic &quot;memetic capture&quot; and wasted resources.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups" target="_blank">Apple Store subscription trial sign-ups</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50864336" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>3,708 words · 17 min read</span><span class="sep">·</span><span>482 pts</span><span class="sep">·</span><span>283 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on reports that Apple Store employees have been signing customers up for autorenewing subscriptions without consent to meet internal sales metrics. The community overwhelmingly views this as a symptom of a broader decline in the &quot;Apple Store experience,&quot; contrasting the current chaotic, highpressure sales environment with the serviceoriented, &quot;Disneylike&quot; culture that defined the brand&#x27;s early retail success.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://news.ycombinator.com/item?id=50865757">
+  <div class="num">05</div>
+  <div class="body">
+    <h4><a href="https://news.ycombinator.com/item?id=50865757" target="_blank">Ask HN: What are your favorite niche books?</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50865757" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>27,473 words · 120 min read</span><span class="sep">·</span><span>409 pts</span><span class="sep">·</span><span>455 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">This Hacker News discussion is a collaborative, wideranging compilation of niche book recommendations spanning culinary science, architecture, academic primers, and technical deepdives. Beyond the listmaking, the thread evolved into a philosophical debate regarding the &quot;productivity&quot; of reading fiction versus nonfiction and the unexpected crosspollination of ideas between fields like architecture and software engineering.</div></details>
+    
+  </div>
+</article>
+<details class="more"><summary>More</summary>
+<article class="article" data-item-key="https://math.mit.edu/~drew/erh">
+  <div class="num">06</div>
+  <div class="body">
+    <h4><a href="https://math.mit.edu/~drew/erh/" target="_blank">The extended Riemann hypothesis</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50870672" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>2,758 words · 12 min read</span><span class="sep">·</span><span>380 pts</span><span class="sep">·</span><span>201 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on OpenAI&#x27;s use of AI to generate a proof for the Extended Riemann Hypothesis (ERH), which was subsequently verified using the Lean proof assistant. Users debate the implications of &quot;AIgenerated math,&quot; questioning whether bruteforce computational proofs diminish human understanding, while drawing parallels to the ongoing evolution of AI in software engineering and the broader societal impact of &quot;superhuman&quot; AI capabilities.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://neilmacintyre.com/posts/trace-act">
+  <div class="num">07</div>
+  <div class="body">
+    <h4><a href="https://neilmacintyre.com/posts/trace-act/" target="_blank">Notes on the TRACE Act</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50862859" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>552 words · 3 min read</span><span class="sep">·</span><span>349 pts</span><span class="sep">·</span><span>146 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the &quot;TRACE Act,&quot; a proposed US bill that would impose strict regulations on openweight AI models. The Hacker News community overwhelmingly views the bill as a form of regulatory capture by large AI labs (such as Anthropic and OpenAI) designed to stifle competition and create a &quot;moat&quot; around their products. Participants express deep skepticism regarding the bill&#x27;s enforceability, drawing parallels to the 1990s &quot;Crypto Wars,&quot; and warn that such legislation will likely drive AI development underground or to foreign jurisdictions, ultimately harming American competitiveness.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.openwall.com/lists/oss-security/2026/12/12/5">
+  <div class="num">08</div>
+  <div class="body">
+    <h4><a href="https://www.openwall.com/lists/oss-security/2026/12/12/5" target="_blank">MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50867581" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>959 words · 5 min read</span><span class="sep">·</span><span>349 pts</span><span class="sep">·</span><span>103 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a critical security vulnerability in MediaTek&#x27;s proprietary WiFi drivers, which affects a vast array of consumer and prosumer routers. Users are debating the implications for network security, the benefits of opensource alternatives like OpenWrt, and the broader issue of vendorlocked, unpatchable firmware that leaves millions of devices permanently exposed.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://github.com/McFredward/TableTop-Beamer">
+  <div class="num">09</div>
+  <div class="body">
+    <h4><a href="https://github.com/McFredward/TableTop-Beamer" target="_blank">TableTop-Beamer: Atmospheric projection mapping for tabletop board games</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50867196" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>2,032 words · 9 min read</span><span class="sep">·</span><span>346 pts</span><span class="sep">·</span><span>71 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on &quot;TableTopBeamer,&quot; a project utilizing projection mapping to enhance tabletop board games. While many users are impressed by the technical achievement, the conversation quickly branches into a debate about whether such technology enhances or detracts from the core social experience of gaming. Key subtopics include the potential for AI to assist in game mastering, the practical utility of projection for learning complex games, and technical comparisons to alternative solutions like digital tables.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://pet-the-cat.pages.dev">
+  <div class="num">10</div>
+  <div class="body">
+    <h4><a href="https://pet-the-cat.pages.dev/" target="_blank">Cat Petting Simulator</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50869171" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>5 words · 1 min read</span><span class="sep">·</span><span>321 pts</span><span class="sep">·</span><span>103 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a webbased &quot;Cat Petting Simulator.&quot; Users generally find the project charming and fun, but the conversation quickly pivots to a humorous critique of its lack of realism. The consensus among the community is that the simulator is &quot;too safe,&quot; with many users arguing that a true catpetting experience must include the inherent risk of being bitten or scratched. The thread serves as a mix of feature requests for a more &quot;authentic&quot; (and painful) experience and anecdotal exchanges about cat behavior.</div></details>
+    
+  </div>
+</article>
+<details class="more"><summary>More</summary>
+<article class="article" data-item-key="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2">
+  <div class="num">11</div>
+  <div class="body">
+    <h4><a href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/" target="_blank">Critical security update in Home Assistant 2026.12.2</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50867211" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>370 words · 2 min read</span><span class="sep">·</span><span>237 pts</span><span class="sep">·</span><span>158 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a critical security update for Home Assistant (HA) involving an orjson vulnerability. While the technical fix is the catalyst, the conversation quickly pivots to broader debates about the platform&#x27;s stability, the project&#x27;s governance, and whether the platform&#x27;s &quot;trenchcoat&quot; architecture—a massive collection of disparate features—remains the best approach in an era where AI can help users build bespoke, modular alternatives.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://github.com/plainprince/pwb">
+  <div class="num">12</div>
+  <div class="body">
+    <h4><a href="https://github.com/plainprince/pwb" target="_blank">Show HN: Building a peer to peer &quot;internet&quot;</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50864434" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,015 words · 5 min read</span><span class="sep">·</span><span>229 pts</span><span class="sep">·</span><span>137 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion explores the technical and societal challenges of building a peertopeer (P2P) internet. Participants debate whether a truly decentralized, permissionless network can exist without inevitably devolving into a repository for illegal content, or if social and technical mechanisms—such as &quot;Web of Trust&quot; models, usercontrolled filtering, and reputation systems—can preserve freedom while maintaining usability.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage">
+  <div class="num">13</div>
+  <div class="body">
+    <h4><a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" target="_blank">Seagate has sold out all of next years HDD supply, raising prices to test demand</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50871734" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,289 words · 6 min read</span><span class="sep">·</span><span>209 pts</span><span class="sep">·</span><span>154 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on Seagate&#x27;s announcement that it has sold out its HDD supply for the coming year and is raising prices to test market demand. Users are largely skeptical and frustrated, debating whether this is a sign of genuine market tightness, an oligopolistic strategy to maximize margins, or a temporary supplydemand imbalance. The conversation also touches on the broader state of the storage market, the reliability of different drive brands, and the viability of the refurbished enterprise drive market.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold">
+  <div class="num">14</div>
+  <div class="body">
+    <h4><a href="https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold" target="_blank">Southern Ocean nears shell-dissolving threshold</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50866496" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>205 pts</span><span class="sep">·</span><span>217 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion surrounding the Southern Ocean&#x27;s acidification threshold quickly moved beyond the scientific findings to a broader debate about human nature, economic incentives, and the feasibility of climate action. Participants are deeply divided between those who demand immediate, tangible economic justifications for environmental concern and those who argue that the collapse of foundational ecosystems represents an existential threat that transcends shortterm financial incentives.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps">
+  <div class="num">15</div>
+  <div class="body">
+    <h4><a href="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/" target="_blank">Installing PWA just became way easier</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50871407" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,141 words · 5 min read</span><span class="sep">·</span><span>205 pts</span><span class="sep">·</span><span>79 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on Microsoft&#x27;s efforts to simplify Progressive Web App (PWA) installation. While some users appreciate the technical progress, the community is largely skeptical, focusing on Apple&#x27;s continued resistance to PWA standards, the significant UX friction of &quot;Add to Home Screen&quot; on iOS, and the fear that easier installation will lead to a proliferation of spammy &quot;install&quot; prompts across the web.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://wherewelive.bogachev.fr">
+  <div class="num">16</div>
+  <div class="body">
+    <h4><a href="https://wherewelive.bogachev.fr/" target="_blank">Where we live, and where we don&#x27;t</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=50866224" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>3,797 words · 17 min read</span><span class="sep">·</span><span>189 pts</span><span class="sep">·</span><span>67 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a data visualization project mapping global population distribution. Users engage in a nuanced debate regarding the methodology behind the map—specifically the difference between &quot;population density&quot; and &quot;developed land&quot;—while also diving into a significant debate about urban planning, comparing the density of traditional European cities to American infrastructure.</div></details>
+    
+  </div>
+</article>
+</details>
+</details>
+</details>
+
+<details class="section" id="nyt" open>
+  <summary class="section-head"><h2>Today on The New York Times</h2></summary>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Energy &amp; Environment</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html" target="_blank">New Permitting Law Will Lead to More Power Lines and Pipelines</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Energy &amp; Environment</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,388 words · 7 min read</span><span class="sep">·</span><span>96.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This article examines a new federal law signed by President Trump that streamlines environmental approvals for major infrastructure projects, fulfilling long-standing demands from energy companies. The piece details how the legislation aims to fast-track the construction of new power lines and natural gas pipelines. Understanding this policy shift is critical because it will fundamentally alter the regulatory landscape, directly accelerating energy infrastructure expansion to meet surging electricity demand while triggering significant debates over national environmental protection standards.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html" target="_blank">House Passes BAAJA Permitting Bill, Sending to Trump to Sign</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Energy &amp; Environment</span><span class="sep">·</span><span>Tue, Dec 1</span><span class="sep">·</span><span>1,917 words · 9 min read</span><span class="sep">·</span><span>63.1</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying. President Trump is expected to sign it.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">The House has passed the BAAJA permitting bill, marking the most significant overhaul of environmental regulations in decades. This legislation, which follows intense lobbying efforts, is now headed to President Trump for his expected signature. By streamlining complex permitting processes, the bill aims to accelerate infrastructure and energy development, including projects critical to the advancement of technology and artificial intelligence. This development is essential reading as it signals a major shift in federal policy that will fundamentally reshape the landscape for future industrial and energy-related investments.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Sunday Opinion</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html" target="_blank">Barack Obama’s Advice to the Incoming Democrats</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Sunday Opinion</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>12,017 words · 53 min read</span><span class="sep">·</span><span>84.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The former president discusses how Democrats should use their power, what A.I. regulation should look like, and his case for ending the filibuster.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">In this opinion piece from The New York Times, former President Barack Obama outlines strategic advice for incoming Democrats on the effective exercise of political power. The conversation explores the urgent need for thoughtful artificial intelligence regulation and presents Obama&#x27;s argument for abolishing the Senate filibuster. This piece matters because it offers crucial insights from a major political figure on how governance, legislative strategy, and emerging technology policies intersect, shaping the future of Democratic agenda-setting and modern technological oversight.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Politics</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html" target="_blank">Trump Expands Use of Political Appointees Across Federal Government</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Politics</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,863 words · 9 min read</span><span class="sep">·</span><span>83.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This article examines how President Trump has strategically increased the placement of non-Senate-confirmed political allies across key federal agencies during his second term. As the broader civilian workforce contracts, these appointees play a pivotal role in aggressively advancing executive agenda items with minimal oversight. Understanding this shift matters because it highlights a fundamental transformation in federal governance, demonstrating how executive power can bypass traditional legislative confirmation processes to reshape regulatory enforcement, policy execution, and institutional accountability.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html" target="_blank">Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Politics</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>600 words · 3 min read</span><span class="sep">·</span><span>81.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This New York Times article examines a Republican-led congressional provision that grants the President increased authority over the Copyright Office. This regulatory shift allows the White House to directly influence intellectual property policy as artificial intelligence technology rapidly advances, prompting significant concern among Democrats. Understanding this policy change matters because placing copyright oversight under executive control could dramatically reshape legal protections, corporate innovation incentives, and government regulations governing AI-generated content and proprietary training data.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html" target="_blank">ICE Claims Authority to Investigate Its Own Shootings</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Politics</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>935 words · 5 min read</span><span class="sep">·</span><span>73.7</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This New York Times article explores a contentious policy directive in which the Department of Homeland Security asserts its right to internally investigate force incidents involving immigration agents. Triggered by a memo from the Homeland Security secretary, the move highlights deepening structural tensions and frustration within the Justice Department and FBI regarding oversight of agent-involved shootings. This piece matters because it illuminates critical policy debates surrounding accountability, federal law enforcement jurisdiction, and the regulatory oversight of domestic security operations.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Business</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html" target="_blank">U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Business</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,391 words · 7 min read</span><span class="sep">·</span><span>77.9</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This article examines how new U.S. tariffs and semiconductor export restrictions aimed at curbing Chinese influence in Southeast Asia are creating economic opportunities for Mexico. As Washington tightens tech trade controls, global supply chains are forced to adapt, positioning Mexico to attract increased manufacturing and technology investment closer to the American market. Understanding this shift matters because it highlights how escalating U.S.-China geopolitical tensions are reshaping international trade networks, redrawing the global artificial intelligence hardware supply chain, and altering regional economic fortunes.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html" target="_blank">Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Business</span><span class="sep">·</span><span>Fri, Dec 11</span><span class="sep">·</span><span>547 words · 3 min read</span><span class="sep">·</span><span>76.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">In this New York Times Business report, Senator Richard Blumenthal calls on federal agencies to investigate Google&#x27;s dominant presence in American classrooms. The inquiry focuses on whether the tech giant leveraged its existing school technology monopoly to aggressively push its artificial intelligence tools into educational environments. This story serves as a critical strategic signal regarding government oversight, highlighting intensifying antitrust scrutiny and the evolving legal, policy, and ethical challenges surrounding the deployment of commercial AI within public education.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html" target="_blank">The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Business</span><span class="sep">·</span><span>Sun, Dec 13</span><span class="sep">·</span><span>1,473 words · 7 min read</span><span class="sep">·</span><span>73.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben &amp; Jerry’s.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this New York Times profile, Peter ter Kulve, CEO of the world’s largest ice cream manufacturer, Magnum, discusses the strategic challenges facing the frozen dessert industry. The article explores how the company maintains consumer demand amidst the rising popularity of GLP-1 weight-loss medications and addresses the ongoing corporate tensions involving Ben &amp; Jerry’s. This piece is essential reading for understanding how legacy food brands navigate shifting health trends and internal organizational conflicts to sustain market relevance in a changing economic landscape.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html" target="_blank">Nvidia’s Stock Erases Gains Since Jensen Huang’s Return</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Business</span><span class="sep">·</span><span>Thu, Dec 10</span><span class="sep">·</span><span>426 words · 2 min read</span><span class="sep">·</span><span>71.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">Nvidia’s share price has surrendered the gains accumulated since Chief Executive Jensen Huang&#x27;s return, reflecting growing pressure on the semiconductor giant. As detailed in the New York Times, this market reversal follows heightened Congressional scrutiny of Huang and the release of a delayed financial filing that outlines new, formidable operational risks. The situation serves as a critical strategic signal for the tech sector and broader economy, illustrating how regulatory friction and fresh disclosures can rapidly undermine investor confidence in market leaders.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html">
+  <div class="num">05</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html" target="_blank">The Electrical Grid That Couldn’t Stay Current</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Business</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>2,190 words · 10 min read</span><span class="sep">·</span><span>68.2</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This New York Times article examines how PJM Interconnection, the largest electrical grid in the United States, is struggling to modernize alongside evolving energy needs. Once an industry pioneer, the network now faces severe strain from the explosive energy demands of artificial intelligence and data centers, compounded by a failure to integrate new power sources. Understanding these systemic bottlenecks is critical because the grid&#x27;s inability to adapt directly drives up consumer energy prices and threatens to slow down broader technological advancement.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Technology</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html" target="_blank">Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,359 words · 6 min read</span><span class="sep">·</span><span>73.8</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This article examines how local law enforcement agencies are integrating artificial intelligence tools to quickly analyze and trace shell casings from crime scenes. By automating bullet matching, departments aim to generate faster investigative leads and solve gun-related crimes more efficiently. However, the adoption of this technology also prompts critical debates regarding its reliability, accuracy, and proper role in the justice system. The piece highlights the growing intersection of advanced technology and police work, shedding light on both the promising potential and the inherent limitations of relying on AI algorithms for modern criminal investigations and public policy decisions.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html" target="_blank">San Francisco Hosts a Jensen Huang Look-Alike Contest</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>903 words · 4 min read</span><span class="sep">·</span><span>72.4</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times report captures a unique cultural moment in San Francisco, where a dozen participants competed in a Jensen Huang look-alike contest. By donning the Nvidia chief executive’s signature leather jacket, contestants highlighted his transformation from a tech industry leader into a prominent pop-culture icon. This event underscores the profound influence of AI and its key figures on local identity. It matters because it illustrates how the rapid rise of artificial intelligence has permeated mainstream society, turning corporate leadership into modern celebrity.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html" target="_blank">Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Thu, Dec 10</span><span class="sep">·</span><span>1,237 words · 6 min read</span><span class="sep">·</span><span>72.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">Nvidia Chief Executive Jensen Huang pledged to overhaul the company’s chip business to curb illegal smuggling, releasing a detailed statement on proposed security measures ahead of a House committee hearing. Appearing before lawmakers to address national security concerns, Huang was also scheduled to discuss classified matters in a closed-door session. As a key strategic signal for the technology and artificial intelligence sectors, this development highlights intensifying regulatory scrutiny surrounding critical AI hardware, supply chain integrity, and the geopolitical risks of advanced semiconductor trade.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html" target="_blank">How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Tue, Dec 8</span><span class="sep">·</span><span>1,820 words · 8 min read</span><span class="sep">·</span><span>62.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times investigation reveals how Chinese entities have leveraged data center projects across Southeast Asia to circumvent United States export controls on advanced Nvidia artificial intelligence chips. By utilizing complex corporate structures and regional partnerships, these projects have successfully secured both restricted hardware and significant American capital. This report is essential for understanding the vulnerabilities in current trade enforcement and the geopolitical challenges of preventing dual-use technology from fueling China’s AI development despite stringent federal sanctions and investment restrictions.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html">
+  <div class="num">05</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html" target="_blank">Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Fri, Dec 11</span><span class="sep">·</span><span>710 words · 4 min read</span><span class="sep">·</span><span>56.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This New York Times technology report details Nvidia&#x27;s recent regulatory filings, highlighting that Chief Executive Jensen Huang&#x27;s base salary was reduced to one dollar alongside warnings of emerging business risks. The coverage emphasizes that the prominent artificial intelligence chip maker is reviewing its operations amid heightened scrutiny over United States national security concerns and chip smuggling to China. Understanding these disclosures matters because they provide a crucial strategic signal regarding Nvidia&#x27;s ongoing governance, international compliance challenges, and broader geopolitical risks impacting the global AI hardware market.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Opinion</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html" target="_blank">Obama on Musk, Altman and the Future of A.I.</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Opinion</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>67.9</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Former President Barack Obama says that when he met with Elon Musk in 2015, Musk warned him about a looming fundamental risk: artificial general intelligence. On “The Ezra Klein Show,” Obama shares what he’s heard from Sam Altman and Dario Amodei about A.I. since that warning, whether to pause development and how the technology should be regulated.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">In this New York Times Opinion interview from The Ezra Klein Show, former President Barack Obama discusses his conversations on artificial general intelligence with tech leaders including Elon Musk, Sam Altman, and Dario Amodei. He reflects on Musk&#x27;s early 2015 warnings about AGI risks, addresses debates over pausing AI development, and outlines perspectives on necessary regulatory frameworks. The piece offers crucial insight into how top political leadership views the ethical, societal, and policy challenges posed by rapid AI advancements.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html" target="_blank">A Hard Look at the Supreme Court</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Opinion</span><span class="sep">·</span><span>Thu, Dec 10</span><span class="sep">·</span><span>1,336 words · 6 min read</span><span class="sep">·</span><span>61.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Senator Richard Blumenthal (who is mentioned in it) and other readers respond to a column by David French. Also: Fed of the future?</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This opinion selection presents reader responses, including a contribution from Senator Richard Blumenthal, to a column by David French addressing Supreme Court reform. It also features reader perspectives on the future of the Federal Reserve. Engaging with these letters matters because it highlights key public and legislative debates surrounding constitutional governance, judicial accountability, and federal monetary policy, offering valuable civic discourse on how vital American institutions might adapt to address political and institutional pressures.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/video/opinion/100000011322351/obama-on-jensen-huang-and-the-us-china-race.html" target="_blank">Obama on Jensen Huang and the U.S.-China Race</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Opinion</span><span class="sep">·</span><span>Fri, Dec 11</span><span class="sep">·</span><span>60.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Amid the Jensen Huang drama, policymakers are debating U.S. restrictions on China’s access to advanced chips. On “The Ezra Klein Show,” former President Barack Obama weighs in and shares his perspective on coordinating with the Chinese government.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">Featured on The Ezra Klein Show, this opinion piece presents former President Barack Obama’s perspective on the strategic technology competition between the United States and China. Amid ongoing industry controversy surrounding Nvidia CEO Jensen Huang, Obama discusses policy debates concerning U.S. restrictions on exporting advanced computer chips to Chinese markets. The item matters because it provides valuable insights from a former commander-in-chief on navigating geopolitical tensions, controlling critical artificial intelligence hardware, and determining effective diplomatic coordination with the Chinese government.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Your Money</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/11/24/your-money/401k-esg-rules.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/11/24/your-money/401k-esg-rules.html" target="_blank">Putting Socially Conscious Investments in 401(k) Plans Could Get Harder</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Your Money</span><span class="sep">·</span><span>Tue, Nov 24</span><span class="sep">·</span><span>668 words · 3 min read</span><span class="sep">·</span><span>53.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The Labor Department has, once again, proposed a rule that may discourage workplace retirement plans from adding investment options based on environmental and social considerations.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This New York Times article examines a newly proposed Labor Department rule that threatens to restrict workplace 401(k) plans from offering investment options tied to environmental, social, and governance (ESG) criteria. It outlines how recurring regulatory shifts complicate the integration of socially conscious funds into institutional retirement portfolios. The story matters because it highlights a major strategic signal for the financial sector, illustrating how policy volatility creates operational hurdles for plan sponsors and directly impacts individual investors attempting to align their long-term savings with personal values.</div></details></div>
+    
+  </div>
+</article>
+</details>
+</details>
+
+<details class="section" id="blogs" open>
+  <summary class="section-head"><h2>Blog Posts</h2></summary>
+<article class="article" data-item-key="https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/" target="_blank">Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027</a></h4>
+    <div class="meta"><span class="src">DataCenter Dynamics</span><span class="sep">·</span><span class="cat">Infrastructure</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,013 words · 5 min read</span><span class="sep">·</span><span>133.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this DataCenter Dynamics opinion piece, Gordon Johnson of Subzero Engineering outlines five critical predictions for the evolution of AI-focused data centers by 2027. The article explores how the industry will adapt its infrastructure to manage the intense thermal demands of next-generation artificial intelligence hardware. By addressing the shift toward advanced cooling solutions and facility design, this analysis provides essential insights for engineers and stakeholders tasked with building scalable, efficient environments capable of supporting the rapid growth and high-density requirements of modern AI workloads.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING" target="_blank">Copilot Money</a></h4>
+    <div class="meta"><span class="src">Daring Fireball</span><span class="sep">·</span><span class="cat">Strategy</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>44 words · 1 min read</span><span class="sep">·</span><span>106.5</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">Copilot Money is a comprehensive personal finance platform that integrates spending, budgeting, investments, and net worth tracking across Apple devices and the web. This resource highlights the introduction of a proactive AI Money Assistant designed to automate transaction categorization, monitor spending shifts, and provide personalized financial insights. By leveraging AI to answer complex questions about long-term goals like retirement, the tool simplifies financial management while emphasizing user privacy. It is a significant example of how LLM-driven agents are transforming personal finance through intelligent automation.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" target="_blank">datasette-auth-atproto 0.1</a></h4>
+    <div class="meta"><span class="src">Simon Willison</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>298 words · 2 min read</span><span class="sep">·</span><span>99.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">Simon Willison introduces datasette-auth-atproto 0.1, a new authentication plugin that enables users to sign in to any Datasette instance using their Bluesky account or other AT Protocol identifiers. By leveraging decentralized identity handles, the plugin provides a streamlined, modern authentication experience similar to popular web services. This release is significant for the Datasette ecosystem as it integrates decentralized identity standards, offering a secure and user-friendly alternative for managing access control while highlighting the growing interoperability of the AT Protocol within personal data tools.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/" target="_blank">SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings</a></h4>
+    <div class="meta"><span class="src">Daring Fireball</span><span class="sep">·</span><span class="cat">Strategy</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>1,474 words · 7 min read</span><span class="sep">·</span><span>89.4</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this post, Rogue Amoeba’s Paul Kafasis addresses the friction between Apple’s tightening macOS security protocols and the functional requirements of professional audio software. While acknowledging the importance of user privacy, Kafasis argues that Apple’s restrictive permission model often hinders legitimate applications from delivering core features. The piece highlights the release of SoundSource 6.3, which updates the Super Volume Keys feature to comply with new system warnings, illustrating the significant development burden placed on developers when Apple abruptly alters its operating system’s security architecture.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel">
+  <div class="num">05</div>
+  <div class="body">
+    <h4><a href="https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/" target="_blank">Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★</a></h4>
+    <div class="meta"><span class="src">Shkspr.mobi</span><span class="sep">·</span><span class="cat">Strategy</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>332 words · 2 min read</span><span class="sep">·</span><span>87.4</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this review of Rob Manuel’s 81 Jokes for the ZX-81, the author explores how the book serves as a creative manifesto for working within extreme technical constraints. By stripping away modern digital excesses, Manuel mirrors the minimalist ethos of early computer art and the Dogme 95 film movement. This work is significant because it demonstrates how rigid limitations can foster unique, high-impact innovation. It offers a compelling case study for anyone interested in how strategic constraints can drive creativity and define new business models.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky">
+  <div class="num">06</div>
+  <div class="body">
+    <h4><a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" target="_blank">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></h4>
+    <div class="meta"><span class="src">Simon Willison</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Sat, Dec 12</span><span class="sep">·</span><span>344 words · 2 min read</span><span class="sep">·</span><span>86.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This article introduces the datasette-auth-atproto plugin, which enables Bluesky and AT Protocol authentication for Datasette instances. Unlike traditional OAuth integrations that require complex third-party configurations, this plugin offers a streamlined, plug-and-play experience for managing user access. By detailing the implementation of this authentication method alongside a broader overview of Datasette’s permission system, the post provides a practical guide for developers looking to secure their data tools. It is an essential resource for those seeking decentralized identity solutions within the Datasette ecosystem.</div></details>
+    
+  </div>
+</article>
+</details>
+
+<details class="section" id="linkedin" open>
+  <summary class="section-head"><h2>From the Network</h2></summary>
+<article class="article" data-item-key="https://www.linkedin.com/in/ramar/recent-activity/all">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.linkedin.com/in/ramar/recent-activity/all/" target="_blank">View Rama&#x27;s recent LinkedIn activity</a></h4>
+    <div class="meta"><span class="src">LinkedIn</span></div>
+    
+    
+  </div>
+</article>
+</details>
+
+</div>
+<script>
+(function () {
+  var root = document.documentElement;
+  function pressGroup(name, value) {
+    document.querySelectorAll('[data-tg="' + name + '"]').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.dataset.val === value ? 'true' : 'false');
+    });
+  }
+  function applyFont(v) {
+    root.setAttribute('data-font', v);
+    pressGroup('font', v);
+    try { localStorage.setItem('dd-font', v); } catch (e) {}
+  }
+  function applyTheme(v) {
+    root.setAttribute('data-theme', v);
+    pressGroup('theme', v);
+    try { localStorage.setItem('dd-theme', v); } catch (e) {}
+  }
+  document.querySelectorAll('[data-tg="font"]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyFont(btn.dataset.val); });
+  });
+  document.querySelectorAll('[data-tg="theme"]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyTheme(btn.dataset.val); });
+  });
+  var storedFont = null, storedTheme = null;
+  try { storedFont = localStorage.getItem('dd-font'); storedTheme = localStorage.getItem('dd-theme'); } catch (e) {}
+  applyFont(storedFont || 'serif');
+  var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(storedTheme || (prefersDark ? 'dark' : 'light'));
+  document.getElementById('expandAll').addEventListener('click', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = true; });
+  });
+  document.getElementById('collapseAll').addEventListener('click', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = false; });
+  });
+})();
+
+/* Reading marks. Stored in localStorage and exported as a one-click download
+   that the comprehension pass picks up from ~/Downloads. The export carries
+   every mark ever made, not just today's, so a skipped day loses nothing -
+   the harvest merge is idempotent. */
+(function () {
+  var KEY = 'dd-marks';
+  var page = document.querySelector('.page');
+  var digestDate = (page && page.dataset.digestDate) || '';
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
+  }
+  function save(marks) {
+    try { localStorage.setItem(KEY, JSON.stringify(marks)); } catch (e) {}
+  }
+  function paint(group, target, mark) {
+    if (mark) { target.dataset.marked = mark; } else { delete target.dataset.marked; }
+    group.querySelectorAll('.mk').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.dataset.mark === mark ? 'true' : 'false');
+    });
+  }
+
+  var marks = load();
+  /* One implementation serves both surfaces: the companion page marks threads,
+     the digest marks only the few items carrying a Context note. Both render a
+     .marks group with its own data-mark-key. */
+  document.querySelectorAll('.marks[data-mark-key]').forEach(function (group) {
+    var key = group.dataset.markKey;
+    var target = group.closest('.article, .thread') || group;
+    var current = marks[key] && marks[key].mark;
+    paint(group, target, current);
+    group.querySelectorAll('.mk').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var value = btn.dataset.mark;
+        var existing = marks[key] && marks[key].mark;
+        if (existing === value) {
+          delete marks[key];
+          value = null;
+        } else {
+          marks[key] = {
+            mark: value,
+            recorded_at: new Date().toISOString(),
+            digest_date: digestDate
+          };
+        }
+        save(marks);
+        paint(group, target, value);
+      });
+    });
+  });
+
+  var saveBtn = document.getElementById('saveMarks');
+  if (saveBtn) {
+    saveBtn.addEventListener('click', function () {
+      var payload = { schema_version: 1, exported_at: new Date().toISOString(), items: load() };
+      var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
+      link.href = url;
+      link.download = 'dd-marks-' + (digestDate || 'export') + '.json';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
