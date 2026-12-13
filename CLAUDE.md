@@ -128,6 +128,16 @@ Module map, in dependency order:
 Models are configured under `settings.comprehension` in `config/config.json`:
 Sonnet for the daily passes, Opus for the weekly essay.
 
+**Spend.** Every billed response (refusals and unparseable JSON included; cache hits
+and rejected requests cost nothing) records its token usage. The run prints a
+`Usage:` line, and each call appends to `output/ranker_diagnostics/comprehension_usage.jsonl`
+(gitignored) with its date `tag`, pass `label` (triage / narrative / context / weekly),
+tokens and estimated `cost_usd` from `llm.PRICES_PER_MTOK` — add a row there when
+changing models. Output tokens include thinking, which is most of the cost. A
+"credit balance is too low" 400 means the Console organization behind
+`ANTHROPIC_API_KEY` is out of API credits; claude.ai subscription usage credits do
+not fund the API.
+
 **Two-track corpus.** `ai-at-large` (the AI conversation everyone is having) and
 `ai-infra` (data-center power, rack electrical architecture, power semiconductors,
 grid). The blog ranker tags sources via `track_for_source`, and `select_by_track`

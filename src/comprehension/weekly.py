@@ -136,7 +136,7 @@ def synthesize_week(registry, narratives_data, end_date, client, profile_text=""
     if not dates or not threads_in_window(registry, dates):
         return None
     prompt = build_prompt(registry, narratives_data, dates, profile_text)
-    response = client.complete(prompt, system=WEEKLY_SYSTEM, schema=WEEKLY_SCHEMA)
+    response = client.complete(prompt, system=WEEKLY_SYSTEM, schema=WEEKLY_SCHEMA, label="weekly")
     if not isinstance(response, dict):
         return None
     essay = {field: str(response.get(field) or "").strip() for field in WEEKLY_SCHEMA["required"]}

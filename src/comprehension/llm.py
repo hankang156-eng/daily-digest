@@ -16,10 +16,12 @@ Model/param notes for the current models (claude-sonnet-5 / claude-opus-5):
     check it before reading blocks.
 """
 
+import datetime
 import hashlib
 import json
+from pathlib import Path
 
-from .paths import CACHE_FILE
+from .paths import CACHE_FILE, USAGE_FILE
 from .store import load_json, write_json
 
 try:
@@ -46,6 +48,31 @@ EFFORT_LEVELS = ("low", "medium", "high", "xhigh", "max")
 # default of 2. The breaker is for hard failures the SDK has already given up on.
 MAX_RETRIES = 4
 FAILURE_LIMIT = 3
+
+# USD per million tokens (input, output), first-party API rates. Output includes
+# thinking tokens, which are billed but never returned - the bulk of the spend.
+# A model missing here still has its tokens recorded, just with no cost.
+PRICES_PER_MTOK = {
+    "claude-sonnet-5": (2.00, 10.00),
+    "claude-opus-5": (5.00, 25.00),
+}
+CACHE_READ_MULTIPLIER = 0.1
+CACHE_WRITE_MULTIPLIER = 1.25
+USAGE_FIELDS = ("input_tokens", "output_tokens", "cache_read_input_tokens", "cache_creation_input_tokens")
+
+
+def estimate_cost(model, usage):
+    """Estimated USD for one response's usage dict, or None for an unpriced model."""
+    prices = PRICES_PER_MTOK.get(model)
+    if not prices:
+        return None
+    price_in, price_out = prices
+    return (
+        usage.get("input_tokens", 0) * price_in
+        + usage.get("cache_read_input_tokens", 0) * price_in * CACHE_READ_MULTIPLIER
+        + usage.get("cache_creation_input_tokens", 0) * price_in * CACHE_WRITE_MULTIPLIER
+        + usage.get("output_tokens", 0) * price_out
+    ) / 1_000_000
 
 
 class ClaudeClient:
@@ -80,6 +107,11 @@ class ClaudeClient:
         self._failures = 0
         self.calls = 0
         self.cache_hits = 0
+        # Billed usage this run. `tag` (e.g. the digest date) is stamped on each record.
+        self.usage = {field: 0 for field in USAGE_FIELDS}
+        self.cost_usd = 0.0
+        self.usage_records = []
+        self.tag = None
 
     # --- lifecycle ---------------------------------------------------------
 
@@ -110,13 +142,34 @@ class ClaudeClient:
             write_json(self.cache_path, self._cache)
             self._cache_dirty = False
 
+    def usage_summary(self):
+        total_in = self.usage["input_tokens"] + self.usage["cache_read_input_tokens"] + self.usage["cache_creation_input_tokens"]
+        priced = all(r["cost_usd"] is not None for r in self.usage_records) if self.usage_records else True
+        cost = f"~${self.cost_usd:.2f}" if priced else f"~${self.cost_usd:.2f} (some calls unpriced)"
+        return (
+            f"{len(self.usage_records)} billed call(s) · {total_in:,} input / "
+            f"{self.usage['output_tokens']:,} output tokens · {cost}"
+        )
+
+    def save_usage(self, path=USAGE_FILE):
+        """Append this run's billed calls to the JSONL ledger and clear the buffer."""
+        if not self.usage_records or path is None:
+            return
+        path = Path(path)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("a", encoding="utf-8") as handle:
+            for record in self.usage_records:
+                handle.write(json.dumps(record) + "\n")
+        self.usage_records = []
+
     # --- calls -------------------------------------------------------------
 
-    def complete(self, prompt, system=None, max_tokens=DEFAULT_MAX_TOKENS, effort=None, schema=None):
+    def complete(self, prompt, system=None, max_tokens=DEFAULT_MAX_TOKENS, effort=None, schema=None, label=None):
         """Return the model's text, or a parsed object when `schema` is given.
 
         Returns None on any failure (missing package/key, refusal, tripped
         breaker, unparseable JSON) so callers can degrade rather than crash.
+        `label` names the pass (triage, narrative, ...) in the usage ledger.
         """
         effort = effort if effort in EFFORT_LEVELS else self.effort
         key = self._cache_key(prompt, system, effort, schema)
@@ -150,6 +203,8 @@ class ClaudeClient:
             return None
 
         self.calls += 1
+        # Record before any early return: a refusal or bad JSON is billed too.
+        self._record_usage(response, label, effort)
         if getattr(response, "stop_reason", None) == "refusal":
             self._log("request was declined by safety classifiers")
             return None
@@ -174,6 +229,26 @@ class ClaudeClient:
         return value
 
     # --- internals ---------------------------------------------------------
+
+    def _record_usage(self, response, label, effort):
+        raw = getattr(response, "usage", None)
+        if raw is None:
+            return
+        usage = {field: int(getattr(raw, field, 0) or 0) for field in USAGE_FIELDS}
+        cost = estimate_cost(self.model, usage)
+        for field, value in usage.items():
+            self.usage[field] += value
+        self.cost_usd += cost or 0.0
+        self.usage_records.append({
+            "at": datetime.datetime.now().isoformat(timespec="seconds"),
+            "tag": self.tag,
+            "label": label,
+            "model": self.model,
+            "effort": effort,
+            "stop_reason": getattr(response, "stop_reason", None),
+            **usage,
+            "cost_usd": round(cost, 6) if cost is not None else None,
+        })
 
     def _cache_key(self, prompt, system, effort, schema):
         payload = json.dumps(

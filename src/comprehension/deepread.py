@@ -238,7 +238,7 @@ def context_for_items(
         print(f"  [Comprehension] {thin}/{len(entries)} promoted items had no usable full text.")
 
     response = client.complete(
-        build_prompt(entries, thread_names), system=CONTEXT_SYSTEM, schema=CONTEXT_SCHEMA, effort=effort
+        build_prompt(entries, thread_names), system=CONTEXT_SYSTEM, schema=CONTEXT_SCHEMA, effort=effort, label="context"
     )
     if not isinstance(response, dict):
         return {}

@@ -201,6 +201,7 @@ def run_weekly(args, settings, registry):
         cache={} if args.no_cache else None,
         cache_path=None if args.no_cache else CACHE_FILE,
     )
+    client.tag = f"weekly:{end_date}"
     print(f"\n  Weekly synthesis for the week ending {end_date}, model {client.model}")
 
     essay = weekly.synthesize_week(
@@ -211,6 +212,8 @@ def run_weekly(args, settings, registry):
         profile_text=load_profile(args.profile),
     )
     client.save_cache()
+    print(f"  Usage: {client.usage_summary()}")
+    client.save_usage()
     if not essay:
         print("  No threads moved in that window (or the call failed); nothing written.")
         return 1
@@ -330,6 +333,7 @@ def main(argv=None):
     narratives = narrative.load_narratives()
     rendered = []
     for digest_date in dates:
+        client.tag = digest_date
         result = process_date(
             digest_date, registry, client, settings, profile_text,
             narrate=narrate, deep_read=deep_read, dry_run=args.dry_run,
@@ -351,6 +355,8 @@ def main(argv=None):
         f"\n  Processed {processed}/{len(dates)} dates · "
         f"{client.calls} API calls, {client.cache_hits} cache hits"
     )
+    print(f"  Usage: {client.usage_summary()}")
+    client.save_usage()
 
     if args.dry_run:
         print("  [dry-run] nothing written.")

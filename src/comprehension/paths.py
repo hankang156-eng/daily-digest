@@ -27,6 +27,7 @@ OUTPUT_DIR = REPO_ROOT / "output" / "comprehension"
 DAILY_HTML_DIR = REPO_ROOT / "output" / "daily_html"
 RANKER_OUTPUT_DIR = REPO_ROOT / "output" / "ranker_diagnostics"
 CACHE_FILE = RANKER_OUTPUT_DIR / "comprehension_cache.json"
+USAGE_FILE = RANKER_OUTPUT_DIR / "comprehension_usage.jsonl"  # one line per billed call
 
 # Where the digest page's "Save marks" download lands.
 DEFAULT_MARKS_DOWNLOAD_DIR = Path.home() / "Downloads"

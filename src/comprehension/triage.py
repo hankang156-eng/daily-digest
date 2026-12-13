@@ -181,7 +181,7 @@ def triage_day(
         return result
 
     prompt = build_prompt(items, registry, digest_date, profile_text, max_new_threads)
-    response = client.complete(prompt, system=TRIAGE_SYSTEM, schema=TRIAGE_SCHEMA, effort=effort)
+    response = client.complete(prompt, system=TRIAGE_SYSTEM, schema=TRIAGE_SCHEMA, effort=effort, label="triage")
     if not isinstance(response, dict):
         return result
     result["ok"] = True

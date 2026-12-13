@@ -31,6 +31,7 @@ data/digest_archives/blog_cache.json
 output/ranker_diagnostics/nyt_archive/
 output/digest_json/
 output/ranker_diagnostics/comprehension_cache.json
+output/ranker_diagnostics/comprehension_usage.jsonl
 output/ranker_diagnostics/article_text_cache.json
 output/ranker_diagnostics/article_overview_cache.json
 output/ranker_diagnostics/article_reading_stats_cache.json

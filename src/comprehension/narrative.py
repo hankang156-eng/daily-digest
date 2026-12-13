@@ -139,7 +139,7 @@ def narrate_day(registry, digest_date, client, items_by_key=None, profile_text="
     if not moved:
         return {}
     prompt = build_prompt(moved, digest_date, items_by_key, profile_text)
-    response = client.complete(prompt, system=NARRATIVE_SYSTEM, schema=NARRATIVE_SCHEMA, effort=effort)
+    response = client.complete(prompt, system=NARRATIVE_SYSTEM, schema=NARRATIVE_SCHEMA, effort=effort, label="narrative")
     if not isinstance(response, dict):
         return {}
 
