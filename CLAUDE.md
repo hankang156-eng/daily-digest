@@ -84,7 +84,7 @@ bash scripts/setup_launchagent.sh
 
 API keys live in a gitignored `.env` at the repo root (template: `.env.example`). `scripts/run_digest.sh` sources `.env` near the top, so both manual and scheduled (LaunchAgent) runs pick up keys without an `EnvironmentVariables` block in the plist. Relevant keys: `GEMINI_API_KEY`, `NYT_API_KEY`, `ANTHROPIC_API_KEY`.
 
-Note that `.env` lives at the *repo root* and is gitignored, so a git worktree does not have one — run tools from a worktree with the keys sourced explicitly (`set -a; . ../../../.env; set +a`) or they will silently produce no summaries. `ANTHROPIC_API_KEY` powers both the optional Claude overviews and the whole comprehension layer.
+Note that `.env` lives at the *repo root* and is gitignored, so a git worktree does not have one — run tools from a worktree with the keys sourced explicitly (`set -a; . ../../../.env; set +a`) or they will silently produce no summaries. `ANTHROPIC_API_KEY` powers the optional Claude overviews, and the comprehension layer only when its backend is `api` (see Comprehension Layer → Backend).
 
 NYT items always show their RSS **abstract** (`fill_nyt_abstracts`, free, no LLM), rendered as "Abstract:". The richer LLM **"Overview:"** is controlled by `--model`; default is **gemini** so the daily cron generates overviews automatically (pass `--model none` for abstract-only). With `gemini`: NYT and blogs get a Gemini overview (`gemini-3.5-flash`, fallback to `gemini-3.1-flash-lite` on 429/503, retry/backoff + per-call throttle). With `claude-sonnet`/`claude-opus` (requires `--sections`): blogs and the listed NYT sections get Claude; other NYT sections fall back to Gemini. WSJ is no longer fetched (NYT-only ranker).
 
@@ -137,6 +137,26 @@ changing models. Output tokens include thinking, which is most of the cost. A
 "credit balance is too low" 400 means the Console organization behind
 `ANTHROPIC_API_KEY` is out of API credits; claude.ai subscription usage credits do
 not fund the API.
+
+**Backend.** `settings.comprehension.backend` is `claude-code` (default in config):
+each call runs `claude -p` and bills the **claude.ai plan** through Claude Code's own
+login, sharing its usage limits with interactive use. `api` bills
+`ANTHROPIC_API_KEY`. With `api_fallback` on, the first Claude Code failure (CLI
+missing, logged out, plan limit hit) switches the rest of that run to the API.
+`--backend` overrides it per run. Three things the CLI call depends on, all in
+`llm.py`:
+
+- `CLAUDE_CODE_ISOLATION` strips plugins, MCP servers, skills, settings and tools.
+  Without it every call carried ~55k tokens of Claude Code context.
+- Never `--bare`: it skips Keychain reads, which is where the plan login lives.
+- `ANTHROPIC_API_KEY`/`ANTHROPIC_AUTH_TOKEN` are removed from the subprocess
+  environment (`run_digest.sh` sources `.env`), or Claude Code would bill the API.
+
+`find_claude_bin` checks `~/.local/bin/claude` directly because launchd's PATH omits
+it. Whether the Keychain login is readable during the 6:00 DarkWake run is
+unverified; if not, the run falls back to the API and logs why. The ledger's
+`backend` field says which one answered; `cost_usd` is the API-equivalent price
+either way.
 
 **Two-track corpus.** `ai-at-large` (the AI conversation everyone is having) and
 `ai-infra` (data-center power, rack electrical architecture, power semiconductors,

@@ -26,6 +26,7 @@ from src.comprehension import (  # noqa: E402
     deepread, narrative, render, republish, sources, store, triage, weekly,
 )
 from src.comprehension.llm import (  # noqa: E402
+    BACKENDS,
     DEFAULT_DAILY_MODEL,
     DEFAULT_EFFORT,
     DEFAULT_WEEKLY_MODEL,
@@ -44,6 +45,9 @@ DEFAULT_SETTINGS = {
     "model": DEFAULT_DAILY_MODEL,
     "weekly_model": DEFAULT_WEEKLY_MODEL,
     "effort": DEFAULT_EFFORT,
+    # "claude-code" bills the claude.ai plan through `claude -p`; "api" bills ANTHROPIC_API_KEY.
+    "backend": "api",
+    "api_fallback": True,
     "max_new_threads": triage.DEFAULT_MAX_NEW_THREADS,
     "max_deep_reads": deepread.DEFAULT_MAX_DEEP_READS,
     "dormant_after_days": store.DEFAULT_DORMANT_AFTER_DAYS,
@@ -198,6 +202,8 @@ def run_weekly(args, settings, registry):
     client = ClaudeClient(
         model=args.model or weekly.default_weekly_model(settings),
         effort=args.effort or "high",
+        backend=args.backend or settings["backend"],
+        api_fallback=settings["api_fallback"],
         cache={} if args.no_cache else None,
         cache_path=None if args.no_cache else CACHE_FILE,
     )
@@ -256,6 +262,7 @@ def parse_args(argv=None):
     parser.add_argument("--max-deep-reads", type=int, help="Cap on items fetched and read in full per day.")
     parser.add_argument("--model", help="Override the model id for this run.")
     parser.add_argument("--effort", choices=("low", "medium", "high", "xhigh", "max"), help="Override effort.")
+    parser.add_argument("--backend", choices=BACKENDS, help="Override settings.comprehension.backend: claude-code (plan) or api.")
     parser.add_argument("--max-new-threads", type=int, help="Per-run cap on newly opened threads.")
     parser.add_argument("--threads-file", default=str(THREADS_FILE), help="Path to the thread registry.")
     parser.add_argument("--profile", default=str(READER_PROFILE_FILE), help="Path to the reader profile.")
@@ -295,6 +302,8 @@ def main(argv=None):
         settings["model"] = args.model
     if args.effort:
         settings["effort"] = args.effort
+    if args.backend:
+        settings["backend"] = args.backend
     if args.max_new_threads is not None:
         settings["max_new_threads"] = args.max_new_threads
     if args.max_deep_reads is not None:
@@ -303,6 +312,8 @@ def main(argv=None):
     client = ClaudeClient(
         model=settings["model"],
         effort=settings["effort"],
+        backend=settings["backend"],
+        api_fallback=settings["api_fallback"],
         cache={} if args.no_cache else None,
         cache_path=None if args.no_cache else CACHE_FILE,
     )

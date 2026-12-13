@@ -10,6 +10,8 @@
       "model": "claude-sonnet-5",
       "weekly_model": "claude-opus-5",
       "effort": "medium",
+      "backend": "claude-code",
+      "api_fallback": true,
       "max_new_threads": 3,
       "max_deep_reads": 8,
       "dormant_after_days": 21,

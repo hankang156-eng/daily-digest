@@ -19,7 +19,12 @@ Model/param notes for the current models (claude-sonnet-5 / claude-opus-5):
 import datetime
 import hashlib
 import json
+import os
+import shutil
+import subprocess
+import tempfile
 from pathlib import Path
+from types import SimpleNamespace
 
 from .paths import CACHE_FILE, USAGE_FILE
 from .store import load_json, write_json
@@ -60,6 +65,35 @@ CACHE_READ_MULTIPLIER = 0.1
 CACHE_WRITE_MULTIPLIER = 1.25
 USAGE_FIELDS = ("input_tokens", "output_tokens", "cache_read_input_tokens", "cache_creation_input_tokens")
 
+# backend="claude-code" runs each call through `claude -p`, which bills the
+# claude.ai plan via Claude Code's own login instead of an API Console org.
+# Without the isolation flags Claude Code sends every plugin, MCP tool and skill
+# along (measured: ~55k tokens of context for a two-line prompt, vs ~1.4k with
+# them). No --bare: it skips the Keychain, which is where the plan login lives.
+BACKENDS = ("api", "claude-code")
+CLAUDE_CODE_TIMEOUT = 900  # seconds; the weekly Opus essay is the slow one
+CLAUDE_CODE_ISOLATION = [
+    "--tools", "",
+    "--restricted",
+    "--strict-mcp-config", "--mcp-config", '{"mcpServers":{}}',
+    "--disable-slash-commands",
+    "--setting-sources", "",
+    "--exclude-dynamic-system-prompt-sections",
+    "--no-session-persistence",
+]
+# Present in the run's environment because run_digest.sh sources .env; Claude
+# Code would bill the API with them rather than use the plan login.
+CLAUDE_CODE_STRIPPED_ENV = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")
+
+
+def find_claude_bin():
+    """The Claude Code CLI. launchd's PATH omits ~/.local/bin, so check it directly."""
+    found = shutil.which("claude")
+    if found:
+        return found
+    fallback = Path.home() / ".local" / "bin" / "claude"
+    return str(fallback) if fallback.exists() else None
+
 
 def estimate_cost(model, usage):
     """Estimated USD for one response's usage dict, or None for an unpriced model."""
@@ -93,8 +127,17 @@ class ClaudeClient:
         failure_limit=FAILURE_LIMIT,
         verbose=True,
         client=None,
+        backend="api",
+        api_fallback=True,
+        claude_bin=None,
+        runner=None,
     ):
         self.model = model
+        self.backend = backend if backend in BACKENDS else "api"
+        self.api_fallback = api_fallback
+        self._use_claude_code = self.backend == "claude-code"
+        self._claude_bin = claude_bin
+        self._runner = runner or subprocess.run
         self.effort = effort if effort in EFFORT_LEVELS else DEFAULT_EFFORT
         self.max_retries = max_retries
         self.failure_limit = failure_limit
@@ -180,27 +223,40 @@ class ClaudeClient:
         if self.tripped:
             self._log(f"skipping call: {self._failures} failures this run")
             return None
-        if self.client is None:
-            self._log(f"skipping call: {self._client_error}")
-            return None
 
-        request = {
-            "model": self.model,
-            "max_tokens": max_tokens,
-            "output_config": {"effort": effort},
-            "messages": [{"role": "user", "content": prompt}],
-        }
-        if system:
-            request["system"] = system
-        if schema:
-            request["output_config"]["format"] = {"type": "json_schema", "schema": schema}
+        response = None
+        if self._use_claude_code:
+            response = self._claude_code_call(prompt, system, effort, schema)
+            if response is None:
+                if not self.api_fallback:
+                    self._failures += 1
+                    return None
+                # One failure usually means the CLI cannot answer at all (not
+                # installed, logged out, plan limit), so stop paying its startup.
+                self._use_claude_code = False
+                self._log("falling back to the API for the rest of this run")
 
-        try:
-            response = self.client.messages.create(**request)
-        except Exception as e:
-            self._failures += 1
-            self._log(f"call failed ({type(e).__name__}): {e}")
-            return None
+        if response is None:
+            if self.client is None:
+                self._log(f"skipping call: {self._client_error}")
+                return None
+            request = {
+                "model": self.model,
+                "max_tokens": max_tokens,
+                "output_config": {"effort": effort},
+                "messages": [{"role": "user", "content": prompt}],
+            }
+            if system:
+                request["system"] = system
+            if schema:
+                request["output_config"]["format"] = {"type": "json_schema", "schema": schema}
+
+            try:
+                response = self.client.messages.create(**request)
+            except Exception as e:
+                self._failures += 1
+                self._log(f"call failed ({type(e).__name__}): {e}")
+                return None
 
         self.calls += 1
         # Record before any early return: a refusal or bad JSON is billed too.
@@ -230,6 +286,53 @@ class ClaudeClient:
 
     # --- internals ---------------------------------------------------------
 
+    def _claude_code_call(self, prompt, system, effort, schema):
+        """One `claude -p` call shaped like an SDK response, or None on any failure."""
+        claude_bin = self._claude_bin or find_claude_bin()
+        if not claude_bin:
+            self._log("Claude Code CLI not found")
+            return None
+        args = [claude_bin, "-p", "--model", self.model, "--effort", effort, "--output-format", "json"]
+        if system:
+            args += ["--system-prompt", system]
+        if schema:
+            args += ["--json-schema", json.dumps(schema)]
+        args += CLAUDE_CODE_ISOLATION
+        env = {k: v for k, v in os.environ.items() if k not in CLAUDE_CODE_STRIPPED_ENV}
+        try:
+            # An empty working folder, so no project CLAUDE.md is picked up.
+            with tempfile.TemporaryDirectory() as workdir:
+                proc = self._runner(
+                    args, input=prompt, capture_output=True, text=True,
+                    env=env, cwd=workdir, timeout=CLAUDE_CODE_TIMEOUT,
+                )
+        except Exception as e:
+            self._log(f"Claude Code call failed ({type(e).__name__}): {e}")
+            return None
+        if proc.returncode != 0:
+            self._log(f"Claude Code exited {proc.returncode}: {(proc.stderr or proc.stdout or '').strip()[:300]}")
+            return None
+        try:
+            payload = json.loads(proc.stdout)
+        except json.JSONDecodeError as e:
+            self._log(f"Claude Code output was not JSON: {e}")
+            return None
+        if payload.get("is_error"):
+            self._log(f"Claude Code returned an error ({payload.get('subtype')}): {str(payload.get('result'))[:300]}")
+            return None
+
+        if schema and payload.get("structured_output") is not None:
+            text = json.dumps(payload["structured_output"])
+        else:
+            text = payload.get("result") or ""
+        usage = payload.get("usage") or {}
+        return SimpleNamespace(
+            content=[SimpleNamespace(type="text", text=text)] if text else [],
+            stop_reason="end_turn",
+            usage=SimpleNamespace(**{field: usage.get(field, 0) for field in USAGE_FIELDS}),
+            backend="claude-code",
+        )
+
     def _record_usage(self, response, label, effort):
         raw = getattr(response, "usage", None)
         if raw is None:
@@ -243,6 +346,7 @@ class ClaudeClient:
             "at": datetime.datetime.now().isoformat(timespec="seconds"),
             "tag": self.tag,
             "label": label,
+            "backend": getattr(response, "backend", "api"),
             "model": self.model,
             "effort": effort,
             "stop_reason": getattr(response, "stop_reason", None),
