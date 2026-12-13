@@ -1,6 +1,6 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-12 · 12344 items*
+*Last updated: 2026-12-12 · 12365 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
@@ -247,6 +247,27 @@
 | 2026-12-07 | Tesla and SpaceX End Merger Talks, for Now | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-07 | [link](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60) |
 | 2026-12-07 | Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-07 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/) |
 | 2026-12-07 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
+| 2026-12-04 | Did AI rediscover a cryptographic attack NSA had known since 2015? | HN | Technology | tech | 2026-12-04 | [link](https://an.dywa.ng/ecc.html) |
+| 2026-12-04 | My OpenAI Dot made a discovery without me asking | HN | Technology | tech | 2026-12-04 | [link](https://echo.ls/dots-cwc/) |
+| 2026-12-04 | Intellectual Debt After Generative AI | HN | Technology | tech | 2026-12-04 | [link](https://www.noemamag.com/intellectual-debt-after-generative-ai/) |
+| 2026-12-04 | Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit | HN | Technology | tech | 2026-12-04 | [link](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/) |
+| 2026-12-04 | Owls in Towels | HN | Technology | tech | 2026-12-04 | [link](https://owlsintowels.org/) |
+| 2026-12-04 | Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) | HN | Technology | tech | 2026-12-04 | [link](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) |
+| 2026-12-04 | CleanYourTV: Remove Ads and Bloat from Android TV and Google TV | HN | Technology | tech | 2026-12-04 | [link](https://cleanyour.tv) |
+| 2026-12-04 | Richest 0.01% of Americans now hold more than in 1929 | HN | Technology | tech | 2026-12-04 | [link](https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j) |
+| 2026-12-04 | Into which trinitarian heresy hath ye fallen? | HN | Technology | tech | 2026-12-04 | [link](https://blesswrong.com) |
+| 2026-12-04 | Keeping HTTPS Connections Safe in Chrome | HN | Technology | tech | 2026-12-04 | [link](https://blog.google/security/keeping-https-connections-safe-in-chrome/) |
+| 2026-12-04 | I just heard from a reliable source that ECC P-256 was broken | HN | Technology | tech | 2026-12-04 | [link](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) |
+| 2026-12-04 | Avoiding embarrassment is getting expensive | HN | Technology | tech | 2026-12-04 | [link](https://tornikeo.com/avoiding-embarrassment/) |
+| 2026-12-04 | Claude still falls for old jailbreak exploits | HN | Technology | tech | 2026-12-04 | [link](https://spectrum.ieee.org/anthropic-ipo-security) |
+| 2026-12-04 | How I almost found the eMudhra d=4 Private Key | HN | Technology | tech | 2026-12-04 | [link](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) |
+| 2026-12-04 | Why aren't we working less? | HN | Technology | tech | 2026-12-04 | [link](https://teodordermendzhiev.com/writing/why-arent-we-working-less/) |
+| 2026-12-04 | How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 | HN | Technology | tech | 2026-12-04 | [link](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) |
+| 2026-12-04 | The Future of Transistor Wires Is the Topological Conductor | IEEE Spectrum Semiconductors · AI Infrastructure | Infrastructure | tech | 2026-12-04 | [link](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors) |
+| 2026-12-04 | Talk Python: Hello Python 3.15, now we can use 3.11 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-04 | [link](https://simonwillison.net/2026/Dec/4/talk-python/) |
+| 2026-12-04 | Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-04 | [link](https://simonwillison.net/2026/Dec/4/datasette-lite/) |
+| 2026-12-04 | Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-04 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/) |
+| 2026-12-04 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-03 | I wish we’d stop talking about how we’re going to cure cancer | HN | Technology | tech | 2026-12-03 | [link](https://www.science.org/content/blog-post/stop-it-just-stop-it) |
 | 2026-12-03 | Prelude 9B open European model | HN | Technology | tech | 2026-12-03 | [link](https://openeurollm.eu/blog/prelude-announcement) |
 | 2026-12-03 | Rex is now available to everyone | HN | Technology | tech | 2026-12-03 | [link](https://www.superlogical.com/updates/rex-available-to-everyone) |

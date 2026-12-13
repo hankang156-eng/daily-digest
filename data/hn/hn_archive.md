@@ -1,6 +1,6 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-12 · 571 days · 5710 stories*
+*Last updated: 2026-12-12 · 572 days · 5720 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
@@ -54,6 +54,16 @@
 | 2026-12-07 | Monday | 8 | Ask HN: Were you notified by DoorDash about its 274M-account data breach? | 560 | 163 | Technology | [link](https://news.ycombinator.com/item?id=50795410) · [HN](https://news.ycombinator.com/item?id=50795410) |
 | 2026-12-07 | Monday | 9 | Critical Vulnerability Chain in TeamViewer Clients | 556 | 149 | Technology | [link](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) · [HN](https://news.ycombinator.com/item?id=50793983) |
 | 2026-12-07 | Monday | 10 | P-256, Workhorse Elliptic Curve, Dies at 29 | 460 | 164 | Technology | [link](https://www.int08h.com/post/p-256-obituary/) · [HN](https://news.ycombinator.com/item?id=50794739) |
+| 2026-12-04 | Friday | 1 | Did AI rediscover a cryptographic attack NSA had known since 2015? | 1009 | 680 | Technology | [link](https://an.dywa.ng/ecc.html) · [HN](https://news.ycombinator.com/item?id=50762585) |
+| 2026-12-04 | Friday | 2 | My OpenAI Dot made a discovery without me asking | 818 | 440 | Technology | [link](https://echo.ls/dots-cwc/) · [HN](https://news.ycombinator.com/item?id=50768834) |
+| 2026-12-04 | Friday | 3 | Intellectual Debt After Generative AI | 750 | 500 | Technology | [link](https://www.noemamag.com/intellectual-debt-after-generative-ai/) · [HN](https://news.ycombinator.com/item?id=50757517) |
+| 2026-12-04 | Friday | 4 | Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit | 722 | 305 | Technology | [link](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/) · [HN](https://news.ycombinator.com/item?id=50759957) |
+| 2026-12-04 | Friday | 5 | Owls in Towels | 637 | 61 | Technology | [link](https://owlsintowels.org/) · [HN](https://news.ycombinator.com/item?id=50761662) |
+| 2026-12-04 | Friday | 6 | Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) | 628 | 357 | Technology | [link](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) · [HN](https://news.ycombinator.com/item?id=50760520) |
+| 2026-12-04 | Friday | 7 | CleanYourTV: Remove Ads and Bloat from Android TV and Google TV | 613 | 217 | Technology | [link](https://cleanyour.tv) · [HN](https://news.ycombinator.com/item?id=50762368) |
+| 2026-12-04 | Friday | 8 | Richest 0.01% of Americans now hold more than in 1929 | 600 | 479 | Technology | [link](https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j) · [HN](https://news.ycombinator.com/item?id=50761388) |
+| 2026-12-04 | Friday | 9 | Into which trinitarian heresy hath ye fallen? | 599 | 500 | Technology | [link](https://blesswrong.com) · [HN](https://news.ycombinator.com/item?id=50764235) |
+| 2026-12-04 | Friday | 10 | Keeping HTTPS Connections Safe in Chrome | 530 | 285 | Technology | [link](https://blog.google/security/keeping-https-connections-safe-in-chrome/) · [HN](https://news.ycombinator.com/item?id=50756729) |
 | 2026-12-03 | Thursday | 1 | I wish we’d stop talking about how we’re going to cure cancer | 1271 | 806 | Technology | [link](https://www.science.org/content/blog-post/stop-it-just-stop-it) · [HN](https://news.ycombinator.com/item?id=50744748) |
 | 2026-12-03 | Thursday | 2 | Prelude 9B open European model | 904 | 232 | Technology | [link](https://openeurollm.eu/blog/prelude-announcement) · [HN](https://news.ycombinator.com/item?id=50749376) |
 | 2026-12-03 | Thursday | 3 | Rex is now available to everyone | 886 | 302 | Technology | [link](https://www.superlogical.com/updates/rex-available-to-everyone) · [HN](https://news.ycombinator.com/item?id=50749139) |
