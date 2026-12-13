@@ -1,6 +1,6 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-12 · 12406 items*
+*Last updated: 2026-12-12 · 12426 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
@@ -263,6 +263,26 @@
 | 2026-12-05 | The 10 Levels of Shader Math | HN | Technology | tech | 2026-12-05 | [link](https://fragcoord.xyz/t/tf1bv2g5) |
 | 2026-12-05 | RSS Still Works | HN | Technology | tech | 2026-12-05 | [link](https://toolbox.rss.here.now/) |
 | 2026-12-05 | Gaia unveils two-billion-star map of our galaxy and beyond | HN | Technology | tech | 2026-12-05 | [link](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) |
+| 2026-12-05 | Scams, Lawsuits and Data Centers: The Man Married to Alice Huang | NYT · Business | Business | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html) |
+| 2026-12-05 | U.S.-China A.I. Race Creates a World of Nervous Spectators | NYT · U.S. | U.S. | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html) |
+| 2026-12-05 | Mamdani Has an Expensive Agenda. A Shaky Economy Could Pose Obstacles. | NYT · U.S. | U.S. | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/nyregion/mamdani-nyc-budget-ai.html) |
+| 2026-12-05 | Grand Theft Chips | NYT · Opinion | Opinion | opinion | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html) |
+| 2026-12-05 | The Fake A.I. Freakout We Fall for Every Time | NYT · Opinion | Opinion | opinion | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html) |
+| 2026-12-05 | Blanche Says There Is No Evidence Nvidia C.E.O. Was National Security Risk | NYT · Politics | Politics | news | 2026-12-06 | [link](https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html) |
+| 2026-12-05 | Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading | NYT · Business | Business | news | 2026-12-06 | [link](https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html) |
+| 2026-12-05 | Sympathy and Indignation in China After Huang’s Grilling in Congress | NYT · U.S. | U.S. | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html) |
+| 2026-12-05 | Congress Isn’t Done With Jensen Huang | NYT · DealBook | DealBook | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html) |
+| 2026-12-05 | A Stinging Defeat Forces Green Groups to Rethink Their Playbook | NYT · Energy & Environment | Energy & Environment | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html) |
+| 2026-12-05 | C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence | NYT · Politics | Politics | news | 2026-12-06 | [link](https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html) |
+| 2026-12-05 | A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children | NYT · Technology | Technology | news | 2026-12-06 | [link](https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html) |
+| 2026-12-05 | Are Tech Stocks a Bargain or Are They Heading for Trouble? | NYT · Business | Business | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html) |
+| 2026-12-05 | Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term? | NYT · Technology | Technology | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html) |
+| 2026-12-05 | A.I. Companies Are Doing Science Experiments. Regulate Them That Way. | NYT · Opinion | Opinion | opinion | 2026-12-06 | [link](https://www.nytimes.com/2026/12/06/opinion/ai-regulation-science-fda.html) |
+| 2026-12-05 | In Interview With Lawmakers, Nvidia’s C.E.O. Said ‘I Do Not Recall’ 138 Times | NYT · Technology | Technology | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html) |
+| 2026-12-05 | The Public Interrogation of Jensen Huang | NYT · U.S. | U.S. | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html) |
+| 2026-12-05 | Mangione Asks for 25-Year Sentence and Says He Is ‘Not a Hero’ | NYT · U.S. | U.S. | news | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html) |
+| 2026-12-05 | ‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St. | NYT · Business | Business | news | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html) |
+| 2026-12-05 | A Boom Built on Borrowed Money | NYT · Opinion | Opinion | opinion | 2026-12-04 | [link](https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html) |
 | 2026-12-05 | Quoting Joint statement from OpenAI and Anthropic | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-05 | [link](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) |
 | 2026-12-05 | Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-05 | [link](https://simonwillison.net/2026/Dec/5/datasette-agent/) |
 | 2026-12-05 | OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguel | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-05 | [link](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/) |
