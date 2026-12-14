@@ -1,9 +1,50 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-13 · 12469 items*
+*Last updated: 2026-12-14 · 12510 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-13 | Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release | HN | Technology | tech | 2026-12-13 | [link](https://gravitylinux.org/blog/m4-release/) |
+| 2026-12-13 | First steps on a new server | HN | Technology | tech | 2026-12-13 | [link](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/) |
+| 2026-12-13 | Young viewers are losing interest in AI-made content | HN | Technology | tech | 2026-12-13 | [link](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) |
+| 2026-12-13 | As medical bills crush Americans, healthcare CEOs take home $4.3B | HN | Technology | tech | 2026-12-13 | [link](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) |
+| 2026-12-13 | Disappearing White Christmas | HN | Technology | tech | 2026-12-13 | [link](https://www.adriankrebs.ch/blog/white-christmas/) |
+| 2026-12-13 | I’m leaving Canonical and planning to support open source software in Namibia | HN | Technology | tech | 2026-12-13 | [link](https://vurt.org/articles/leaving-canonical/) |
+| 2026-12-13 | AI is writing the equivalent of the public internet every 15 days | HN | Technology | tech | 2026-12-13 | [link](https://www.sid.ai/research/llm-output-vs-human-text) |
+| 2026-12-13 | Apple's password reset was offline with error 503 | HN | Technology | tech | 2026-12-13 | [link](https://iforgot.apple.com/) |
+| 2026-12-13 | I turned my hometown into a 144 km² open world by talking to an old Echo Dot | HN | Technology | tech | 2026-12-13 | [link](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) |
+| 2026-12-13 | Ask HN: Best podcasts of 2026? | HN | Technology | tech | 2026-12-13 | [link](https://news.ycombinator.com/item?id=50876124) |
+| 2026-12-13 | Memory safe C and C++, checked at compile time | HN | Technology | tech | 2026-12-13 | [link](https://safe-c-project.github.io/) |
+| 2026-12-13 | CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key | HN | Technology | tech | 2026-12-13 | [link](https://nvd.nist.gov/vuln/detail/cve-2026-146431) |
+| 2026-12-13 | Deterministic BitTorrent Infohashes for Open-Weight Models | HN | Technology | tech | 2026-12-13 | [link](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md) |
+| 2026-12-13 | Engineered fabric cools skin by up to 12°C in extreme heat | HN | Technology | tech | 2026-12-13 | [link](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat) |
+| 2026-12-13 | Ask HN: What are you working on? (December 2026) | HN | Technology | tech | 2026-12-13 | [link](https://news.ycombinator.com/item?id=50880426) |
+| 2026-12-13 | Global Azure Outage | HN | Technology | tech | 2026-12-13 | [link](https://azure.status.microsoft/en-us/status) |
+| 2026-12-13 | The Vast Shadow Stock Market That Most People Can’t Partake In | NYT · Technology | Technology | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html) |
+| 2026-12-13 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-13 | U.N. Outlines A.I.’s Potential for Child Harm in New Report | NYT · Technology | Technology | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) |
+| 2026-12-13 | The Big A.I. Safety Risk We’re Ignoring | NYT · Opinion | Opinion | opinion | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html) |
+| 2026-12-13 | The Electrical Grid That Couldn’t Stay Current | NYT · Business | Business | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html) |
+| 2026-12-13 | What to Know About the G20 Meeting of World Leaders | NYT · Politics | Politics | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html) |
+| 2026-12-13 | The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too | NYT · Business | Business | news | 2026-12-13 | [link](https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html) |
+| 2026-12-13 | Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’ | NYT · Business | Business | news | 2026-12-11 | [link](https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html) |
+| 2026-12-13 | Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House | NYT · Business | Business | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html) |
+| 2026-12-13 | Barack Obama’s Advice to the Incoming Democrats | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-12 | [link](https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html) |
+| 2026-12-13 | Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears | NYT · Politics | Politics | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html) |
+| 2026-12-13 | Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) |
+| 2026-12-13 | California Supreme Court Weighs Newsom Death Row Commutations | NYT · U.S. | U.S. | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html) |
+| 2026-12-13 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-13 | San Francisco Hosts a Jensen Huang Look-Alike Contest | NYT · Technology | Technology | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) |
+| 2026-12-13 | Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime | NYT · Technology | Technology | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html) |
+| 2026-12-13 | Obama on Musk, Altman and the Future of A.I. | NYT · Opinion | Opinion | opinion | 2026-12-12 | [link](https://www.nytimes.com/video/opinion/100000011322321/obama-on-musk-altman-and-the-future-of-ai.html) |
+| 2026-12-13 | A Hard Look at the Supreme Court | NYT · Opinion | Opinion | opinion | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/opinion/supreme-court-reform.html) |
+| 2026-12-13 | Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China | NYT · Technology | Technology | news | 2026-12-13 | [link](https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html) |
+| 2026-12-13 | Putting Socially Conscious Investments in 401(k) Plans Could Get Harder | NYT · Your Money | Your Money | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/24/your-money/401k-esg-rules.html) |
+| 2026-12-13 | Sponsored: Protect the old, isolate the new: Contamination control for hyperscale fit-outs | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-13 | [link](https://www.datacenterdynamics.com/en/opinions/protect-the-old-isolate-the-new-contamination-control-for-hyperscale-fit-outs/) |
+| 2026-12-13 | GPT-6.3 Astra is a beast at video creation and 3D modeling | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-13 | [link](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) |
+| 2026-12-13 | shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-13 | [link](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) |
+| 2026-12-13 | RSS to LinkedIn | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-13 | [link](https://shkspr.mobi/blog/2026/12/rss-to-linkedin/) |
+| 2026-12-13 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-12 | Search smuggling: AI rigs its research to prove its point | HN | Technology | tech | 2026-12-12 | [link](https://www.danshapiro.com/blog/2026/12/search-smuggling/) |
 | 2026-12-12 | I found re-used images in Alzheimer's papers | HN | Technology | tech | 2026-12-12 | [link](https://science.caseyhandmer.com/alzheimers/) |
 | 2026-12-12 | The abc conjecture [pdf] | HN | Technology | tech | 2026-12-12 | [link](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) |

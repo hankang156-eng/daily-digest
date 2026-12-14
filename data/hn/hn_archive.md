@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-13 · 574 days · 5740 stories*
+*Last updated: 2026-12-14 · 575 days · 5750 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-13 | Sunday | 1 | Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release | 571 | 258 | Technology | [link](https://gravitylinux.org/blog/m4-release/) · [HN](https://news.ycombinator.com/item?id=50880229) |
+| 2026-12-13 | Sunday | 2 | First steps on a new server | 551 | 253 | Technology | [link](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/) · [HN](https://news.ycombinator.com/item?id=50876802) |
+| 2026-12-13 | Sunday | 3 | Young viewers are losing interest in AI-made content | 515 | 623 | Technology | [link](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) · [HN](https://news.ycombinator.com/item?id=50883914) |
+| 2026-12-13 | Sunday | 4 | As medical bills crush Americans, healthcare CEOs take home $4.3B | 487 | 693 | Technology | [link](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) · [HN](https://news.ycombinator.com/item?id=50875995) |
+| 2026-12-13 | Sunday | 5 | Disappearing White Christmas | 454 | 253 | Technology | [link](https://www.adriankrebs.ch/blog/white-christmas/) · [HN](https://news.ycombinator.com/item?id=50874752) |
+| 2026-12-13 | Sunday | 6 | I’m leaving Canonical and planning to support open source software in Namibia | 453 | 113 | Technology | [link](https://vurt.org/articles/leaving-canonical/) · [HN](https://news.ycombinator.com/item?id=50882876) |
+| 2026-12-13 | Sunday | 7 | AI is writing the equivalent of the public internet every 15 days | 417 | 262 | Technology | [link](https://www.sid.ai/research/llm-output-vs-human-text) · [HN](https://news.ycombinator.com/item?id=50879862) |
+| 2026-12-13 | Sunday | 8 | Apple's password reset was offline with error 503 | 383 | 223 | Technology | [link](https://iforgot.apple.com/) · [HN](https://news.ycombinator.com/item?id=50875702) |
+| 2026-12-13 | Sunday | 9 | I turned my hometown into a 144 km² open world by talking to an old Echo Dot | 373 | 151 | Technology | [link](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) · [HN](https://news.ycombinator.com/item?id=50876644) |
+| 2026-12-13 | Sunday | 10 | Ask HN: Best podcasts of 2026? | 358 | 413 | Technology | [link](https://news.ycombinator.com/item?id=50876124) · [HN](https://news.ycombinator.com/item?id=50876124) |
 | 2026-12-12 | Saturday | 1 | Search smuggling: AI rigs its research to prove its point | 731 | 205 | Technology | [link](https://www.danshapiro.com/blog/2026/12/search-smuggling/) · [HN](https://news.ycombinator.com/item?id=50863065) |
 | 2026-12-12 | Saturday | 2 | The abc conjecture [pdf] | 563 | 525 | Technology | [link](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · [HN](https://news.ycombinator.com/item?id=50867875) |
 | 2026-12-12 | Saturday | 3 | I found re-used images in Alzheimer's papers | 546 | 246 | Technology | [link](https://science.caseyhandmer.com/alzheimers/) · [HN](https://news.ycombinator.com/item?id=50870018) |
