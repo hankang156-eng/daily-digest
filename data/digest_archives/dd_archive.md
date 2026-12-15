@@ -1,9 +1,56 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-14 · 12509 items*
+*Last updated: 2026-12-15 · 12556 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-14 | DeepSeek-v4.1-Flash-1214 | HN | Technology | tech | 2026-12-14 | [link](https://api-docs.deepseek.com/zh-cn/updates/) |
+| 2026-12-14 | GitHub Sponsors is still not paying thousands of dollars to open source devs | HN | Technology | tech | 2026-12-14 | [link](https://tadhglewis.dev/github-sponsors-not-paid/) |
+| 2026-12-14 | Skydive | HN | Technology | tech | 2026-12-14 | [link](https://openai.com/index/meet-skydive/) |
+| 2026-12-14 | Permission received from Arm to keep running this site | HN | Technology | tech | 2026-12-14 | [link](https://arm.jonpalmisc.com/?date=20261214) |
+| 2026-12-14 | HashiCorp HCP Terraform is still down after the weekend | HN | Technology | tech | 2026-12-14 | [link](https://status.hashicorp.com) |
+| 2026-12-14 | GPT-6.3 Astra is a beast at video creation and 3D modeling | HN | Technology | tech | 2026-12-14 | [link](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) |
+| 2026-12-14 | Ask HN: How do you deal with AI anxiety? | HN | Technology | tech | 2026-12-14 | [link](https://news.ycombinator.com/item?id=50890747) |
+| 2026-12-14 | Gemini Agent | HN | Technology | tech | 2026-12-14 | [link](https://gemini.google/overview/agent/) |
+| 2026-12-14 | Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log | HN | Technology | tech | 2026-12-14 | [link](https://github.com/google-antigravity/antigravity-cli/issues/1641) |
+| 2026-12-14 | Tell Congress: No ID Checks for Open Models | HN | Technology | tech | 2026-12-14 | [link](https://osaidefense.org/campaigns/stop-the-trace-act/) |
+| 2026-12-14 | No home | HN | Technology | tech | 2026-12-14 | [link](https://ethanmarcotte.com/wrote/no-home/) |
+| 2026-12-14 | Technical Review at Oxide | HN | Technology | tech | 2026-12-14 | [link](https://rfd.shared.oxide.computer/rfd/0801) |
+| 2026-12-14 | I cut GTA Online loading times by 70% (2021) | HN | Technology | tech | 2026-12-14 | [link](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/) |
+| 2026-12-14 | MacBooks can feel what you type: read keystrokes from the built-in motion sensor | HN | Technology | tech | 2026-12-14 | [link](https://github.com/ds-kimi/keytremor) |
+| 2026-12-14 | I got hacked and now treat local security with more care | HN | Technology | tech | 2026-12-14 | [link](https://mrlokans.work/posts/towards-a-more-secure-local-environment/) |
+| 2026-12-14 | Service Degradation on Microsoft 365 | HN | Technology | tech | 2026-12-14 | [link](https://status.cloud.microsoft/#2026-12-14) |
+| 2026-12-14 | U.N. Outlines A.I.’s Potential for Child Harm in New Report | NYT · Technology | Technology | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) |
+| 2026-12-14 | Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate. | NYT · Technology | Technology | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html) |
+| 2026-12-14 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-14 | The Deepening Challenges Facing A.I. Data Center Companies | NYT · Technology | Technology | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html) |
+| 2026-12-14 | Trump Media Shareholders Approve Merger With Nuclear Fusion Company | NYT · Business | Business | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html) |
+| 2026-12-14 | The Big A.I. Safety Risk We’re Ignoring | NYT · Opinion | Opinion | opinion | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html) |
+| 2026-12-14 | 2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang | NYT · Technology | Technology | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) |
+| 2026-12-14 | Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump | NYT · Politics | Politics | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html) |
+| 2026-12-14 | Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing | NYT · Business | Business | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html) |
+| 2026-12-14 | The Electrical Grid That Couldn’t Stay Current | NYT · Business | Business | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html) |
+| 2026-12-14 | Trump Uses Misleading Arguments to Push His D.C. Construction Projects | NYT · U.S. | U.S. | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html) |
+| 2026-12-14 | Barack Obama’s Advice to the Incoming Democrats | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-12 | [link](https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html) |
+| 2026-12-14 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-14 | Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) |
+| 2026-12-14 | Data Center Wars Coming to the Early States of 2028 Democratic Primary | NYT · Politics | Politics | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html) |
+| 2026-12-14 | Trump Administration Halts Disaster Aid to Minnesota | NYT · Energy & Environment | Energy & Environment | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html) |
+| 2026-12-14 | San Francisco Hosts a Jensen Huang Look-Alike Contest | NYT · Technology | Technology | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) |
+| 2026-12-14 | The Fake A.I. Freakout We Fall for Every Time | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html) |
+| 2026-12-14 | Grand Theft Chips | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-05 | [link](https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html) |
+| 2026-12-14 | Putting Socially Conscious Investments in 401(k) Plans Could Get Harder | NYT · Your Money | Your Money | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/24/your-money/401k-esg-rules.html) |
+| 2026-12-14 | GreenOak acquires Goldacre's data center development site in London - report | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-14 | [link](https://www.datacenterdynamics.com/en/news/greenoak-acquires-goldacres-data-center-development-site-in-london-report/) |
+| 2026-12-14 | Stack Infrastructure and OpenAI consider data center in Watford, UK | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-14 | [link](https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/) |
+| 2026-12-14 | Southeast utilities stymie regional transmission planning to boost profits: Complaint | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-14 | [link](https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/) |
+| 2026-12-14 | What PJM’s capacity auction is telling us about the electricity market: COO Stu Bresler | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-14 | [link](https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787/) |
+| 2026-12-14 | Quoting Sarah Drasner | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-14 | [link](https://simonwillison.net/2026/Dec/14/sarah-drasner/) |
+| 2026-12-14 | What utilities must balance in the year ahead | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-14 | [link](https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/) |
+| 2026-12-14 | Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-14 | [link](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) |
+| 2026-12-14 | TinyHand | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-14 | [link](https://tinyhand.app/) |
+| 2026-12-14 | Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-14 | [link](https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/) |
+| 2026-12-14 | Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-14 | [link](https://simonwillison.net/2026/Dec/14/refactoring-tables/) |
+| 2026-12-14 | View Rama's recent LinkedIn activity | LinkedIn | Business | social |  | [link](https://www.linkedin.com/in/ramar/recent-activity/all/) |
 | 2026-12-13 | Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release | HN | Technology | tech | 2026-12-13 | [link](https://gravitylinux.org/blog/m4-release/) |
 | 2026-12-13 | First steps on a new server | HN | Technology | tech | 2026-12-13 | [link](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/) |
 | 2026-12-13 | I’m leaving Canonical and planning to support open source software in Namibia | HN | Technology | tech | 2026-12-13 | [link](https://vurt.org/articles/leaving-canonical/) |

@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-14 · 575 days · 5750 stories*
+*Last updated: 2026-12-15 · 576 days · 5760 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-14 | Monday | 1 | DeepSeek-v4.1-Flash-1214 | 2185 | 915 | Technology | [link](https://api-docs.deepseek.com/zh-cn/updates/) · [HN](https://news.ycombinator.com/item?id=50889013) |
+| 2026-12-14 | Monday | 2 | GitHub Sponsors is still not paying thousands of dollars to open source devs | 1718 | 269 | Technology | [link](https://tadhglewis.dev/github-sponsors-not-paid/) · [HN](https://news.ycombinator.com/item?id=50888574) |
+| 2026-12-14 | Monday | 3 | Skydive | 1442 | 1225 | Technology | [link](https://openai.com/index/meet-skydive/) · [HN](https://news.ycombinator.com/item?id=50895017) |
+| 2026-12-14 | Monday | 4 | Permission received from Arm to keep running this site | 816 | 94 | Technology | [link](https://arm.jonpalmisc.com/?date=20261214) · [HN](https://news.ycombinator.com/item?id=50894458) |
+| 2026-12-14 | Monday | 5 | HashiCorp HCP Terraform is still down after the weekend | 648 | 396 | Technology | [link](https://status.hashicorp.com) · [HN](https://news.ycombinator.com/item?id=50889233) |
+| 2026-12-14 | Monday | 6 | GPT-6.3 Astra is a beast at video creation and 3D modeling | 646 | 289 | Technology | [link](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · [HN](https://news.ycombinator.com/item?id=50899404) |
+| 2026-12-14 | Monday | 7 | Ask HN: How do you deal with AI anxiety? | 631 | 711 | Technology | [link](https://news.ycombinator.com/item?id=50890747) · [HN](https://news.ycombinator.com/item?id=50890747) |
+| 2026-12-14 | Monday | 8 | Gemini Agent | 545 | 262 | Technology | [link](https://gemini.google/overview/agent/) · [HN](https://news.ycombinator.com/item?id=50893169) |
+| 2026-12-14 | Monday | 9 | Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log | 530 | 219 | Technology | [link](https://github.com/google-antigravity/antigravity-cli/issues/1641) · [HN](https://news.ycombinator.com/item?id=50888073) |
+| 2026-12-14 | Monday | 10 | Tell Congress: No ID Checks for Open Models | 494 | 102 | Technology | [link](https://osaidefense.org/campaigns/stop-the-trace-act/) · [HN](https://news.ycombinator.com/item?id=50892409) |
 | 2026-12-13 | Sunday | 1 | Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release | 571 | 258 | Technology | [link](https://gravitylinux.org/blog/m4-release/) · [HN](https://news.ycombinator.com/item?id=50880229) |
 | 2026-12-13 | Sunday | 2 | First steps on a new server | 551 | 253 | Technology | [link](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/) · [HN](https://news.ycombinator.com/item?id=50876802) |
 | 2026-12-13 | Sunday | 3 | Young viewers are losing interest in AI-made content | 515 | 623 | Technology | [link](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) · [HN](https://news.ycombinator.com/item?id=50883914) |
