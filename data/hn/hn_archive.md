@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-15 · 576 days · 5760 stories*
+*Last updated: 2026-12-16 · 577 days · 5770 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-15 | Tuesday | 1 | Researcher releases iOS zero-day after no response from Apple | 2226 | 1104 | Technology | [link](https://github.com/lostfnm/hotd0g) · [HN](https://news.ycombinator.com/item?id=50906571) |
+| 2026-12-15 | Tuesday | 2 | OpenPilot 1.0 | 894 | 315 | Technology | [link](https://blog.comma.ai/openpilot1.0/) · [HN](https://news.ycombinator.com/item?id=50909348) |
+| 2026-12-15 | Tuesday | 3 | We call upon Congress to protect open source and open-weight A.I. | 832 | 284 | Technology | [link](https://openintelligence.foundation/protect-open-models/) · [HN](https://news.ycombinator.com/item?id=50913048) |
+| 2026-12-15 | Tuesday | 4 | Rtings discovers TV firmware mentioning their name, used to cheat during testing [video] | 713 | 184 | Technology | [link](https://www.youtube.com/watch?v=1Lka-hNXP74) · [HN](https://news.ycombinator.com/item?id=50912948) |
+| 2026-12-15 | Tuesday | 5 | Ask HN: How do I stop getting dumber | 613 | 443 | Technology | [link](https://news.ycombinator.com/item?id=50906074) · [HN](https://news.ycombinator.com/item?id=50906074) |
+| 2026-12-15 | Tuesday | 6 | Principles of Loop Engineering | 563 | 381 | Technology | [link](https://jonathannen.com/principles-of-loop-engineering/) · [HN](https://news.ycombinator.com/item?id=50903585) |
+| 2026-12-15 | Tuesday | 7 | Go Contributions in the LLM Era | 443 | 160 | Technology | [link](https://go.dev/blog/llm-era) · [HN](https://news.ycombinator.com/item?id=50905666) |
+| 2026-12-15 | Tuesday | 8 | Gemini Decision 2 | 441 | 129 | Technology | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) · [HN](https://news.ycombinator.com/item?id=50911482) |
+| 2026-12-15 | Tuesday | 9 | Privacy and Security Notice: Health100 Personal Health Records Privacy Policy | 372 | 106 | Technology | [link](https://www.health100.com/phr_privacy_policy) · [HN](https://news.ycombinator.com/item?id=50910525) |
+| 2026-12-15 | Tuesday | 10 | I figured out how to handle cell phones in my classroom | 361 | 282 | Technology | [link](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) · [HN](https://news.ycombinator.com/item?id=50915069) |
 | 2026-12-14 | Monday | 1 | DeepSeek-v4.1-Flash-1214 | 2185 | 915 | Technology | [link](https://api-docs.deepseek.com/zh-cn/updates/) · [HN](https://news.ycombinator.com/item?id=50889013) |
 | 2026-12-14 | Monday | 2 | GitHub Sponsors is still not paying thousands of dollars to open source devs | 1718 | 269 | Technology | [link](https://tadhglewis.dev/github-sponsors-not-paid/) · [HN](https://news.ycombinator.com/item?id=50888574) |
 | 2026-12-14 | Monday | 3 | Skydive | 1442 | 1225 | Technology | [link](https://openai.com/index/meet-skydive/) · [HN](https://news.ycombinator.com/item?id=50895017) |

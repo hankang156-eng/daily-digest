@@ -1,9 +1,60 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-15 · 12556 items*
+*Last updated: 2026-12-16 · 12607 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-15 | Researcher releases iOS zero-day after no response from Apple | HN | Technology | tech | 2026-12-15 | [link](https://github.com/lostfnm/hotd0g) |
+| 2026-12-15 | OpenPilot 1.0 | HN | Technology | tech | 2026-12-15 | [link](https://blog.comma.ai/openpilot1.0/) |
+| 2026-12-15 | We call upon Congress to protect open source and open-weight A.I. | HN | Technology | tech | 2026-12-15 | [link](https://openintelligence.foundation/protect-open-models/) |
+| 2026-12-15 | Rtings discovers TV firmware mentioning their name, used to cheat during testing [video] | HN | Technology | tech | 2026-12-15 | [link](https://www.youtube.com/watch?v=1Lka-hNXP74) |
+| 2026-12-15 | Ask HN: How do I stop getting dumber | HN | Technology | tech | 2026-12-15 | [link](https://news.ycombinator.com/item?id=50906074) |
+| 2026-12-15 | Principles of Loop Engineering | HN | Technology | tech | 2026-12-15 | [link](https://jonathannen.com/principles-of-loop-engineering/) |
+| 2026-12-15 | Go Contributions in the LLM Era | HN | Technology | tech | 2026-12-15 | [link](https://go.dev/blog/llm-era) |
+| 2026-12-15 | Gemini Decision 2 | HN | Technology | tech | 2026-12-15 | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) |
+| 2026-12-15 | Privacy and Security Notice: Health100 Personal Health Records Privacy Policy | HN | Technology | tech | 2026-12-15 | [link](https://www.health100.com/phr_privacy_policy) |
+| 2026-12-15 | I figured out how to handle cell phones in my classroom | HN | Technology | tech | 2026-12-15 | [link](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) |
+| 2026-12-15 | Ask HN: Are you using your co-workers vibecoded tools? | HN | Technology | tech | 2026-12-15 | [link](https://news.ycombinator.com/item?id=50908326) |
+| 2026-12-15 | ZRuby: A Ruby Implementation in Zig | HN | Technology | tech | 2026-12-15 | [link](https://github.com/tenderlove/zruby) |
+| 2026-12-15 | Ask HN: Is Hacker News getting slower? | HN | Technology | tech | 2026-12-15 | [link](https://news.ycombinator.com/item?id=50910683) |
+| 2026-12-15 | AI was cheap until we couldn't work without it | HN | Technology | tech | 2026-12-15 | [link](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) |
+| 2026-12-15 | AI attack tools are making margin calls on tech debt | HN | Technology | tech | 2026-12-15 | [link](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) |
+| 2026-12-15 | The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB | HN | Technology | tech | 2026-12-15 | [link](https://jo3-l.dev/posts/chonky-sdk/) |
+| 2026-12-15 | Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate. | NYT · Technology | Technology | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html) |
+| 2026-12-15 | The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China | NYT · Politics | Politics | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html) |
+| 2026-12-15 | How Hackers Are Stealing Your Deepest Secrets | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html) |
+| 2026-12-15 | Is Oracle’s Good News Enough to Bolster the A.I. Rally? | NYT · Business | Business | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html) |
+| 2026-12-15 | 2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang | NYT · Technology | Technology | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) |
+| 2026-12-15 | U.N. Outlines A.I.’s Potential for Child Harm in New Report | NYT · Technology | Technology | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) |
+| 2026-12-15 | The Big A.I. Safety Risk We’re Ignoring | NYT · Opinion | Opinion | opinion | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html) |
+| 2026-12-15 | The Deepening Challenges Facing A.I. Data Center Companies | NYT · Technology | Technology | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html) |
+| 2026-12-15 | Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns | NYT · Business | Business | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) |
+| 2026-12-15 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-15 | Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth | NYT · Business | Business | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html) |
+| 2026-12-15 | Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question. | NYT · Business | Business | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html) |
+| 2026-12-15 | What Should Democrats Do Now? Look to the Pelosi Model. | NYT · Opinion | Opinion | opinion | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/opinion/democrats-congress-midterms-promise.html) |
+| 2026-12-15 | State Prosecutions of Federal Agents Face Legal and Practical Hurdles | NYT · U.S. | U.S. | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/15/us/federal-agents-ice-prosecutions.html) |
+| 2026-12-15 | How Russian Operators Used AI to Lure Foreigners Into War in Ukraine | NYT · Politics | Politics | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html) |
+| 2026-12-15 | China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality | NYT · U.S. | U.S. | opinion | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html) |
+| 2026-12-15 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-15 | What Comes Next in the Case Against Jesus Ochoa? | NYT · U.S. | U.S. | opinion | 2026-12-15 | [link](https://www.nytimes.com/2026/12/15/us/jesus-ochoa-pretti-shooting-case.html) |
+| 2026-12-15 | Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling | NYT · Technology | Technology | news | 2026-12-10 | [link](https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) |
+| 2026-12-15 | When Disaster Aid Suddenly Stops | NYT · Energy & Environment | Energy & Environment | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html) |
+| 2026-12-15 | Introducing Pwned Rewind: Your Data Breach History in Review | Troy Hunt · Security & Privacy | Security | tech | 2026-12-15 | [link](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/) |
+| 2026-12-15 | Digital Realty closes out $1.4bn for North America strategy with $600m APG investment | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-15 | [link](https://www.datacenterdynamics.com/en/news/digital-realty-closes-out-14bn-for-north-america-strategy-with-600m-apg-investment/) |
+| 2026-12-15 | New York orders utilities to improve encryption, develop manual operation plans | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-15 | [link](https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/) |
+| 2026-12-15 | Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-15 | [link](https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/) |
+| 2026-12-15 | What a hydrogen storage project taught us about community engagement: Kit Carson CEO | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-15 | [link](https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508/) |
+| 2026-12-15 | The AI power outlook for 2027: Can clean energy keep up? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-15 | [link](https://www.latitudemedia.com/news/open-circuit-the-ai-power-outlook-for-2027-can-clean-energy-keep-up/) |
+| 2026-12-15 | Four questions coming out of Texas’ Batch Zero audit | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-15 | [link](https://www.latitudemedia.com/news/four-questions-coming-out-of-texas-batch-zero-audit/) |
+| 2026-12-15 | Weekly Update 534: Live from Vienna, all the week’s data breaches | Troy Hunt · Security & Privacy | Security | tech | 2026-12-15 | [link](https://www.troyhunt.com/weekly-update-534/) |
+| 2026-12-15 | Ask HN: How do I stop getting dumber | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-15 | [link](https://simonwillison.net/2026/Dec/15/hn-50906511/) |
+| 2026-12-15 | By the Way, Those Siri AI By-the-Way’s Suck | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-15 | [link](https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates) |
+| 2026-12-15 | [Sponsor] WorkOS: Give AI Agents Their Own Identity | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-15 | [link](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) |
+| 2026-12-15 | Gadget Review: Thermal Master's THOR ★★★★☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-15 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/) |
+| 2026-12-15 | Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-15 | [link](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) |
+| 2026-12-15 | The Secret Pipe Saving Europe’s Most Fairytale Lake | YouTube · Practical Engineering | General | video | 2026-12-15 | [link](https://www.youtube.com/watch?v=WH4E2UaiTiQ) |
+| 2026-12-15 | A simple way to measure the intelligence of an AI model. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/ga9Xrzr3) |
 | 2026-12-14 | DeepSeek-v4.1-Flash-1214 | HN | Technology | tech | 2026-12-14 | [link](https://api-docs.deepseek.com/zh-cn/updates/) |
 | 2026-12-14 | GitHub Sponsors is still not paying thousands of dollars to open source devs | HN | Technology | tech | 2026-12-14 | [link](https://tadhglewis.dev/github-sponsors-not-paid/) |
 | 2026-12-14 | Skydive | HN | Technology | tech | 2026-12-14 | [link](https://openai.com/index/meet-skydive/) |
