@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-16 · 577 days · 5770 stories*
+*Last updated: 2026-12-17 · 578 days · 5780 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-16 | Wednesday | 1 | The end of Anna's Archive | 3305 | 793 | Technology | [link](https://annas-archive.gl/) · [HN](https://news.ycombinator.com/item?id=50924202) |
+| 2026-12-16 | Wednesday | 2 | Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving | 1657 | 637 | Technology | [link](https://news.ycombinator.com/item?id=50927980) · [HN](https://news.ycombinator.com/item?id=50927980) |
+| 2026-12-16 | Wednesday | 3 | I don't want your goddamn Claude output | 1579 | 711 | Technology | [link](https://news.ycombinator.com/item?id=50927814) · [HN](https://news.ycombinator.com/item?id=50927814) |
+| 2026-12-16 | Wednesday | 4 | Own Your Phone | 1301 | 349 | Technology | [link](https://www.ownyourphone.org/) · [HN](https://news.ycombinator.com/item?id=50925154) |
+| 2026-12-16 | Wednesday | 5 | Gemini Titanium | 710 | 324 | Technology | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · [HN](https://news.ycombinator.com/item?id=50921547) |
+| 2026-12-16 | Wednesday | 6 | Internet Friends | 604 | 129 | Technology | [link](https://xkcd.com/3338/) · [HN](https://news.ycombinator.com/item?id=50924121) |
+| 2026-12-16 | Wednesday | 7 | Google to pay $1B, let schools opt out of AI mode in FTC settlement | 599 | 235 | Technology | [link](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) · [HN](https://news.ycombinator.com/item?id=50921426) |
+| 2026-12-16 | Wednesday | 8 | 10 years after "stop training radiologists", AI fails 81-93% of full CT reports | 569 | 344 | Technology | [link](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) · [HN](https://news.ycombinator.com/item?id=50917761) |
+| 2026-12-16 | Wednesday | 9 | Opensky – Open-source alternative to OpenAI Skydive | 528 | 136 | Technology | [link](https://github.com/saadkamal/opensky) · [HN](https://news.ycombinator.com/item?id=50920909) |
+| 2026-12-16 | Wednesday | 10 | AI undermines decades of research on effective problem solving | 525 | 216 | Technology | [link](https://www.fast.ai/posts/2026-12-09-problem-finding/) · [HN](https://news.ycombinator.com/item?id=50921804) |
 | 2026-12-15 | Tuesday | 1 | Researcher releases iOS zero-day after no response from Apple | 2226 | 1104 | Technology | [link](https://github.com/lostfnm/hotd0g) · [HN](https://news.ycombinator.com/item?id=50906571) |
 | 2026-12-15 | Tuesday | 2 | OpenPilot 1.0 | 894 | 315 | Technology | [link](https://blog.comma.ai/openpilot1.0/) · [HN](https://news.ycombinator.com/item?id=50909348) |
 | 2026-12-15 | Tuesday | 3 | We call upon Congress to protect open source and open-weight A.I. | 832 | 284 | Technology | [link](https://openintelligence.foundation/protect-open-models/) · [HN](https://news.ycombinator.com/item?id=50913048) |

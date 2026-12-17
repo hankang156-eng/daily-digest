@@ -1,9 +1,61 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-16 · 12607 items*
+*Last updated: 2026-12-17 · 12659 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-16 | The end of Anna's Archive | HN | Technology | tech | 2026-12-16 | [link](https://annas-archive.gl/) |
+| 2026-12-16 | Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving | HN | Technology | tech | 2026-12-16 | [link](https://news.ycombinator.com/item?id=50927980) |
+| 2026-12-16 | I don't want your goddamn Claude output | HN | Technology | tech | 2026-12-16 | [link](https://news.ycombinator.com/item?id=50927814) |
+| 2026-12-16 | Own Your Phone | HN | Technology | tech | 2026-12-16 | [link](https://www.ownyourphone.org/) |
+| 2026-12-16 | Gemini Titanium | HN | Technology | tech | 2026-12-16 | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) |
+| 2026-12-16 | Internet Friends | HN | Technology | tech | 2026-12-16 | [link](https://xkcd.com/3338/) |
+| 2026-12-16 | Google to pay $1B, let schools opt out of AI mode in FTC settlement | HN | Technology | tech | 2026-12-16 | [link](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) |
+| 2026-12-16 | 10 years after "stop training radiologists", AI fails 81-93% of full CT reports | HN | Technology | tech | 2026-12-16 | [link](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) |
+| 2026-12-16 | Opensky – Open-source alternative to OpenAI Skydive | HN | Technology | tech | 2026-12-16 | [link](https://github.com/saadkamal/opensky) |
+| 2026-12-16 | AI undermines decades of research on effective problem solving | HN | Technology | tech | 2026-12-16 | [link](https://www.fast.ai/posts/2026-12-09-problem-finding/) |
+| 2026-12-16 | Allstate has been attacked almost continuously by AI tools | HN | Technology | tech | 2026-12-16 | [link](https://www.allstate.com/serviceupdate) |
+| 2026-12-16 | Tapping Don't Allow did not stop an app from accessing camera in iOS | HN | Technology | tech | 2026-12-16 | [link](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) |
+| 2026-12-16 | Micron and Apple expand partnership with American-made memory | HN | Technology | tech | 2026-12-16 | [link](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) |
+| 2026-12-16 | Windscribe Is Leaving Canada | HN | Technology | tech | 2026-12-16 | [link](https://windscribe.com/blog/windscribe-is-leaving-canada/) |
+| 2026-12-16 | Volumetric clouds in WebGL 2, rendered in real time in the browser | HN | Technology | tech | 2026-12-16 | [link](https://cloud-lab-lovis.vercel.app) |
+| 2026-12-16 | Linux privilege escalation on every kernel from v4.20 | HN | Technology | tech | 2026-12-16 | [link](https://seclists.org/oss-sec/2026/q4/1214) |
+| 2026-12-16 | States Sue A.I. Companies Over ‘Ultrahazardous Activity’ | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html) |
+| 2026-12-16 | Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang | NYT · Economy | Economy | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html) |
+| 2026-12-16 | How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) |
+| 2026-12-16 | Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html) |
+| 2026-12-16 | Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different? | NYT · Economy | Economy | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html) |
+| 2026-12-16 | Another Jensen Huang Bombshell | NYT · Business | Business | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html) |
+| 2026-12-16 | How Hackers Are Stealing Your Deepest Secrets | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html) |
+| 2026-12-16 | Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal | NYT · Economy | Economy | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html) |
+| 2026-12-16 | Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger | NYT · Business | Business | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html) |
+| 2026-12-16 | U.N. Outlines A.I.’s Potential for Child Harm in New Report | NYT · Technology | Technology | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) |
+| 2026-12-16 | Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate. | NYT · Technology | Technology | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html) |
+| 2026-12-16 | Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question. | NYT · Business | Business | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html) |
+| 2026-12-16 | Democrats Have a Model for What to Do Now. They Should Use It. | NYT · Opinion | Opinion | opinion | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/opinion/democrats-congress-midterms-promise.html) |
+| 2026-12-16 | Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration | NYT · U.S. | U.S. | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html) |
+| 2026-12-16 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-16 | 2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang | NYT · Technology | Technology | news | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) |
+| 2026-12-16 | The Big A.I. Safety Risk We’re Ignoring | NYT · Opinion | Opinion | opinion | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html) |
+| 2026-12-16 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-16 | Supreme Court Will Review Bans on High-Capacity Gun Magazines | NYT · Politics | Politics | opinion | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html) |
+| 2026-12-16 | Howard Lutnick, Why Did You Fail America? | NYT · Opinion | Opinion | opinion | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html) |
+| 2026-12-16 | STMicrolectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-16 | [link](https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/) |
+| 2026-12-16 | From fragmented to federated: A new blueprint for scaling AI infrastructure | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-16 | [link](https://www.datacenterdynamics.com/en/opinions/from-fragmented-to-federated-a-new-blueprint-for-scaling-ai-infrastructure/) |
+| 2026-12-16 | AI Attack Tools are Making Margin Calls on Tech Debt | Krebs on Security · Security & Privacy | Security | tech | 2026-12-16 | [link](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) |
+| 2026-12-16 | EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-16 | [link](https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890/) |
+| 2026-12-16 | Nscale is pausing its neocloud bid. What does that mean for the market? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-16 | [link](https://www.latitudemedia.com/news/nscale-is-pausing-its-neocloud-bid-what-does-that-mean-for-the-market/) |
+| 2026-12-16 | A hotly contested auction caps off a messy year at PJM | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-16 | [link](https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/) |
+| 2026-12-16 | Highland Electric Fleets adding edge compute to school bus yards | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-16 | [link](https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/) |
+| 2026-12-16 | datasette 1.0a49 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-16 | [link](https://simonwillison.net/2026/Dec/16/datasette/) |
+| 2026-12-16 | xkcd 3338: Internet Friends | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-16 | [link](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/) |
+| 2026-12-16 | Apple + Micron, Sitting in a Tree | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-16 | [link](https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx) |
+| 2026-12-16 | Allison Johnson on What It’s Like Using ChatGPT’s Skydive | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-16 | [link](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) |
+| 2026-12-16 | Variable Tab Widths in Pure CSS | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-16 | [link](https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/) |
+| 2026-12-16 | This solution defies* expectations | YouTube · 3Blue1Brown | General | video | 2026-12-16 | [link](https://www.youtube.com/watch?v=j2OwxOGwadU) |
+| 2026-12-16 | Netanyahu Lost. Who Won? \| The Ezra Klein Show | YouTube · The Ezra Klein Show | General | video | 2026-12-16 | [link](https://www.youtube.com/watch?v=2UhTceijR8I) |
+| 2026-12-16 | Can a 1950s Australian House Ever Be Warm? | YouTube · Engineering with Rosie | General | video | 2026-12-16 | [link](https://www.youtube.com/watch?v=0sGI4As-Soo) |
+| 2026-12-16 | A simple way to measure the intelligence of an AI model. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/ga9Xrzr3) |
 | 2026-12-15 | Researcher releases iOS zero-day after no response from Apple | HN | Technology | tech | 2026-12-15 | [link](https://github.com/lostfnm/hotd0g) |
 | 2026-12-15 | OpenPilot 1.0 | HN | Technology | tech | 2026-12-15 | [link](https://blog.comma.ai/openpilot1.0/) |
 | 2026-12-15 | We call upon Congress to protect open source and open-weight A.I. | HN | Technology | tech | 2026-12-15 | [link](https://openintelligence.foundation/protect-open-models/) |
