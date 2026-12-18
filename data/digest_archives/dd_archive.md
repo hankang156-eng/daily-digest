@@ -1,9 +1,59 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-17 · 12659 items*
+*Last updated: 2026-12-18 · 12709 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-17 | Bill C-22's passage is a generational mistake | HN | Technology | tech | 2026-12-17 | [link](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) |
+| 2026-12-17 | Mistral 5 Nano and Flash | HN | Technology | tech | 2026-12-17 | [link](https://mistral.ai/news/mistral-5/) |
+| 2026-12-17 | Goodbye Electron: Native desktop and web on Rune | HN | Technology | tech | 2026-12-17 | [link](https://opencode.ai/changelog/v2.6.0) |
+| 2026-12-17 | Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models | HN | Technology | tech | 2026-12-17 | [link](https://news.ycombinator.com/item?id=50933107) |
+| 2026-12-17 | Ask HN: Google disabled my company's billing mail out of the blue | HN | Technology | tech | 2026-12-17 | [link](https://news.ycombinator.com/item?id=50936177) |
+| 2026-12-17 | Claude Conjectures | HN | Technology | tech | 2026-12-17 | [link](https://www.anthropic.com/conjectures) |
+| 2026-12-17 | Reflections on xkcd's “Internet Friends” | HN | Technology | tech | 2026-12-17 | [link](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/) |
+| 2026-12-17 | 1Password autofill leaked name, email and partial card numbers | HN | Technology | tech | 2026-12-17 | [link](https://www.terra.security/blog/1leak-1password-autofill-leak) |
+| 2026-12-17 | The Hacker News community in your city | HN | Technology | tech | 2026-12-17 | [link](https://meet.hn) |
+| 2026-12-17 | Google suspended our whole GCP project on a suspected Gemini terms violation | HN | Technology | tech | 2026-12-17 | [link](https://canarics.com/blog/google-suspended-our-gcp-project) |
+| 2026-12-17 | Keycloak authentication bypass/account takeover vulnerability | HN | Technology | tech | 2026-12-17 | [link](https://nvd.nist.gov/vuln/detail/cve-2026-127227) |
+| 2026-12-17 | UK House of Lords to be scrapped in Burnham's 10-year plan | HN | Technology | tech | 2026-12-17 | [link](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt) |
+| 2026-12-17 | Magnolia, a free post-quantum CA operated in Europe | HN | Technology | tech | 2026-12-17 | [link](https://blog.magnolia-ca.eu/hello/) |
+| 2026-12-17 | Gmail "Send as" for third-party accounts is staying | HN | Technology | tech | 2026-12-17 | [link](https://support.google.com/mail/answer/17101213?hl=en) |
+| 2026-12-17 | Mistral 5 Flash and Nano | HN | Technology | tech | 2026-12-17 | [link](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7) |
+| 2026-12-17 | Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists | HN | Technology | tech | 2026-12-17 | [link](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists) |
+| 2026-12-17 | Lutnick’s Strategy on Chips Is to Blame the Biden Administration | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html) |
+| 2026-12-17 | The Tug of War Between A.I. and Interest Rates | NYT · Business | Business | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html) |
+| 2026-12-17 | Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html) |
+| 2026-12-17 | Senators Skewer Howard Lutnick on Nvidia, Chips and China | NYT · Economy | Economy | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html) |
+| 2026-12-17 | Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html) |
+| 2026-12-17 | Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different? | NYT · Economy | Economy | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html) |
+| 2026-12-17 | Stocks Rally After Weeks of Steep Losses | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html) |
+| 2026-12-17 | How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) |
+| 2026-12-17 | States Sue A.I. Companies Over ‘Ultrahazardous Activity’ | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html) |
+| 2026-12-17 | If Scaring People on Climate Change Didn’t Work, What Will? | NYT · Opinion | Opinion | opinion | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html) |
+| 2026-12-17 | Nvidia Is Eroding Our Faith in Capitalism | NYT · Opinion | Opinion | opinion | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html) |
+| 2026-12-17 | Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal | NYT · Economy | Economy | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html) |
+| 2026-12-17 | D.C. Files Suit to Block Last-Minute Approvals of Trump Projects | NYT · Politics | Politics | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html) |
+| 2026-12-17 | How Arbitration Firms Are Setting Sky-High Prices for Medical Care | NYT · Business | Business | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html) |
+| 2026-12-17 | U.N. Outlines A.I.’s Potential for Child Harm in New Report | NYT · Technology | Technology | news | 2026-12-14 | [link](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) |
+| 2026-12-17 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-17 | Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html) |
+| 2026-12-17 | House Passes BAAJA Permitting Bill, Sending to Trump to Sign | NYT · Energy & Environment | Energy & Environment | news | 2026-12-01 | [link](https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html) |
+| 2026-12-17 | The Big A.I. Safety Risk We’re Ignoring | NYT · Opinion | Opinion | opinion | 2026-12-15 | [link](https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html) |
+| 2026-12-17 | Barack Obama’s Advice to the Incoming Democrats | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-12 | [link](https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html) |
+| 2026-12-17 | Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-17 | [link](https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/) |
+| 2026-12-17 | Could Hardwired Hardware Pause Frontier AI Development? | IEEE Spectrum Semiconductors · AI Infrastructure | Infrastructure | tech | 2026-12-17 | [link](https://spectrum.ieee.org/hardwired-pause-ai-frontier-models) |
+| 2026-12-17 | US Pentagon seeks $50bn additional budget for compute - report | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-17 | [link](https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/) |
+| 2026-12-17 | This could be the most consequential part of BAAJA | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-17 | [link](https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834/) |
+| 2026-12-17 | re2-pyodide v1.1.20261208 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-17 | [link](https://simonwillison.net/2026/Dec/17/re2-pyodide/) |
+| 2026-12-17 | States file FERC complaint over PJM governance, citing permitting reform law | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-17 | [link](https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/) |
+| 2026-12-17 | Which battery makers can take advantage of rising Megapack prices? | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-17 | [link](https://www.latitudemedia.com/news/teslas-high-megapack-prices-are-a-window-of-opportunity-for-the-market/) |
+| 2026-12-17 | Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-17 | [link](https://simonwillison.net/2026/Dec/17/datasette-paper/) |
+| 2026-12-17 | In-Store Good vs. At-Home Good | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-17 | [link](https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9) |
+| 2026-12-17 | ★ Skydemo | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-17 | [link](https://daringfireball.net/2026/12/skydemo) |
+| 2026-12-17 | Theatre Review: Choir of Man ★★☆☆☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-17 | [link](https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/) |
+| 2026-12-17 | The Missing Piece Between SRAM and HBM | YouTube · Asianometry | General | video | 2026-12-17 | [link](https://www.youtube.com/watch?v=pxkCeRGgvqM) |
+| 2026-12-17 | Astra-6.3, Model 7, and Hyper-Acceleration | YouTube · AI Explained | General | video | 2026-12-17 | [link](https://www.youtube.com/watch?v=7GZkLqD6qJg) |
+| 2026-12-17 | A simple way to measure the intelligence of an AI model. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/ga9Xrzr3) |
 | 2026-12-16 | The end of Anna's Archive | HN | Technology | tech | 2026-12-16 | [link](https://annas-archive.gl/) |
 | 2026-12-16 | Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving | HN | Technology | tech | 2026-12-16 | [link](https://news.ycombinator.com/item?id=50927980) |
 | 2026-12-16 | I don't want your goddamn Claude output | HN | Technology | tech | 2026-12-16 | [link](https://news.ycombinator.com/item?id=50927814) |

@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-17 · 578 days · 5780 stories*
+*Last updated: 2026-12-18 · 579 days · 5790 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-17 | Thursday | 1 | Bill C-22's passage is a generational mistake | 1517 | 423 | Technology | [link](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) · [HN](https://news.ycombinator.com/item?id=50936183) |
+| 2026-12-17 | Thursday | 2 | Mistral 5 Nano and Flash | 1412 | 350 | Technology | [link](https://mistral.ai/news/mistral-5/) · [HN](https://news.ycombinator.com/item?id=50940325) |
+| 2026-12-17 | Thursday | 3 | Goodbye Electron: Native desktop and web on Rune | 946 | 553 | Technology | [link](https://opencode.ai/changelog/v2.6.0) · [HN](https://news.ycombinator.com/item?id=50936753) |
+| 2026-12-17 | Thursday | 4 | Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models | 738 | 339 | Technology | [link](https://news.ycombinator.com/item?id=50933107) · [HN](https://news.ycombinator.com/item?id=50933107) |
+| 2026-12-17 | Thursday | 5 | Ask HN: Google disabled my company's billing mail out of the blue | 718 | 288 | Technology | [link](https://news.ycombinator.com/item?id=50936177) · [HN](https://news.ycombinator.com/item?id=50936177) |
+| 2026-12-17 | Thursday | 6 | Claude Conjectures | 602 | 355 | Technology | [link](https://www.anthropic.com/conjectures) · [HN](https://news.ycombinator.com/item?id=50938868) |
+| 2026-12-17 | Thursday | 7 | Reflections on xkcd's “Internet Friends” | 531 | 368 | Technology | [link](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/) · [HN](https://news.ycombinator.com/item?id=50931374) |
+| 2026-12-17 | Thursday | 8 | 1Password autofill leaked name, email and partial card numbers | 487 | 241 | Technology | [link](https://www.terra.security/blog/1leak-1password-autofill-leak) · [HN](https://news.ycombinator.com/item?id=50939439) |
+| 2026-12-17 | Thursday | 9 | The Hacker News community in your city | 449 | 138 | Technology | [link](https://meet.hn) · [HN](https://news.ycombinator.com/item?id=50947153) |
+| 2026-12-17 | Thursday | 10 | Google suspended our whole GCP project on a suspected Gemini terms violation | 439 | 191 | Technology | [link](https://canarics.com/blog/google-suspended-our-gcp-project) · [HN](https://news.ycombinator.com/item?id=50938539) |
 | 2026-12-16 | Wednesday | 1 | The end of Anna's Archive | 3305 | 793 | Technology | [link](https://annas-archive.gl/) · [HN](https://news.ycombinator.com/item?id=50924202) |
 | 2026-12-16 | Wednesday | 2 | Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving | 1657 | 637 | Technology | [link](https://news.ycombinator.com/item?id=50927980) · [HN](https://news.ycombinator.com/item?id=50927980) |
 | 2026-12-16 | Wednesday | 3 | I don't want your goddamn Claude output | 1579 | 711 | Technology | [link](https://news.ycombinator.com/item?id=50927814) · [HN](https://news.ycombinator.com/item?id=50927814) |
