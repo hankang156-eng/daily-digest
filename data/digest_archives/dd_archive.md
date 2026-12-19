@@ -1,9 +1,57 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-18 · 12709 items*
+*Last updated: 2026-12-19 · 12757 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-18 | Long Live Anna's Archive | HN | Technology | tech | 2026-12-18 | [link](https://murugappan.com/long-live-annas-archive/) |
+| 2026-12-18 | Anna's Archive Torrent Swarm Triage | HN | Technology | tech | 2026-12-18 | [link](https://project-elyx.github.io/ATor/) |
+| 2026-12-18 | Everything Is Shit Now | HN | Technology | tech | 2026-12-18 | [link](https://enshittification.peng.ly/) |
+| 2026-12-18 | Gemini Helium | HN | Technology | tech | 2026-12-18 | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
+| 2026-12-18 | NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card | HN | Technology | tech | 2026-12-18 | [link](https://github.com/jonathanmuller/NoModem) |
+| 2026-12-18 | Anthropic's Rattle Language | HN | Technology | tech | 2026-12-18 | [link](https://github.com/anthropics/rattle) |
+| 2026-12-18 | Muse Glimmer 1.5 | HN | Technology | tech | 2026-12-18 | [link](https://dev.meta.ai/models/muse-glimmer) |
+| 2026-12-18 | Expanding our safeguards on AI research | HN | Technology | tech | 2026-12-18 | [link](https://www.anthropic.com/news/expanding-safeguards-ai-research) |
+| 2026-12-18 | Lies, damned lies, and AI benchmarks | HN | Technology | tech | 2026-12-18 | [link](https://hamel.dev/blog/posts/benchmarks/) |
+| 2026-12-18 | Three bugs in Anthropic's verified Rattle parser | HN | Technology | tech | 2026-12-18 | [link](https://modulovalue.com/blog/bugs-in-a-verified-parser/) |
+| 2026-12-18 | IP address retention by ISPs approved in Germany | HN | Technology | tech | 2026-12-18 | [link](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) |
+| 2026-12-18 | British tax agency was hacked and never told 8.5M people their data was stolen | HN | Technology | tech | 2026-12-18 | [link](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) |
+| 2026-12-18 | GTA VI Now Playable at 30 FPS on Linux | HN | Technology | tech | 2026-12-18 | [link](https://portwatch-vi.xyz/) |
+| 2026-12-18 | GPT‑Live‑1.2 with full-duplex video | HN | Technology | tech | 2026-12-18 | [link](https://openai.com/index/introducing-gpt-live-1-2/) |
+| 2026-12-18 | New versions of CockroachDB are going to be closed source | HN | Technology | tech | 2026-12-18 | [link](https://www.cockroachlabs.com/blog/source-code-protection/) |
+| 2026-12-18 | Ask HN: Should HN have its own /meet page? | HN | Technology | tech | 2026-12-18 | [link](https://news.ycombinator.com/item?id=50950472) |
+| 2026-12-18 | The Tug of War Between A.I. and Interest Rates in Your 401(k) | NYT · Business | Business | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html) |
+| 2026-12-18 | U.S. Adds Dozens of Companies to Trade Blacklist | NYT · Economy | Economy | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html) |
+| 2026-12-18 | The Corroding Foundations of American Capitalism | NYT · Opinion | Opinion | opinion | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html) |
+| 2026-12-18 | Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal | NYT · Economy | Economy | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html) |
+| 2026-12-18 | Fed Vote on Bank Rules Shows Trump’s Influence | NYT · Business | Business | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html) |
+| 2026-12-18 | Defiance and Blame: The Commerce Secretary Goes Before Congress | NYT · Business | Business | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html) |
+| 2026-12-18 | Lutnick’s Strategy on Chips Is to Blame the Biden Administration | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html) |
+| 2026-12-18 | Senators Skewer Howard Lutnick on Nvidia, Chips and China | NYT · Economy | Economy | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html) |
+| 2026-12-18 | States Sue A.I. Companies Over ‘Ultrahazardous Activity’ | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html) |
+| 2026-12-18 | Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different? | NYT · Economy | Economy | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html) |
+| 2026-12-18 | Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html) |
+| 2026-12-18 | Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept. | NYT · Politics | Politics | news | 2026-12-19 | [link](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html) |
+| 2026-12-18 | How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) |
+| 2026-12-18 | Trump Isn’t the Only President That Jensen Huang Pushed on China | NYT · Politics | Politics | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html) |
+| 2026-12-18 | Senate Panel Demands Intelligence Reports on Chip Diversion to China | NYT · Politics | Politics | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html) |
+| 2026-12-18 | Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html) |
+| 2026-12-18 | E.P.A. Weakens Limits on Pollution From Trucks | NYT · Energy & Environment | Energy & Environment | news | 2026-12-19 | [link](https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html) |
+| 2026-12-18 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-18 | What Happened to the Climate Coalition? | NYT · Opinion | Opinion | opinion | 2026-12-18 | [link](https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-climate-coalition.html) |
+| 2026-12-18 | Takeaways From The Times’s Investigation of Colossal Biosciences | NYT · Energy & Environment | Energy & Environment | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html) |
+| 2026-12-18 | Four Nokia execs to depart amid disagreements with CEO - report | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-18 | [link](https://www.datacenterdynamics.com/en/news/four-nokia-execs-to-depart-amid-disagreements-with-ceo-report/) |
+| 2026-12-18 | Digital boiler startup Superheat launches GPU-powered water heating system | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-18 | [link](https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/) |
+| 2026-12-18 | Construction begins on large gas plant with carbon capture, possibly a first in the US | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-18 | [link](https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/) |
+| 2026-12-18 | Powering Progress With Renewable Energy | IEEE Spectrum Energy · AI Infrastructure | Infrastructure | tech | 2026-12-18 | [link](https://spectrum.ieee.org/wei-jen-lee-renewable-energy) |
+| 2026-12-18 | Why Tonga Is Betting on Underwater Volcano Power | IEEE Spectrum Energy · AI Infrastructure | Infrastructure | tech | 2026-12-18 | [link](https://spectrum.ieee.org/tonga-offshore-geothermal) |
+| 2026-12-18 | New York, other states sue Trump administration over $1.22B offshore wind buyback | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-18 | [link](https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/) |
+| 2026-12-18 | One of These News Organizations Is Not Like the Others | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-18 | [link](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/) |
+| 2026-12-18 | Quoting Hang Xu | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-18 | [link](https://simonwillison.net/2026/Dec/18/hang-xu/) |
+| 2026-12-18 | Quoting Gilad Edelman | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-18 | [link](https://simonwillison.net/2026/Dec/18/gilad-edelman/) |
+| 2026-12-18 | The iPhone Duo Is Marques Brownlee’s Phone of the Year | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-18 | [link](https://www.youtube.com/watch?v=FKPw0JcmFrE) |
+| 2026-12-18 | Crossing the unread book event horizon | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-18 | [link](https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/) |
+| 2026-12-18 | A simple way to measure the intelligence of an AI model. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/ga9Xrzr3) |
 | 2026-12-17 | Bill C-22's passage is a generational mistake | HN | Technology | tech | 2026-12-17 | [link](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) |
 | 2026-12-17 | Mistral 5 Nano and Flash | HN | Technology | tech | 2026-12-17 | [link](https://mistral.ai/news/mistral-5/) |
 | 2026-12-17 | Goodbye Electron: Native desktop and web on Rune | HN | Technology | tech | 2026-12-17 | [link](https://opencode.ai/changelog/v2.6.0) |

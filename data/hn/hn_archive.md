@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-18 · 579 days · 5790 stories*
+*Last updated: 2026-12-19 · 580 days · 5800 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-18 | Friday | 1 | Long Live Anna's Archive | 1225 | 320 | Technology | [link](https://murugappan.com/long-live-annas-archive/) · [HN](https://news.ycombinator.com/item?id=50951237) |
+| 2026-12-18 | Friday | 2 | Anna's Archive Torrent Swarm Triage | 1192 | 326 | Technology | [link](https://project-elyx.github.io/ATor/) · [HN](https://news.ycombinator.com/item?id=50955002) |
+| 2026-12-18 | Friday | 3 | Everything Is Shit Now | 817 | 488 | Technology | [link](https://enshittification.peng.ly/) · [HN](https://news.ycombinator.com/item?id=50950460) |
+| 2026-12-18 | Friday | 4 | Gemini Helium | 711 | 579 | Technology | [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · [HN](https://news.ycombinator.com/item?id=50953587) |
+| 2026-12-18 | Friday | 5 | NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card | 689 | 181 | Technology | [link](https://github.com/jonathanmuller/NoModem) · [HN](https://news.ycombinator.com/item?id=50947421) |
+| 2026-12-18 | Friday | 6 | Anthropic's Rattle Language | 680 | 391 | Technology | [link](https://github.com/anthropics/rattle) · [HN](https://news.ycombinator.com/item?id=50953345) |
+| 2026-12-18 | Friday | 7 | Muse Glimmer 1.5 | 562 | 176 | Technology | [link](https://dev.meta.ai/models/muse-glimmer) · [HN](https://news.ycombinator.com/item?id=50957517) |
+| 2026-12-18 | Friday | 8 | Expanding our safeguards on AI research | 537 | 565 | Technology | [link](https://www.anthropic.com/news/expanding-safeguards-ai-research) · [HN](https://news.ycombinator.com/item?id=50960304) |
+| 2026-12-18 | Friday | 9 | Lies, damned lies, and AI benchmarks | 527 | 188 | Technology | [link](https://hamel.dev/blog/posts/benchmarks/) · [HN](https://news.ycombinator.com/item?id=50948647) |
+| 2026-12-18 | Friday | 10 | Three bugs in Anthropic's verified Rattle parser | 479 | 115 | Technology | [link](https://modulovalue.com/blog/bugs-in-a-verified-parser/) · [HN](https://news.ycombinator.com/item?id=50958822) |
 | 2026-12-17 | Thursday | 1 | Bill C-22's passage is a generational mistake | 1517 | 423 | Technology | [link](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) · [HN](https://news.ycombinator.com/item?id=50936183) |
 | 2026-12-17 | Thursday | 2 | Mistral 5 Nano and Flash | 1412 | 350 | Technology | [link](https://mistral.ai/news/mistral-5/) · [HN](https://news.ycombinator.com/item?id=50940325) |
 | 2026-12-17 | Thursday | 3 | Goodbye Electron: Native desktop and web on Rune | 946 | 553 | Technology | [link](https://opencode.ai/changelog/v2.6.0) · [HN](https://news.ycombinator.com/item?id=50936753) |
