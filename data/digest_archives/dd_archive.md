@@ -1,9 +1,37 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-19 · 12757 items*
+*Last updated: 2026-12-20 · 12785 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-19 | The Tug of War Between A.I. and Interest Rates in Your 401(k) | NYT · Business | Business | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html) |
+| 2026-12-19 | How Can A.I. Be Moving So Fast and Changing So Little? | NYT · Opinion | Opinion | opinion | 2026-12-20 | [link](https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html) |
+| 2026-12-19 | Trump’s Way of Doing Things Is Over | NYT · Opinion | Opinion | opinion | 2026-12-19 | [link](https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html) |
+| 2026-12-19 | Trump Isn’t the Only President That Jensen Huang Pushed on China | NYT · Politics | Politics | news | 2026-12-20 | [link](https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html) |
+| 2026-12-19 | The Corroding Foundations of American Capitalism | NYT · Opinion | Opinion | opinion | 2026-12-19 | [link](https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html) |
+| 2026-12-19 | Venezuela Gave Trump the Control Over Oil He Has Long Coveted | NYT · Energy & Environment | Energy & Environment | news | 2026-12-20 | [link](https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html) |
+| 2026-12-19 | U.S. Adds Dozens of Companies to Trade Blacklist | NYT · Economy | Economy | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html) |
+| 2026-12-19 | Forced to Take Early Retirement, and Taking a Hit to Their Savings | NYT · Business | Business | news | 2026-12-20 | [link](https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html) |
+| 2026-12-19 | Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept. | NYT · Politics | Politics | news | 2026-12-20 | [link](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html) |
+| 2026-12-19 | A Record El Niño Is Here, and It’s Disrupting Global Markets | NYT · Business | Business | news | 2026-12-19 | [link](https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html) |
+| 2026-12-19 | Lutnick’s Strategy on Chips Is to Blame the Biden Administration | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html) |
+| 2026-12-19 | Senators Skewer Howard Lutnick on Nvidia, Chips and China | NYT · Economy | Economy | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html) |
+| 2026-12-19 | States Sue A.I. Companies Over ‘Ultrahazardous Activity’ | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html) |
+| 2026-12-19 | Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back | NYT · Technology | Technology | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) |
+| 2026-12-19 | Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage | NYT · Business | Business | news | 2026-12-19 | [link](https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html) |
+| 2026-12-19 | E.P.A. Weakens Limits on Pollution From Trucks | NYT · Energy & Environment | Energy & Environment | news | 2026-12-19 | [link](https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html) |
+| 2026-12-19 | Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html) |
+| 2026-12-19 | If Scaring People on Climate Change Didn’t Work, What Will? | NYT · Opinion | Opinion | opinion | 2026-12-19 | [link](https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html) |
+| 2026-12-19 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-19 | How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) |
+| 2026-12-19 | Sponsored: Rethinking the inner workings of the data center | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-19 | [link](https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/) |
+| 2026-12-19 | Quoting Maciej Cegłowski | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-19 | [link](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/) |
+| 2026-12-19 | The Talk Show: ‘Scheme Theorists’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-19 | [link](https://daringfireball.net/thetalkshow/2026/12/18/ep-460) |
+| 2026-12-19 | Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-19 | [link](https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/) |
+| 2026-12-19 | How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-19 | [link](https://simonwillison.net/2026/Dec/19/datasette-io/) |
+| 2026-12-19 | A thought-provoking essay on what to read in a world of AI slop | Rama's Blog · New post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gjUwGqi3) |
+| 2026-12-19 | How to work with AI, how to learn with AI, and how to find meaning in work | Rama's Blog · New post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gq4Q4-hF) |
+| 2026-12-19 | ... and the Fall 2026 edition of 'Data, Models and Decisions' comes to a close. | Rama's Blog · New post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gy_4rfnj) |
 | 2026-12-18 | Long Live Anna's Archive | HN | Technology | tech | 2026-12-18 | [link](https://murugappan.com/long-live-annas-archive/) |
 | 2026-12-18 | Anna's Archive Torrent Swarm Triage | HN | Technology | tech | 2026-12-18 | [link](https://project-elyx.github.io/ATor/) |
 | 2026-12-18 | Everything Is Shit Now | HN | Technology | tech | 2026-12-18 | [link](https://enshittification.peng.ly/) |
