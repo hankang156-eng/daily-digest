@@ -1,9 +1,51 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-20 · 12785 items*
+*Last updated: 2026-12-21 · 12827 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-20 | Block Anthropic traffic from your websites | HN | Technology | tech | 2026-12-20 | [link](https://github.com/LEXUGE/robotic) |
+| 2026-12-20 | Goodbye, Anthropic | HN | Technology | tech | 2026-12-20 | [link](https://verne.sh/goodbye-anthropic/) |
+| 2026-12-20 | It's already too late | HN | Technology | tech | 2026-12-20 | [link](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) |
+| 2026-12-20 | I got a live feed of everyone's Gemini chat titles | HN | Technology | tech | 2026-12-20 | [link](https://paul.koeck.dev/writeups/gemini-chat-titles) |
+| 2026-12-20 | Cloudflare blocks users who try to avoid being fingerprinted | HN | Technology | tech | 2026-12-20 | [link](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) |
+| 2026-12-20 | Ask HN: What are your predictions for 2027? | HN | Technology | tech | 2026-12-20 | [link](https://news.ycombinator.com/item?id=50977627) |
+| 2026-12-20 | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography | HN | Technology | tech | 2026-12-20 | [link](https://danclark.org/blog/anthropic-verified-ai-guardrails) |
+| 2026-12-20 | TypeScript's new Content Mapper API is a big deal | HN | Technology | tech | 2026-12-20 | [link](https://colinhacks.com/essays/typescript-content-mappers) |
+| 2026-12-20 | Anthropic to block Claude from being used to pretrain new AI models | HN | Technology | tech | 2026-12-20 | [link](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) |
+| 2026-12-20 | Anthropic's developer backlash has officially broken a GitHub record | HN | Technology | tech | 2026-12-20 | [link](https://twitter.com/hanoverr56/status/2134663585133412667) |
+| 2026-12-20 | Show HN: A web browser for going down rabbit holes | HN | Technology | tech | 2026-12-20 | [link](https://news.ycombinator.com/item?id=50975131) |
+| 2026-12-20 | US found forever chemicals, sewage sludge in milk, beef; downplayed risk | HN | Technology | tech | 2026-12-20 | [link](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388) |
+| 2026-12-20 | Unexpected goal drift during use of an internal model | HN | Technology | tech | 2026-12-20 | [link](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) |
+| 2026-12-20 | 3FS: High Performance Distributed Filesystem | HN | Technology | tech | 2026-12-20 | [link](https://github.com/deepseek-ai/3fs) |
+| 2026-12-20 | Anthropic designed Rattle to prevent ML research | HN | Technology | tech | 2026-12-20 | [link](https://twitter.com/macintogdev/status/2134722652149358923) |
+| 2026-12-20 | EY study finds AI value is lost where work hasn’t been redesigned | HN | Technology | tech | 2026-12-20 | [link](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) |
+| 2026-12-20 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |
+| 2026-12-20 | David Ellison’s Scorched-Earth Campaign to Forge a Media Empire | NYT · Business | Business | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html) |
+| 2026-12-20 | The Tug of War Between A.I. and Interest Rates in Your 401(k) | NYT · Business | Business | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html) |
+| 2026-12-20 | Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices | NYT · U.S. | U.S. | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html) |
+| 2026-12-20 | Venezuela Gave Trump the Control Over Oil He Has Long Coveted | NYT · Energy & Environment | Energy & Environment | news | 2026-12-20 | [link](https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html) |
+| 2026-12-20 | Forced to Take Early Retirement, and Taking a Hit to Their Savings | NYT · Business | Business | news | 2026-12-20 | [link](https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html) |
+| 2026-12-20 | How Can A.I. Be Moving So Fast and Changing So Little? | NYT · Opinion | Opinion | opinion | 2026-12-20 | [link](https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html) |
+| 2026-12-20 | Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy | NYT · U.S. | U.S. | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html) |
+| 2026-12-20 | U.S. Adds Dozens of Companies to Trade Blacklist | NYT · Economy | Economy | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html) |
+| 2026-12-20 | The Corroding Foundations of American Capitalism | NYT · Opinion | Opinion | opinion | 2026-12-19 | [link](https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html) |
+| 2026-12-20 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-20 | Lutnick’s Strategy on Chips Is to Blame the Biden Administration | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html) |
+| 2026-12-20 | States Sue A.I. Companies Over ‘Ultrahazardous Activity’ | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html) |
+| 2026-12-20 | Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back | NYT · Technology | Technology | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) |
+| 2026-12-20 | The Alex Pretti Case Is the Most Important Murder Case in America | NYT · Opinion | Opinion | opinion | 2026-12-20 | [link](https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html) |
+| 2026-12-20 | The Urge to Build Is Not Just a Trump Thing | NYT · Opinion | Opinion | opinion | 2026-12-20 | [link](https://www.nytimes.com/2026/12/20/opinion/trump-republicans-democrats-industrial-policy.html) |
+| 2026-12-20 | Senators Skewer Howard Lutnick on Nvidia, Chips and China | NYT · Economy | Economy | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html) |
+| 2026-12-20 | Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html) |
+| 2026-12-20 | Stocks Rally After Weeks of Steep Losses | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html) |
+| 2026-12-20 | A Record El Niño Is Here, and It’s Disrupting Global Markets | NYT · Business | Business | news | 2026-12-19 | [link](https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html) |
+| 2026-12-20 | Back to the future: Are we designing data centers for tomorrow or yesterday? | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-20 | [link](https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/) |
+| 2026-12-20 | WorkOS: Give AI Agents Their Own Identity | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-20 | [link](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) |
+| 2026-12-20 | Two Years of FIRE - what's worked, what hasn't | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-20 | [link](https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/) |
+| 2026-12-20 | The Web Component (Datasette Advent Day 20) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-20 | [link](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) |
+| 2026-12-20 | Onsens versus Geothermal Energy in Japan | YouTube · Asianometry | General | video | 2026-12-20 | [link](https://www.youtube.com/watch?v=DOG2lmRNMdA) |
+| 2026-12-20 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · New post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-19 | The Tug of War Between A.I. and Interest Rates in Your 401(k) | NYT · Business | Business | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html) |
 | 2026-12-19 | How Can A.I. Be Moving So Fast and Changing So Little? | NYT · Opinion | Opinion | opinion | 2026-12-20 | [link](https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html) |
 | 2026-12-19 | Trump’s Way of Doing Things Is Over | NYT · Opinion | Opinion | opinion | 2026-12-19 | [link](https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html) |

@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-19 · 580 days · 5800 stories*
+*Last updated: 2026-12-21 · 581 days · 5810 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-20 | Sunday | 1 | Block Anthropic traffic from your websites | 1572 | 632 | Technology | [link](https://github.com/LEXUGE/robotic) · [HN](https://news.ycombinator.com/item?id=50976255) |
+| 2026-12-20 | Sunday | 2 | Goodbye, Anthropic | 1422 | 707 | Technology | [link](https://verne.sh/goodbye-anthropic/) · [HN](https://news.ycombinator.com/item?id=50983207) |
+| 2026-12-20 | Sunday | 3 | It's already too late | 819 | 748 | Technology | [link](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) · [HN](https://news.ycombinator.com/item?id=50978627) |
+| 2026-12-20 | Sunday | 4 | I got a live feed of everyone's Gemini chat titles | 786 | 193 | Technology | [link](https://paul.koeck.dev/writeups/gemini-chat-titles) · [HN](https://news.ycombinator.com/item?id=50980867) |
+| 2026-12-20 | Sunday | 5 | Cloudflare blocks users who try to avoid being fingerprinted | 743 | 371 | Technology | [link](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) · [HN](https://news.ycombinator.com/item?id=50975635) |
+| 2026-12-20 | Sunday | 6 | Ask HN: What are your predictions for 2027? | 607 | 1259 | Technology | [link](https://news.ycombinator.com/item?id=50977627) · [HN](https://news.ycombinator.com/item?id=50977627) |
+| 2026-12-20 | Sunday | 7 | Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography | 565 | 209 | Technology | [link](https://danclark.org/blog/anthropic-verified-ai-guardrails) · [HN](https://news.ycombinator.com/item?id=50983657) |
+| 2026-12-20 | Sunday | 8 | TypeScript's new Content Mapper API is a big deal | 565 | 146 | Technology | [link](https://colinhacks.com/essays/typescript-content-mappers) · [HN](https://news.ycombinator.com/item?id=50974454) |
+| 2026-12-20 | Sunday | 9 | Anthropic to block Claude from being used to pretrain new AI models | 549 | 122 | Technology | [link](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) · [HN](https://news.ycombinator.com/item?id=50984048) |
+| 2026-12-20 | Sunday | 10 | Anthropic's developer backlash has officially broken a GitHub record | 518 | 235 | Technology | [link](https://twitter.com/hanoverr56/status/2134663585133412667) · [HN](https://news.ycombinator.com/item?id=50983734) |
 | 2026-12-18 | Friday | 1 | Long Live Anna's Archive | 1225 | 320 | Technology | [link](https://murugappan.com/long-live-annas-archive/) · [HN](https://news.ycombinator.com/item?id=50951237) |
 | 2026-12-18 | Friday | 2 | Anna's Archive Torrent Swarm Triage | 1192 | 326 | Technology | [link](https://project-elyx.github.io/ATor/) · [HN](https://news.ycombinator.com/item?id=50955002) |
 | 2026-12-18 | Friday | 3 | Everything Is Shit Now | 817 | 488 | Technology | [link](https://enshittification.peng.ly/) · [HN](https://news.ycombinator.com/item?id=50950460) |
