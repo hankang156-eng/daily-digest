@@ -1,9 +1,59 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-21 · 12827 items*
+*Last updated: 2026-12-22 · 12877 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-21 | "I can't give you that tokenizer" | HN | Technology | tech | 2026-12-21 | [link](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) |
+| 2026-12-21 | Not a great way for paying back what you learned from others | HN | Technology | tech | 2026-12-21 | [link](https://twitter.com/arthurmensch/status/2134902728568774739) |
+| 2026-12-21 | Opus 5.6 and Sonnet 5.6 | HN | Technology | tech | 2026-12-21 | [link](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
+| 2026-12-21 | I hope Anthropic don’t bring an end to our luck | HN | Technology | tech | 2026-12-21 | [link](https://simmsreeve.com/blog/lucky/) |
+| 2026-12-21 | Pi Roam | HN | Technology | tech | 2026-12-21 | [link](https://pi.dev/roam) |
+| 2026-12-21 | Don't cancel your subscriptions, open-source your traces | HN | Technology | tech | 2026-12-21 | [link](https://www.jonat.li/writing/share-your-traces) |
+| 2026-12-21 | Upload your agent logs to accelerate open-source LLM research | HN | Technology | tech | 2026-12-21 | [link](https://commontraces.org/) |
+| 2026-12-21 | DeepSeek prices may be causing Anthropic to influence government regulations | HN | Technology | tech | 2026-12-21 | [link](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) |
+| 2026-12-21 | There's currently no reason to use Fable 5.2 or Opus 5.5 | HN | Technology | tech | 2026-12-21 | [link](https://micjm.com/blog/fable-5-2-and-opus-5-5/) |
+| 2026-12-21 | Kimi K3.2 Flash | HN | Technology | tech | 2026-12-21 | [link](https://www.kimi.ai/blog/kimi-k3-2-flash) |
+| 2026-12-21 | OpenAI Voyager | HN | Technology | tech | 2026-12-21 | [link](https://openai.com/index/voyager/) |
+| 2026-12-21 | Opus 5.6 blocks any research in number theory and algebraic geometry | HN | Technology | tech | 2026-12-21 | [link](https://twitter.com/littmath/status/2135122318204526837) |
+| 2026-12-21 | Google Antigravity on Android and iOS | HN | Technology | tech | 2026-12-21 | [link](https://antigravity.google/blog/antigravity-mobile/) |
+| 2026-12-21 | Anthropic and Opus 5.6 safeguards block researching your own family tree | HN | Technology | tech | 2026-12-21 | [link](https://news.ycombinator.com/item?id=51000903) |
+| 2026-12-21 | Meta Spies on Muse Conversations | HN | Technology | tech | 2026-12-21 | [link](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) |
+| 2026-12-21 | Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you | HN | Technology | tech | 2026-12-21 | [link](https://simonwillison.net/2026/Dec/21/claude-5-6/) |
+| 2026-12-21 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |
+| 2026-12-21 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-21 | David Ellison’s Scorched-Earth Campaign to Forge a Media Empire | NYT · Business | Business | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html) |
+| 2026-12-21 | House Unanimously Votes to Tighten Chip Export Restrictions | NYT · Politics | Politics | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html) |
+| 2026-12-21 | Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity | NYT · Technology | Technology | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html) |
+| 2026-12-21 | A.I. Bulls Are Unfazed by Calls to Rein In the Technology | NYT · Business | Business | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html) |
+| 2026-12-21 | Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back | NYT · Technology | Technology | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) |
+| 2026-12-21 | A.I. Is Slowing the Hiring of Young Workers | NYT · Economy | Economy | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html) |
+| 2026-12-21 | Thousands of Legal Immigrants Are Losing U.S. Health Insurance | NYT · Business | Business | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html) |
+| 2026-12-21 | Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs | NYT · Politics | Politics | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html) |
+| 2026-12-21 | The Tug of War Between A.I. and Interest Rates in Your 401(k) | NYT · Business | Business | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html) |
+| 2026-12-21 | U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan | NYT · Business | Business | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html) |
+| 2026-12-21 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-21 | What Happened to the Climate Coalition? | NYT · Opinion | Opinion | opinion | 2026-12-21 | [link](https://www.nytimes.com/video/opinion/100000011352265/what-happened-to-the-climate-coalition.html) |
+| 2026-12-21 | States Sue A.I. Companies Over ‘Ultrahazardous Activity’ | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html) |
+| 2026-12-21 | Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’ | NYT · Technology | Technology | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html) |
+| 2026-12-21 | The Alex Pretti Case Is the Most Important Murder Case in America | NYT · Opinion | Opinion | opinion | 2026-12-21 | [link](https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html) |
+| 2026-12-21 | One Way to Get a Climate Grant Back: Call It Something Else | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html) |
+| 2026-12-21 | The Corroding Foundations of American Capitalism | NYT · Opinion | Opinion | opinion | 2026-12-19 | [link](https://www.nytimes.com/2026/12/18/opinion/nvidia-capitalism-corporation-scandal.html) |
+| 2026-12-21 | Lutnick’s Strategy on Chips Is to Blame the Biden Administration | NYT · Technology | Technology | news | 2026-12-17 | [link](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html) |
+| 2026-12-21 | Weekly Update 535: Live From Oslo With Stefán | Troy Hunt · Security & Privacy | Security | tech | 2026-12-21 | [link](https://www.troyhunt.com/weekly-update-535/) |
+| 2026-12-21 | DCD Magazine issue 63 out now: The Virginia demand dilemma | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-21 | [link](https://www.datacenterdynamics.com/en/news/dcd-magazine-issue-63-out-now-the-virginia-demand-dilemma/) |
+| 2026-12-21 | DCD Magazine #63: The Virginia demand dilemma | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-21 | [link](https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma/) |
+| 2026-12-21 | China’s Memory-Chip Makers Will Take on the World in 2027 | IEEE Spectrum Semiconductors · AI Infrastructure | Infrastructure | tech | 2026-12-21 | [link](https://spectrum.ieee.org/chinese-memory-industry) |
+| 2026-12-21 | Energy companies will need to ‘speak Democrat’ in 2027 | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-21 | [link](https://www.latitudemedia.com/news/energy-companies-will-need-to-speak-democrat-in-2027/) |
+| 2026-12-21 | Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge | Krebs on Security · Security & Privacy | Security | tech | 2026-12-21 | [link](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) |
+| 2026-12-21 | Quoting Artificial Analysis | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-21 | [link](https://simonwillison.net/2026/Dec/21/artificial-analysis/) |
+| 2026-12-21 | States will decide if Americans benefit from BAAJA’s clean energy promise | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-21 | [link](https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267/) |
+| 2026-12-21 | Washington State passes heat pump-forward commercial energy code | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-21 | [link](https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/) |
+| 2026-12-21 | [Sponsor] Queue: Your New Contacts App | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-21 | [link](https://queue.community/?ref=df-post) |
+| 2026-12-21 | Gadget Review: Cheap ZigBee Presence Detector ★★★★☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-21 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/) |
+| 2026-12-21 | A Two-Minute Taste of Newsmax | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-21 | [link](https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c) |
+| 2026-12-21 | First Look: AMD's Small Socket Now Beats Intel's Big Socket: ASUS Dual EPYC SP8 Venice | YouTube · ServeTheHome | General | video | 2026-12-21 | [link](https://www.youtube.com/watch?v=-CcRiRWGO0o) |
+| 2026-12-21 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-20 | Block Anthropic traffic from your websites | HN | Technology | tech | 2026-12-20 | [link](https://github.com/LEXUGE/robotic) |
 | 2026-12-20 | Goodbye, Anthropic | HN | Technology | tech | 2026-12-20 | [link](https://verne.sh/goodbye-anthropic/) |
 | 2026-12-20 | It's already too late | HN | Technology | tech | 2026-12-20 | [link](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) |

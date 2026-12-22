@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-21 · 581 days · 5810 stories*
+*Last updated: 2026-12-22 · 582 days · 5820 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-21 | Monday | 1 | "I can't give you that tokenizer" | 2171 | 619 | Technology | [link](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · [HN](https://news.ycombinator.com/item?id=50999227) |
+| 2026-12-21 | Monday | 2 | Not a great way for paying back what you learned from others | 1348 | 559 | Technology | [link](https://twitter.com/arthurmensch/status/2134902728568774739) · [HN](https://news.ycombinator.com/item?id=50988103) |
+| 2026-12-21 | Monday | 3 | Opus 5.6 and Sonnet 5.6 | 1187 | 1285 | Technology | [link](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [HN](https://news.ycombinator.com/item?id=50995718) |
+| 2026-12-21 | Monday | 4 | I hope Anthropic don’t bring an end to our luck | 895 | 465 | Technology | [link](https://simmsreeve.com/blog/lucky/) · [HN](https://news.ycombinator.com/item?id=50991352) |
+| 2026-12-21 | Monday | 5 | Pi Roam | 838 | 232 | Technology | [link](https://pi.dev/roam) · [HN](https://news.ycombinator.com/item?id=50993391) |
+| 2026-12-21 | Monday | 6 | Don't cancel your subscriptions, open-source your traces | 797 | 5 | Technology | [link](https://www.jonat.li/writing/share-your-traces) · [HN](https://news.ycombinator.com/item?id=50997088) |
+| 2026-12-21 | Monday | 7 | Upload your agent logs to accelerate open-source LLM research | 770 | 249 | Technology | [link](https://commontraces.org/) · [HN](https://news.ycombinator.com/item?id=50996047) |
+| 2026-12-21 | Monday | 8 | DeepSeek prices may be causing Anthropic to influence government regulations | 735 | 318 | Technology | [link](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) · [HN](https://news.ycombinator.com/item?id=51000839) |
+| 2026-12-21 | Monday | 9 | There's currently no reason to use Fable 5.2 or Opus 5.5 | 645 | 339 | Technology | [link](https://micjm.com/blog/fable-5-2-and-opus-5-5/) · [HN](https://news.ycombinator.com/item?id=50994244) |
+| 2026-12-21 | Monday | 10 | Kimi K3.2 Flash | 641 | 126 | Technology | [link](https://www.kimi.ai/blog/kimi-k3-2-flash) · [HN](https://news.ycombinator.com/item?id=51000756) |
 | 2026-12-20 | Sunday | 1 | Block Anthropic traffic from your websites | 1572 | 632 | Technology | [link](https://github.com/LEXUGE/robotic) · [HN](https://news.ycombinator.com/item?id=50976255) |
 | 2026-12-20 | Sunday | 2 | Goodbye, Anthropic | 1422 | 707 | Technology | [link](https://verne.sh/goodbye-anthropic/) · [HN](https://news.ycombinator.com/item?id=50983207) |
 | 2026-12-20 | Sunday | 3 | It's already too late | 819 | 748 | Technology | [link](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) · [HN](https://news.ycombinator.com/item?id=50978627) |
