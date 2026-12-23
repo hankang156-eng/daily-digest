@@ -1,9 +1,58 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-22 · 12877 items*
+*Last updated: 2026-12-23 · 12926 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-22 | Claude won't finish an XSS audit on my own website without “Defense Access” | HN | Technology | tech | 2026-12-22 | [link](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) |
+| 2026-12-22 | Starship Caught | HN | Technology | tech | 2026-12-22 | [link](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) |
+| 2026-12-22 | Mistral Discovery: Frontier AI in the hands of scientists | HN | Technology | tech | 2026-12-22 | [link](https://mistral.ai/news/mistral-discovery/) |
+| 2026-12-22 | Ask HN: Where did you move to from Claude Code | HN | Technology | tech | 2026-12-22 | [link](https://news.ycombinator.com/item?id=51002896) |
+| 2026-12-22 | I'm canceling my Anthropic Max subscription | HN | Technology | tech | 2026-12-22 | [link](https://news.ycombinator.com/item?id=51002983) |
+| 2026-12-22 | Ask HN: Any way we could have an additional, non-AI frontpage? | HN | Technology | tech | 2026-12-22 | [link](https://news.ycombinator.com/item?id=51004044) |
+| 2026-12-22 | Tell HN: Upvote interesting stories on /newest | HN | Technology | tech | 2026-12-22 | [link](https://news.ycombinator.com/item?id=51008888) |
+| 2026-12-22 | Linux on Apple Silicon M1-M6 | HN | Technology | tech | 2026-12-22 | [link](https://aurorasilicon.org/) |
+| 2026-12-22 | Clint Eastwood has died | HN | Technology | tech | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) |
+| 2026-12-22 | Claude Opus 5.6 requires data retention by default | HN | Technology | tech | 2026-12-22 | [link](https://claude.com/changelog/claude-opus-5-6-data-retention) |
+| 2026-12-22 | Cloudflare's Responsible AI page stops saying they don't train LLMs on your data | HN | Technology | tech | 2026-12-22 | [link](https://news.ycombinator.com/item?id=51016411) |
+| 2026-12-22 | Endometriosis: A cancer-like phenomenon | HN | Technology | tech | 2026-12-22 | [link](https://www.intechopen.com/chapters/1241764) |
+| 2026-12-22 | The Blood programming language | HN | Technology | tech | 2026-12-22 | [link](https://github.com/anomalyco/blood) |
+| 2026-12-22 | Ask HN: Are you going to stop using Claude at work? | HN | Technology | tech | 2026-12-22 | [link](https://news.ycombinator.com/item?id=51010756) |
+| 2026-12-22 | Bosch launches official heat pump APIs for local and remote access | HN | Technology | tech | 2026-12-22 | [link](https://developer.bosch-homecomfortgroup.com/) |
+| 2026-12-22 | Verified ZDR | HN | Technology | tech | 2026-12-22 | [link](https://openrouter.ai/blog/announcements/verified-zdr/) |
+| 2026-12-22 | Chip Export Bills Could Reorder Trade and Risk Retaliation | NYT · Economy | Economy | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html) |
+| 2026-12-22 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-22 | David Ellison’s Scorched-Earth Campaign to Forge a Media Empire | NYT · Business | Business | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html) |
+| 2026-12-22 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |
+| 2026-12-22 | From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026 | NYT · Business | Business | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html) |
+| 2026-12-22 | U.S. Chips Powered Iranian Drones That Attacked American Forces | NYT · Technology | Technology | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) |
+| 2026-12-22 | A.I. Bulls Are Unfazed by Calls to Rein In the Technology | NYT · Business | Business | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html) |
+| 2026-12-22 | AI Is Coming for the Corporate Org Chart, and Middle Managers | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html) |
+| 2026-12-22 | Have We Reached the End of Normal? | NYT · Technology | Technology | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html) |
+| 2026-12-22 | I Saw the Financial Crisis Coming. Here’s What I Make of This Moment. | NYT · Opinion | Opinion | opinion | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html) |
+| 2026-12-22 | Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says | NYT · U.S. | U.S. | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html) |
+| 2026-12-22 | Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid | NYT · Business | Business | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html) |
+| 2026-12-22 | Inside a Minnesota Prosecutor’s Push to Charge Jesus Ochoa With Murder of Alex Pretti | NYT · U.S. | U.S. | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/us/alex-pretti-renee-good-federal-agent-immunity.html) |
+| 2026-12-22 | Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back | NYT · Technology | Technology | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) |
+| 2026-12-22 | How Can A.I. Be Moving So Fast and Changing So Little? | NYT · Opinion | Opinion | opinion | 2026-12-22 | [link](https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html) |
+| 2026-12-22 | Small Solar Hits a Big Roadblock | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html) |
+| 2026-12-22 | South Korea Sends America a Warning About A.I. | NYT · Opinion | Opinion | opinion | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html) |
+| 2026-12-22 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-22 | States Sue A.I. Companies Over ‘Ultrahazardous Activity’ | NYT · Technology | Technology | news | 2026-12-16 | [link](https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html) |
+| 2026-12-22 | Are We Starting to Talk Like Chatbots? | NYT · Technology | Technology | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html) |
+| 2026-12-22 | Macquarie to transfer control of Hull fiber company KCOM to lenders - report | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-22 | [link](https://www.datacenterdynamics.com/en/news/macquarie-to-transfer-control-of-hull-fiber-company-kcom-to-lenders-report/) |
+| 2026-12-22 | US could face shortfall of grid equipment by 2030: Johns Hopkins report | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-22 | [link](https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/) |
+| 2026-12-22 | UK government could pause post-2030 grid connection offers, threatening data center development - re | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-22 | [link](https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/) |
+| 2026-12-22 | Transmission spending to blame for 20% of retail electricity price rise: LBL | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-22 | [link](https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/) |
+| 2026-12-22 | 2026 in review: The wildest year in energy | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-22 | [link](https://www.latitudemedia.com/news/open-circuit-2026-in-review-the-wildest-year-in-energy/) |
+| 2026-12-22 | Our top five podcast episodes of 2026 | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-22 | [link](https://www.latitudemedia.com/news/our-top-five-podcast-episodes-of-2026/) |
+| 2026-12-22 | Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-22 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/) |
+| 2026-12-22 | Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-22 | [link](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) |
+| 2026-12-22 | asgi-gzip 0.4 | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-22 | [link](https://simonwillison.net/2026/Dec/22/asgi-gzip/) |
+| 2026-12-22 | How does HBM [High Bandwidth Memory] Work and How is it Made? | YouTube · Branch Education | General | video | 2026-12-22 | [link](https://www.youtube.com/watch?v=4l7gFlo_YNw) |
+| 2026-12-22 | Are the big labs about to eat robotics? – Sergey Levine | YouTube · Dwarkesh Patel | General | video | 2026-12-22 | [link](https://www.youtube.com/watch?v=ZEheHVY89Iw) |
+| 2026-12-22 | This 20th Century Philosopher Holds the Key to Our 21st Century Problems \| The Ezra Klein Show | YouTube · The Ezra Klein Show | General | video | 2026-12-22 | [link](https://www.youtube.com/watch?v=JOh46t8tfIc) |
+| 2026-12-22 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-21 | "I can't give you that tokenizer" | HN | Technology | tech | 2026-12-21 | [link](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) |
 | 2026-12-21 | Not a great way for paying back what you learned from others | HN | Technology | tech | 2026-12-21 | [link](https://twitter.com/arthurmensch/status/2134902728568774739) |
 | 2026-12-21 | Opus 5.6 and Sonnet 5.6 | HN | Technology | tech | 2026-12-21 | [link](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |

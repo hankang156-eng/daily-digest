@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-22 · 582 days · 5820 stories*
+*Last updated: 2026-12-23 · 583 days · 5830 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-22 | Tuesday | 1 | Claude won't finish an XSS audit on my own website without “Defense Access” | 1711 | 515 | Technology | [link](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · [HN](https://news.ycombinator.com/item?id=51002442) |
+| 2026-12-22 | Tuesday | 2 | Starship Caught | 1534 | 800 | Technology | [link](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) · [HN](https://news.ycombinator.com/item?id=51012156) |
+| 2026-12-22 | Tuesday | 3 | Mistral Discovery: Frontier AI in the hands of scientists | 1511 | 310 | Technology | [link](https://mistral.ai/news/mistral-discovery/) · [HN](https://news.ycombinator.com/item?id=51008586) |
+| 2026-12-22 | Tuesday | 4 | Ask HN: Where did you move to from Claude Code | 1326 | 532 | Technology | [link](https://news.ycombinator.com/item?id=51002896) · [HN](https://news.ycombinator.com/item?id=51002896) |
+| 2026-12-22 | Tuesday | 5 | I'm canceling my Anthropic Max subscription | 1281 | 353 | Technology | [link](https://news.ycombinator.com/item?id=51002983) · [HN](https://news.ycombinator.com/item?id=51002983) |
+| 2026-12-22 | Tuesday | 6 | Ask HN: Any way we could have an additional, non-AI frontpage? | 1280 | 571 | Technology | [link](https://news.ycombinator.com/item?id=51004044) · [HN](https://news.ycombinator.com/item?id=51004044) |
+| 2026-12-22 | Tuesday | 7 | Tell HN: Upvote interesting stories on /newest | 874 | 101 | Technology | [link](https://news.ycombinator.com/item?id=51008888) · [HN](https://news.ycombinator.com/item?id=51008888) |
+| 2026-12-22 | Tuesday | 8 | Linux on Apple Silicon M1-M6 | 840 | 691 | Technology | [link](https://aurorasilicon.org/) · [HN](https://news.ycombinator.com/item?id=51006486) |
+| 2026-12-22 | Tuesday | 9 | Clint Eastwood has died | 747 | 161 | Technology | [link](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) · [HN](https://news.ycombinator.com/item?id=51017091) |
+| 2026-12-22 | Tuesday | 10 | Claude Opus 5.6 requires data retention by default | 652 | 273 | Technology | [link](https://claude.com/changelog/claude-opus-5-6-data-retention) · [HN](https://news.ycombinator.com/item?id=51009951) |
 | 2026-12-21 | Monday | 1 | "I can't give you that tokenizer" | 2171 | 619 | Technology | [link](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · [HN](https://news.ycombinator.com/item?id=50999227) |
 | 2026-12-21 | Monday | 2 | Not a great way for paying back what you learned from others | 1348 | 559 | Technology | [link](https://twitter.com/arthurmensch/status/2134902728568774739) · [HN](https://news.ycombinator.com/item?id=50988103) |
 | 2026-12-21 | Monday | 3 | Opus 5.6 and Sonnet 5.6 | 1187 | 1285 | Technology | [link](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [HN](https://news.ycombinator.com/item?id=50995718) |
