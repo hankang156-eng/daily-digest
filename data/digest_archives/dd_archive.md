@@ -1,9 +1,40 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-23 · 12926 items*
+*Last updated: 2026-12-24 · 12957 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-23 | Chip Export Bills Could Reorder Trade and Risk Retaliation | NYT · Economy | Economy | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html) |
+| 2026-12-23 | Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html) |
+| 2026-12-23 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |
+| 2026-12-23 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-23 | AI Is Coming for the Corporate Org Chart, and Middle Managers | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html) |
+| 2026-12-23 | Have We Reached the End of Normal? | NYT · Technology | Technology | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html) |
+| 2026-12-23 | David Ellison’s Scorched-Earth Campaign to Forge a Media Empire | NYT · Business | Business | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html) |
+| 2026-12-23 | Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas. | NYT · Technology | Technology | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html) |
+| 2026-12-23 | I Saw the Financial Crisis Coming. Here’s What I Make of This Moment. | NYT · Opinion | Opinion | opinion | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html) |
+| 2026-12-23 | We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising. | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html) |
+| 2026-12-23 | U.S. Chips Powered Iranian Drones That Attacked American Forces | NYT · Technology | Technology | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) |
+| 2026-12-23 | What to Know About Cyberattacks Fueled by A.I. Tools Like Artex | NYT · Politics | Politics | news | 2026-12-23 | [link](https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html) |
+| 2026-12-23 | South Korea Sends America a Warning About A.I. | NYT · Opinion | Opinion | opinion | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html) |
+| 2026-12-23 | Google’s A.I. Agent Has Arrived. Try These 5 Tasks. | NYT · Technology | Technology | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html) |
+| 2026-12-23 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-23 | The Chaos of Amazon Is Staring Right at Us | NYT · Technology | Technology | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html) |
+| 2026-12-23 | Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back | NYT · Technology | Technology | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) |
+| 2026-12-23 | Idealism, Capitalism and the Law Firm That Cut a Deal With Trump | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html) |
+| 2026-12-23 | Judge Dismisses Lawsuit Against Trump Presidential Library | NYT · Politics | Politics | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html) |
+| 2026-12-23 | How Can A.I. Be Moving So Fast and Changing So Little? | NYT · Opinion | Opinion | opinion | 2026-12-22 | [link](https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html) |
+| 2026-12-23 | New sovereign cloud launched by Thales in Germany | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-23 | [link](https://www.datacenterdynamics.com/en/news/new-sovereign-cloud-launched-by-thales-in-germany/) |
+| 2026-12-23 | Japan targets 30GW of power infrastructure by 2035 as data center demand surges | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-23 | [link](https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/) |
+| 2026-12-23 | Quoting Boris Cherny | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-23 | [link](https://simonwillison.net/2026/Dec/23/boris-cherny/) |
+| 2026-12-23 | Can Microfluidics Solve the Biggest Data Center Cooling Challenges? | IEEE Spectrum Energy · AI Infrastructure | Infrastructure | tech | 2026-12-23 | [link](https://spectrum.ieee.org/ai-data-center-microfluidics-cooling) |
+| 2026-12-23 | Datasette Edit (Datasette Advent Day 23) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-23 | [link](https://simonwillison.net/2026/Dec/23/datasette-edit/) |
+| 2026-12-23 | PPL, Camus Energy partner on flexible interconnection for data centers | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-23 | [link](https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/) |
+| 2026-12-23 | The state decisions that will shape large load power in 2027 | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-23 | [link](https://www.latitudemedia.com/news/the-state-decisions-that-will-shape-large-load-power-in-2027/) |
+| 2026-12-23 | Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-23 | [link](https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/) |
+| 2026-12-23 | Clint Eastwood Dies at 96 | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-23 | [link](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT) |
+| 2026-12-23 | The Year Mathematics Fell | YouTube · Welch Labs | General | video | 2026-12-23 | [link](https://www.youtube.com/watch?v=CPYJvyDx9QE) |
+| 2026-12-23 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-22 | Claude won't finish an XSS audit on my own website without “Defense Access” | HN | Technology | tech | 2026-12-22 | [link](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) |
 | 2026-12-22 | Starship Caught | HN | Technology | tech | 2026-12-22 | [link](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) |
 | 2026-12-22 | Mistral Discovery: Frontier AI in the hands of scientists | HN | Technology | tech | 2026-12-22 | [link](https://mistral.ai/news/mistral-discovery/) |
