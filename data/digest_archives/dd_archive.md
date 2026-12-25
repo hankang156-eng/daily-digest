@@ -1,9 +1,54 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-24 · 12957 items*
+*Last updated: 2026-12-25 · 13002 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-24 | Tell HN: Merry Christmas | HN | Technology | tech | 2026-12-24 | [link](https://news.ycombinator.com/item?id=51039205) |
+| 2026-12-24 | Jensen Huang says Nvidia will now be a frontier AI model company | HN | Technology | tech | 2026-12-24 | [link](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) |
+| 2026-12-24 | Judge bans Meta glasses in the Netherlands | HN | Technology | tech | 2026-12-24 | [link](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) |
+| 2026-12-24 | Dutch court orders Meta to halt sales of smart glasses in the Netherlands | HN | Technology | tech | 2026-12-24 | [link](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) |
+| 2026-12-24 | Neutrino-2: Frontier 26B Reasoning in 4.8 GB | HN | Technology | tech | 2026-12-24 | [link](https://www.fermionresearch.com/research/neutrino-2/) |
+| 2026-12-24 | Meta Glasses Banned in the Netherlands | HN | Technology | tech | 2026-12-24 | [link](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) |
+| 2026-12-24 | Backdoor in upstream anacron since Dec 2025 | HN | Technology | tech | 2026-12-24 | [link](https://www.openwall.com/lists/oss-security/2026/12/24/12) |
+| 2026-12-24 | An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs | HN | Technology | tech | 2026-12-24 | [link](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) |
+| 2026-12-24 | OpenAI Codex now refuses to compose original music via MIDI, notation, and code | HN | Technology | tech | 2026-12-24 | [link](https://github.com/openai/codex/issues/70477) |
+| 2026-12-24 | OpenAI has banned composing music in Codex | HN | Technology | tech | 2026-12-24 | [link](https://www.reddit.com/r/codex/s/Tgrc4tzo4a) |
+| 2026-12-24 | A full 0-click AirDrop chain from a TLS bug | HN | Technology | tech | 2026-12-24 | [link](https://calif.io/research/airdrop) |
+| 2026-12-24 | Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation | HN | Technology | tech | 2026-12-24 | [link](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/) |
+| 2026-12-24 | Samsung moves SmartThings API access behind paywall | HN | Technology | tech | 2026-12-24 | [link](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) |
+| 2026-12-24 | Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti | HN | Technology | tech | 2026-12-24 | [link](https://mackgrenfell.com/berlin-wall) |
+| 2026-12-24 | The CIA Station in Mexico: The Last JFK Assassination Records Secrets | HN | Technology | tech | 2026-12-24 | [link](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records) |
+| 2026-12-24 | New technology can diagnose four deadly diseases in an hour with little blood | HN | Technology | tech | 2026-12-24 | [link](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/) |
+| 2026-12-24 | Chip Export Bills Could Reorder Trade and Risk Retaliation | NYT · Economy | Economy | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html) |
+| 2026-12-24 | The Big Climate Stories You May Have Missed | NYT · Energy & Environment | Energy & Environment | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html) |
+| 2026-12-24 | ‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More | NYT · Technology | Technology | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html) |
+| 2026-12-24 | The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life | NYT · Technology | Technology | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html) |
+| 2026-12-24 | Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html) |
+| 2026-12-24 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |
+| 2026-12-24 | Pentagon Seeks Bigger Role for Industry in Military Cyber Operations | NYT · Politics | Politics | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html) |
+| 2026-12-24 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-24 | David Ellison’s Scorched-Earth Campaign to Forge a Media Empire | NYT · Business | Business | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html) |
+| 2026-12-24 | A.I. Bulls Are Unfazed by Calls to Rein In the Technology | NYT · Business | Business | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html) |
+| 2026-12-24 | Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations | NYT · Politics | Politics | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html) |
+| 2026-12-24 | South Korea Sends America a Warning About A.I. | NYT · Opinion | Opinion | opinion | 2026-12-24 | [link](https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html) |
+| 2026-12-24 | The Supreme Court’s Mixed Record on Respecting Precedent | NYT · Politics | Politics | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html) |
+| 2026-12-24 | Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas. | NYT · Technology | Technology | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html) |
+| 2026-12-24 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-24 | U.S. Chips Powered Iranian Drones That Attacked American Forces | NYT · Technology | Technology | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) |
+| 2026-12-24 | Season’s Greetings! With an Assist From A.I. | NYT · Technology | Technology | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html) |
+| 2026-12-24 | I Saw the Financial Crisis Coming. Here’s What I Make of This Moment. | NYT · Opinion | Opinion | opinion | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html) |
+| 2026-12-24 | Judge Dismisses Lawsuit Against Trump Presidential Library | NYT · Politics | Politics | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html) |
+| 2026-12-24 | Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back | NYT · Technology | Technology | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) |
+| 2026-12-24 | Megaspeed to face criminal charges in Singapore - report | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-24 | [link](https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/) |
+| 2026-12-24 | Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-24 | [link](https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/) |
+| 2026-12-24 | Every renewable energy law needs to be rewritten | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-24 | [link](https://www.latitudemedia.com/news/every-renewable-energy-law-needs-to-be-rewritten/) |
+| 2026-12-24 | DOE foreign grid equipment draft rules avoid blanket bans but lack detail | Utility Dive · AI Infrastructure | Infrastructure | tech | 2026-12-24 | [link](https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/) |
+| 2026-12-24 | Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-24 | [link](https://simonwillison.net/2026/Dec/24/dbshare-town/) |
+| 2026-12-24 | Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-24 | [link](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/) |
+| 2026-12-24 | How do Video Game Consoles Work? | YouTube · Branch Education | General | video | 2026-12-24 | [link](https://www.youtube.com/watch?v=6Vz6FdzikMQ) |
+| 2026-12-24 | How Do You Test 30 Years of Weather in One Year? | YouTube · Engineering with Rosie | General | video | 2026-12-24 | [link](https://www.youtube.com/watch?v=lIz_k3ociBg) |
+| 2026-12-24 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-23 | Chip Export Bills Could Reorder Trade and Risk Retaliation | NYT · Economy | Economy | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html) |
 | 2026-12-23 | Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html) |
 | 2026-12-23 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |

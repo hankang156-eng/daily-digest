@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-23 · 583 days · 5830 stories*
+*Last updated: 2026-12-25 · 584 days · 5840 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-24 | Thursday | 1 | Tell HN: Merry Christmas | 1377 | 411 | Technology | [link](https://news.ycombinator.com/item?id=51039205) · [HN](https://news.ycombinator.com/item?id=51039205) |
+| 2026-12-24 | Thursday | 2 | Jensen Huang says Nvidia will now be a frontier AI model company | 1220 | 728 | Technology | [link](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · [HN](https://news.ycombinator.com/item?id=51036170) |
+| 2026-12-24 | Thursday | 3 | Judge bans Meta glasses in the Netherlands | 1204 | 6 | Technology | [link](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) · [HN](https://news.ycombinator.com/item?id=51036197) |
+| 2026-12-24 | Thursday | 4 | Dutch court orders Meta to halt sales of smart glasses in the Netherlands | 867 | 1091 | Technology | [link](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) · [HN](https://news.ycombinator.com/item?id=51036098) |
+| 2026-12-24 | Thursday | 5 | Neutrino-2: Frontier 26B Reasoning in 4.8 GB | 731 | 339 | Technology | [link](https://www.fermionresearch.com/research/neutrino-2/) · [HN](https://news.ycombinator.com/item?id=51033885) |
+| 2026-12-24 | Thursday | 6 | Meta Glasses Banned in the Netherlands | 580 | 4 | Technology | [link](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) · [HN](https://news.ycombinator.com/item?id=51036267) |
+| 2026-12-24 | Thursday | 7 | Backdoor in upstream anacron since Dec 2025 | 569 | 189 | Technology | [link](https://www.openwall.com/lists/oss-security/2026/12/24/12) · [HN](https://news.ycombinator.com/item?id=51041924) |
+| 2026-12-24 | Thursday | 8 | An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs | 502 | 231 | Technology | [link](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) · [HN](https://news.ycombinator.com/item?id=51039008) |
+| 2026-12-24 | Thursday | 9 | OpenAI Codex now refuses to compose original music via MIDI, notation, and code | 490 | 216 | Technology | [link](https://github.com/openai/codex/issues/70477) · [HN](https://news.ycombinator.com/item?id=51042083) |
+| 2026-12-24 | Thursday | 10 | OpenAI has banned composing music in Codex | 347 | 216 | Technology | [link](https://www.reddit.com/r/codex/s/Tgrc4tzo4a) · [HN](https://news.ycombinator.com/item?id=51036911) |
 | 2026-12-22 | Tuesday | 1 | Claude won't finish an XSS audit on my own website without “Defense Access” | 1711 | 515 | Technology | [link](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · [HN](https://news.ycombinator.com/item?id=51002442) |
 | 2026-12-22 | Tuesday | 2 | Starship Caught | 1534 | 800 | Technology | [link](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) · [HN](https://news.ycombinator.com/item?id=51012156) |
 | 2026-12-22 | Tuesday | 3 | Mistral Discovery: Frontier AI in the hands of scientists | 1511 | 310 | Technology | [link](https://mistral.ai/news/mistral-discovery/) · [HN](https://news.ycombinator.com/item?id=51008586) |
