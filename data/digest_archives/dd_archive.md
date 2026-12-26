@@ -1,9 +1,49 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-25 · 13002 items*
+*Last updated: 2026-12-26 · 13042 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-25 | Opus had silently removed full protein sequences from our mutation SFT data | HN | Technology | tech | 2026-12-25 | [link](https://twitter.com/wufang40615703/status/2136311263143874671) |
+| 2026-12-25 | Freenet 1.0 | HN | Technology | tech | 2026-12-25 | [link](https://freenet.org/about/news/freenet-1-0/) |
+| 2026-12-25 | Opus disagreed with my decisions changed my project and lied about it | HN | Technology | tech | 2026-12-25 | [link](https://twitter.com/ky__zo/status/2136193907243286847) |
+| 2026-12-25 | The Grug Brained Developer (2022) | HN | Technology | tech | 2026-12-25 | [link](https://grugbrain.dev/) |
+| 2026-12-25 | Found a backdoor on my NixOS laptop | HN | Technology | tech | 2026-12-25 | [link](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) |
+| 2026-12-25 | End of an Era | HN | Technology | tech | 2026-12-25 | [link](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) |
+| 2026-12-25 | Ask HN: What fiction books have you been reading in 2026? | HN | Technology | tech | 2026-12-25 | [link](https://news.ycombinator.com/item?id=51053147) |
+| 2026-12-25 | Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails | HN | Technology | tech | 2026-12-25 | [link](https://twitter.com/_sholtodouglas/status/2136543791209455758) |
+| 2026-12-25 | Inference Cooperative | HN | Technology | tech | 2026-12-25 | [link](https://docs.inference.coop/) |
+| 2026-12-25 | Object shot down by Finland "highly likely" a Russian cruise missile | HN | Technology | tech | 2026-12-25 | [link](https://yle.fi/a/74-20264001) |
+| 2026-12-25 | Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? | HN | Technology | tech | 2026-12-25 | [link](https://news.ycombinator.com/item?id=51050528) |
+| 2026-12-25 | Coinbase Hack – $80M+ Stolen | HN | Technology | tech | 2026-12-25 | [link](https://crypto.news/coinbase-confirms-corporate-funds-theft/) |
+| 2026-12-25 | KFC Japan breach exposes up to 17.45M app accounts | HN | Technology | tech | 2026-12-25 | [link](https://japan.kfc.co.jp/news_release/8208) |
+| 2026-12-25 | C-Portify: USB-B to USB-C conversion kit | HN | Technology | tech | 2026-12-25 | [link](https://github.com/1c3d1v3r/C-Portify) |
+| 2026-12-25 | Challenging projects every programmer should try (2019) | HN | Technology | tech | 2026-12-25 | [link](https://austinhenley.com/blog/challengingprojects.html) |
+| 2026-12-25 | Evil Attractor States in LLMs | HN | Technology | tech | 2026-12-25 | [link](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) |
+| 2026-12-25 | Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions | NYT · Business | Business | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html) |
+| 2026-12-25 | ‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More | NYT · Technology | Technology | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html) |
+| 2026-12-25 | Chip Export Bills Could Reorder Trade and Risk Retaliation | NYT · Economy | Economy | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html) |
+| 2026-12-25 | The Big Climate Stories You May Have Missed | NYT · Energy & Environment | Energy & Environment | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html) |
+| 2026-12-25 | Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html) |
+| 2026-12-25 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |
+| 2026-12-25 | U.S. Chip Crackdown Could Buy Time in the A.I. Race With China | NYT · Politics | Politics | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html) |
+| 2026-12-25 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-25 | The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life | NYT · Technology | Technology | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html) |
+| 2026-12-25 | A.I. Bulls Are Unfazed by Calls to Rein In the Technology | NYT · Business | Business | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html) |
+| 2026-12-25 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-25 | Pentagon Seeks Bigger Role for Industry in Military Cyber Operations | NYT · Politics | Politics | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html) |
+| 2026-12-25 | People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime. | NYT · U.S. | U.S. | news | 2026-12-26 | [link](https://www.nytimes.com/2026/12/26/us/fbi-dna-idaho-kohberger.html) |
+| 2026-12-25 | Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas. | NYT · Technology | Technology | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html) |
+| 2026-12-25 | Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations | NYT · Politics | Politics | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html) |
+| 2026-12-25 | U.S. Chips Powered Iranian Drones That Attacked American Forces | NYT · Technology | Technology | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) |
+| 2026-12-25 | South Korea Sends America a Warning About A.I. | NYT · Opinion | Opinion | opinion | 2026-12-24 | [link](https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html) |
+| 2026-12-25 | I Saw the Financial Crisis Coming. Here’s What I Make of This Moment. | NYT · Opinion | Opinion | opinion | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html) |
+| 2026-12-25 | The Tug of War Between A.I. and Interest Rates in Your 401(k) | NYT · Your Money | Your Money | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html) |
+| 2026-12-25 | Putting Socially Conscious Investments in 401(k) Plans Could Get Harder | NYT · Your Money | Your Money | news | 2026-11-24 | [link](https://www.nytimes.com/2026/11/24/your-money/401k-esg-rules.html) |
+| 2026-12-25 | Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmere | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-25 | [link](https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/) |
+| 2026-12-25 | Pelican brass band Christmas carols | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-25 | [link](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) |
+| 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-25 | [link](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) |
+| 2026-12-25 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-24 | Tell HN: Merry Christmas | HN | Technology | tech | 2026-12-24 | [link](https://news.ycombinator.com/item?id=51039205) |
 | 2026-12-24 | Jensen Huang says Nvidia will now be a frontier AI model company | HN | Technology | tech | 2026-12-24 | [link](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) |
 | 2026-12-24 | Judge bans Meta glasses in the Netherlands | HN | Technology | tech | 2026-12-24 | [link](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) |

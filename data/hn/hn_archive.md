@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-25 · 584 days · 5840 stories*
+*Last updated: 2026-12-26 · 585 days · 5850 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-25 | Friday | 1 | Opus had silently removed full protein sequences from our mutation SFT data | 1465 | 468 | Technology | [link](https://twitter.com/wufang40615703/status/2136311263143874671) · [HN](https://news.ycombinator.com/item?id=51046440) |
+| 2026-12-25 | Friday | 2 | Freenet 1.0 | 1188 | 408 | Technology | [link](https://freenet.org/about/news/freenet-1-0/) · [HN](https://news.ycombinator.com/item?id=51052051) |
+| 2026-12-25 | Friday | 3 | Opus disagreed with my decisions changed my project and lied about it | 873 | 390 | Technology | [link](https://twitter.com/ky__zo/status/2136193907243286847) · [HN](https://news.ycombinator.com/item?id=51048937) |
+| 2026-12-25 | Friday | 4 | The Grug Brained Developer (2022) | 673 | 209 | Technology | [link](https://grugbrain.dev/) · [HN](https://news.ycombinator.com/item?id=51049398) |
+| 2026-12-25 | Friday | 5 | Found a backdoor on my NixOS laptop | 608 | 480 | Technology | [link](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) · [HN](https://news.ycombinator.com/item?id=51050196) |
+| 2026-12-25 | Friday | 6 | End of an Era | 486 | 434 | Technology | [link](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) · [HN](https://news.ycombinator.com/item?id=51054158) |
+| 2026-12-25 | Friday | 7 | Ask HN: What fiction books have you been reading in 2026? | 443 | 690 | Technology | [link](https://news.ycombinator.com/item?id=51053147) · [HN](https://news.ycombinator.com/item?id=51053147) |
+| 2026-12-25 | Friday | 8 | Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails | 400 | 256 | Technology | [link](https://twitter.com/_sholtodouglas/status/2136543791209455758) · [HN](https://news.ycombinator.com/item?id=51053188) |
+| 2026-12-25 | Friday | 9 | Inference Cooperative | 381 | 128 | Technology | [link](https://docs.inference.coop/) · [HN](https://news.ycombinator.com/item?id=51050669) |
+| 2026-12-25 | Friday | 10 | Object shot down by Finland "highly likely" a Russian cruise missile | 356 | 550 | Technology | [link](https://yle.fi/a/74-20264001) · [HN](https://news.ycombinator.com/item?id=51048515) |
 | 2026-12-24 | Thursday | 1 | Tell HN: Merry Christmas | 1377 | 411 | Technology | [link](https://news.ycombinator.com/item?id=51039205) · [HN](https://news.ycombinator.com/item?id=51039205) |
 | 2026-12-24 | Thursday | 2 | Jensen Huang says Nvidia will now be a frontier AI model company | 1220 | 728 | Technology | [link](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · [HN](https://news.ycombinator.com/item?id=51036170) |
 | 2026-12-24 | Thursday | 3 | Judge bans Meta glasses in the Netherlands | 1204 | 6 | Technology | [link](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) · [HN](https://news.ycombinator.com/item?id=51036197) |
