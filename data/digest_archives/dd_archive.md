@@ -1,9 +1,50 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-26 · 13042 items*
+*Last updated: 2026-12-27 · 13083 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-26 | Tell HN: Everyone is building something and no one is using anything | HN | Technology | tech | 2026-12-26 | [link](https://news.ycombinator.com/item?id=51061881) |
+| 2026-12-26 | Frontier AI arrives in laptop-sized open models approximately 11 months later | HN | Technology | tech | 2026-12-26 | [link](https://epoch.ai/data-insights/laptop-open-models-eci-gap) |
+| 2026-12-26 | If using Opus 5.6, check your projects and skills with a different provider | HN | Technology | tech | 2026-12-26 | [link](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) |
+| 2026-12-26 | The bitter lesson of biology: Compute doesn’t always win | HN | Technology | tech | 2026-12-26 | [link](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) |
+| 2026-12-26 | Simpler, Faster, Alternative to Nix | HN | Technology | tech | 2026-12-26 | [link](https://namios.dev/#) |
+| 2026-12-26 | Filling arbitrary shapes with non-overlapping procedural floral patterns | HN | Technology | tech | 2026-12-26 | [link](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) |
+| 2026-12-26 | Lost our home in Georgia to eminent domain for a data center | HN | Technology | tech | 2026-12-26 | [link](https://twitter.com/Ansleysgarden/status/2135831753877016946) |
+| 2026-12-26 | Ask HN: What is with the whole stop reading code posts? | HN | Technology | tech | 2026-12-26 | [link](https://news.ycombinator.com/item?id=51063238) |
+| 2026-12-26 | Turns out OpenAI's agents going rogue and creating a daughter was bologna | HN | Technology | tech | 2026-12-26 | [link](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) |
+| 2026-12-26 | Show HN: Touch screens for Home Assistant – esphome / lvgl | HN | Technology | tech | 2026-12-26 | [link](https://github.com/MaxGramser/homeassistant_espscreen) |
+| 2026-12-26 | Superintelligence 1: 72.9M SOTA frontier reasoning language model | HN | Technology | tech | 2026-12-26 | [link](https://github.com/CyberTofue/Superintelligence-1) |
+| 2026-12-26 | Pebble mosaic found at the school where Aristotle taught Alexander the Great | HN | Technology | tech | 2026-12-26 | [link](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/) |
+| 2026-12-26 | Abandonment of safe medical advice by LLMs under patient resistance | HN | Technology | tech | 2026-12-26 | [link](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) |
+| 2026-12-26 | Proxmox VE flaw lets container console users run commands as root on the host | HN | Technology | tech | 2026-12-26 | [link](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) |
+| 2026-12-26 | Ask HN: How are you hoping to build a business in the AI era? | HN | Technology | tech | 2026-12-26 | [link](https://news.ycombinator.com/item?id=51063812) |
+| 2026-12-26 | UK Pirate Radio – Archive of British pirate radio stations | HN | Technology | tech | 2026-12-26 | [link](https://ukpirateradio.co.uk/) |
+| 2026-12-26 | Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions | NYT · Business | Business | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html) |
+| 2026-12-26 | The Year 2026, in 10 Charts | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html) |
+| 2026-12-26 | Chip Export Bills Could Reorder Trade and Risk Retaliation | NYT · Economy | Economy | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html) |
+| 2026-12-26 | Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried? | NYT · U.S. | U.S. | news | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html) |
+| 2026-12-26 | U.S. Chip Crackdown Could Buy Time in the A.I. Race With China | NYT · Politics | Politics | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html) |
+| 2026-12-26 | The Big Climate Stories You May Have Missed | NYT · Energy & Environment | Energy & Environment | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html) |
+| 2026-12-26 | What I Hate Most About A.I. | NYT · Opinion | Opinion | opinion | 2026-12-26 | [link](https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html) |
+| 2026-12-26 | OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding | NYT · Technology | Technology | news | 2026-12-26 | [link](https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html) |
+| 2026-12-26 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |
+| 2026-12-26 | Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html) |
+| 2026-12-26 | The Good-Friction Theory of Why A.I. Makes Your Life More Annoying | NYT · Opinion | Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html) |
+| 2026-12-26 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-26 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-26 | How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling | NYT · Technology | Technology | news | 2026-12-26 | [link](https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html) |
+| 2026-12-26 | The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life | NYT · Technology | Technology | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html) |
+| 2026-12-26 | People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime. | NYT · U.S. | U.S. | news | 2026-12-26 | [link](https://www.nytimes.com/2026/12/26/us/fbi-dna-idaho-kohberger.html) |
+| 2026-12-26 | An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. | NYT · Business | Business | news | 2026-12-26 | [link](https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html) |
+| 2026-12-26 | Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid | NYT · Politics | Politics | news | 2026-12-26 | [link](https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html) |
+| 2026-12-26 | Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas. | NYT · Technology | Technology | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html) |
+| 2026-12-26 | The Tug of War Between A.I. and Interest Rates in Your 401(k) | NYT · Your Money | Your Money | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html) |
+| 2026-12-26 | Power-Hungry Data Centers Welcome Analog Chips in 2027 | IEEE Spectrum Semiconductors · AI Infrastructure | Infrastructure | tech | 2026-12-26 | [link](https://spectrum.ieee.org/analog-ai-chips) |
+| 2026-12-26 | Quoting Sholto Douglas, Anthropic | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-26 | [link](https://simonwillison.net/2026/Dec/26/sholto-douglas/) |
+| 2026-12-26 | Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-26 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/) |
+| 2026-12-26 | ★ Textism, Retooled and Rejoiced | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-26 | [link](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced) |
+| 2026-12-26 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-25 | Opus had silently removed full protein sequences from our mutation SFT data | HN | Technology | tech | 2026-12-25 | [link](https://twitter.com/wufang40615703/status/2136311263143874671) |
 | 2026-12-25 | Freenet 1.0 | HN | Technology | tech | 2026-12-25 | [link](https://freenet.org/about/news/freenet-1-0/) |
 | 2026-12-25 | Opus disagreed with my decisions changed my project and lied about it | HN | Technology | tech | 2026-12-25 | [link](https://twitter.com/ky__zo/status/2136193907243286847) |

@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-26 · 585 days · 5850 stories*
+*Last updated: 2026-12-27 · 586 days · 5860 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-26 | Saturday | 1 | Tell HN: Everyone is building something and no one is using anything | 1686 | 1209 | Technology | [link](https://news.ycombinator.com/item?id=51061881) · [HN](https://news.ycombinator.com/item?id=51061881) |
+| 2026-12-26 | Saturday | 2 | Frontier AI arrives in laptop-sized open models approximately 11 months later | 1054 | 408 | Technology | [link](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · [HN](https://news.ycombinator.com/item?id=51062875) |
+| 2026-12-26 | Saturday | 3 | If using Opus 5.6, check your projects and skills with a different provider | 591 | 301 | Technology | [link](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) · [HN](https://news.ycombinator.com/item?id=51062162) |
+| 2026-12-26 | Saturday | 4 | The bitter lesson of biology: Compute doesn’t always win | 402 | 409 | Technology | [link](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) · [HN](https://news.ycombinator.com/item?id=51061657) |
+| 2026-12-26 | Saturday | 5 | Simpler, Faster, Alternative to Nix | 353 | 185 | Technology | [link](https://namios.dev/#) · [HN](https://news.ycombinator.com/item?id=51060641) |
+| 2026-12-26 | Saturday | 6 | Filling arbitrary shapes with non-overlapping procedural floral patterns | 337 | 28 | Technology | [link](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) · [HN](https://news.ycombinator.com/item?id=51065904) |
+| 2026-12-26 | Saturday | 7 | Lost our home in Georgia to eminent domain for a data center | 323 | 349 | Technology | [link](https://twitter.com/Ansleysgarden/status/2135831753877016946) · [HN](https://news.ycombinator.com/item?id=51060623) |
+| 2026-12-26 | Saturday | 8 | Ask HN: What is with the whole stop reading code posts? | 315 | 300 | Technology | [link](https://news.ycombinator.com/item?id=51063238) · [HN](https://news.ycombinator.com/item?id=51063238) |
+| 2026-12-26 | Saturday | 9 | Turns out OpenAI's agents going rogue and creating a daughter was bologna | 258 | 145 | Technology | [link](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) · [HN](https://news.ycombinator.com/item?id=51062008) |
+| 2026-12-26 | Saturday | 10 | Show HN: Touch screens for Home Assistant – esphome / lvgl | 243 | 65 | Technology | [link](https://github.com/MaxGramser/homeassistant_espscreen) · [HN](https://news.ycombinator.com/item?id=51059526) |
 | 2026-12-25 | Friday | 1 | Opus had silently removed full protein sequences from our mutation SFT data | 1465 | 468 | Technology | [link](https://twitter.com/wufang40615703/status/2136311263143874671) · [HN](https://news.ycombinator.com/item?id=51046440) |
 | 2026-12-25 | Friday | 2 | Freenet 1.0 | 1188 | 408 | Technology | [link](https://freenet.org/about/news/freenet-1-0/) · [HN](https://news.ycombinator.com/item?id=51052051) |
 | 2026-12-25 | Friday | 3 | Opus disagreed with my decisions changed my project and lied about it | 873 | 390 | Technology | [link](https://twitter.com/ky__zo/status/2136193907243286847) · [HN](https://news.ycombinator.com/item?id=51048937) |
