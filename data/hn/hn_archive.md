@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-27 · 586 days · 5860 stories*
+*Last updated: 2026-12-28 · 587 days · 5870 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-27 | Sunday | 1 | Anthropic engineer confirms putting a trojan in Claude Desktop | 1546 | 445 | Technology | [link](https://twitter.com/addyosmani/status/2137276318526148657) · [HN](https://news.ycombinator.com/item?id=51080837) |
+| 2026-12-27 | Sunday | 2 | Pulling up the ladder, locking down the future | 1505 | 629 | Technology | [link](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) · [HN](https://news.ycombinator.com/item?id=51074546) |
+| 2026-12-27 | Sunday | 3 | New Collision Attacks on SHA-512 | 618 | 184 | Technology | [link](https://eprint.iacr.org/2026/3595) · [HN](https://news.ycombinator.com/item?id=51072633) |
+| 2026-12-27 | Sunday | 4 | JSON Huang: an algorithm for parsing JSON on GPUs | 580 | 103 | Technology | [link](http://chunkofcoal.com/posts/gpu-json/) · [HN](https://news.ycombinator.com/item?id=51075712) |
+| 2026-12-27 | Sunday | 5 | Japan's word of the year is 'gyurareru', a term for losing your job to AI | 550 | 273 | Technology | [link](https://www.nippon.com/en/articles/-/58275) · [HN](https://news.ycombinator.com/item?id=51072023) |
+| 2026-12-27 | Sunday | 6 | M4 Max on Linux: up to 2.8× the battery life | 539 | 284 | Technology | [link](https://axxzywastaken.github.io/aurora-feed/) · [HN](https://news.ycombinator.com/item?id=51080048) |
+| 2026-12-27 | Sunday | 7 | Asahi Linux Progress Linux 7.4 | 524 | 207 | Technology | [link](https://asahilinux.org/2026/12/progress-report-7-4/) · [HN](https://news.ycombinator.com/item?id=51072336) |
+| 2026-12-27 | Sunday | 8 | Writing Leads to Thinking | 442 | 105 | Technology | [link](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) · [HN](https://news.ycombinator.com/item?id=51081074) |
+| 2026-12-27 | Sunday | 9 | Anthropic engineer: "Claude should be allowed to kill in some circumstances" | 439 | 323 | Technology | [link](https://twitter.com/nicodalporto/status/2137242152950452287) · [HN](https://news.ycombinator.com/item?id=51079241) |
+| 2026-12-27 | Sunday | 10 | Ask HN: What is your favorite deep, elegant, or beautiful explanation? | 413 | 432 | Technology | [link](https://news.ycombinator.com/item?id=51073273) · [HN](https://news.ycombinator.com/item?id=51073273) |
 | 2026-12-26 | Saturday | 1 | Tell HN: Everyone is building something and no one is using anything | 1686 | 1209 | Technology | [link](https://news.ycombinator.com/item?id=51061881) · [HN](https://news.ycombinator.com/item?id=51061881) |
 | 2026-12-26 | Saturday | 2 | Frontier AI arrives in laptop-sized open models approximately 11 months later | 1054 | 408 | Technology | [link](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · [HN](https://news.ycombinator.com/item?id=51062875) |
 | 2026-12-26 | Saturday | 3 | If using Opus 5.6, check your projects and skills with a different provider | 591 | 301 | Technology | [link](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) · [HN](https://news.ycombinator.com/item?id=51062162) |

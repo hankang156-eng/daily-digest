@@ -1,9 +1,53 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-27 · 13083 items*
+*Last updated: 2026-12-28 · 13127 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-27 | Anthropic engineer confirms putting a trojan in Claude Desktop | HN | Technology | tech | 2026-12-27 | [link](https://twitter.com/addyosmani/status/2137276318526148657) |
+| 2026-12-27 | Pulling up the ladder, locking down the future | HN | Technology | tech | 2026-12-27 | [link](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) |
+| 2026-12-27 | New Collision Attacks on SHA-512 | HN | Technology | tech | 2026-12-27 | [link](https://eprint.iacr.org/2026/3595) |
+| 2026-12-27 | JSON Huang: an algorithm for parsing JSON on GPUs | HN | Technology | tech | 2026-12-27 | [link](http://chunkofcoal.com/posts/gpu-json/) |
+| 2026-12-27 | Japan's word of the year is 'gyurareru', a term for losing your job to AI | HN | Technology | tech | 2026-12-27 | [link](https://www.nippon.com/en/articles/-/58275) |
+| 2026-12-27 | M4 Max on Linux: up to 2.8× the battery life | HN | Technology | tech | 2026-12-27 | [link](https://axxzywastaken.github.io/aurora-feed/) |
+| 2026-12-27 | Asahi Linux Progress Linux 7.4 | HN | Technology | tech | 2026-12-27 | [link](https://asahilinux.org/2026/12/progress-report-7-4/) |
+| 2026-12-27 | Writing Leads to Thinking | HN | Technology | tech | 2026-12-27 | [link](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) |
+| 2026-12-27 | Anthropic engineer: "Claude should be allowed to kill in some circumstances" | HN | Technology | tech | 2026-12-27 | [link](https://twitter.com/nicodalporto/status/2137242152950452287) |
+| 2026-12-27 | Ask HN: What is your favorite deep, elegant, or beautiful explanation? | HN | Technology | tech | 2026-12-27 | [link](https://news.ycombinator.com/item?id=51073273) |
+| 2026-12-27 | Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 | HN | Technology | tech | 2026-12-27 | [link](https://epoch.ai/data-insights/nvidia-euv-capacity-share) |
+| 2026-12-27 | Tinyapps.org: catalog of <1.44MB software for Windows and Mac | HN | Technology | tech | 2026-12-27 | [link](https://tinyapps.org/) |
+| 2026-12-27 | New stool test detects 90% of colorectal cancer cases | HN | Technology | tech | 2026-12-27 | [link](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) |
+| 2026-12-27 | He was one of the world’s most wanted men, so he bought a west African country | HN | Technology | tech | 2026-12-27 | [link](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country) |
+| 2026-12-27 | Anthropic trying to hide submissions on HN wrt kill authority for Claude | HN | Technology | tech | 2026-12-27 | [link](https://news.ycombinator.com/item?id=51080871) |
+| 2026-12-27 | Model_Citizens: 40th Chaos Communication Congress | HN | Technology | tech | 2026-12-27 | [link](https://events.ccc.de/congress/2026/infos/startpage.html) |
+| 2026-12-27 | The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life | NYT · Technology | Technology | news | 2026-12-27 | [link](https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html) |
+| 2026-12-27 | The Year 2026, in 10 Charts | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html) |
+| 2026-12-27 | Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions | NYT · Business | Business | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html) |
+| 2026-12-27 | Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried? | NYT · U.S. | U.S. | news | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html) |
+| 2026-12-27 | Chip Export Bills Could Reorder Trade and Risk Retaliation | NYT · Economy | Economy | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html) |
+| 2026-12-27 | Trump Says He Will Not Sign A.I. Chip Bill | NYT · Politics | Politics | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html) |
+| 2026-12-27 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |
+| 2026-12-27 | Beyond Efficiency, Finding What Really Matters | NYT · Opinion | Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/holidays-efficiency.html) |
+| 2026-12-27 | A.I. Images Have Destroyed the Social Institution of Photography | NYT · Technology | Technology | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html) |
+| 2026-12-27 | Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid | NYT · Business | Business | news | 2026-12-27 | [link](https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html) |
+| 2026-12-27 | The Good-Friction Theory of Why A.I. Makes Your Life More Annoying | NYT · Opinion | Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html) |
+| 2026-12-27 | How One Trader Tried to Ride Out the Nvidia Storm | NYT · Business | Business | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html) |
+| 2026-12-27 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-27 | New Permitting Law Will Lead to More Power Lines and Pipelines | NYT · Energy & Environment | Energy & Environment | news | 2026-12-12 | [link](https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html) |
+| 2026-12-27 | The Big Climate Stories You May Have Missed | NYT · Energy & Environment | Energy & Environment | news | 2026-12-24 | [link](https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html) |
+| 2026-12-27 | U.S. Chip Crackdown Could Buy Time in the A.I. Race With China | NYT · Politics | Politics | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html) |
+| 2026-12-27 | Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html) |
+| 2026-12-27 | I Would Have Made a Great Tech Overlord | NYT · Opinion | Opinion | opinion | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html) |
+| 2026-12-27 | From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026 | NYT · Business | Business | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html) |
+| 2026-12-27 | Life on These U.S. Islands Was Already Hard. Then Came the Blackouts. | NYT · U.S. | U.S. | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/us/life-on-these-us-islands-was-already-hard-then-came-the-blackouts.html) |
+| 2026-12-27 | The Top 5 Energy Stories of 2026 | IEEE Spectrum Energy · AI Infrastructure | Infrastructure | tech | 2026-12-27 | [link](https://spectrum.ieee.org/top-power-energy-news-2026) |
+| 2026-12-27 | "Goodbye, World!" A funeral for coding | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-27 | [link](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) |
+| 2026-12-27 | You Can't Force People to Fix Things: An Interview with Colin Percival | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-27 | [link](https://simonwillison.net/2026/Dec/27/hn-51072289/) |
+| 2026-12-27 | Endings and Beginnings | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-27 | [link](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) |
+| 2026-12-27 | Queue | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-27 | [link](https://queue.community/?ref=df-post) |
+| 2026-12-27 | PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect? | YouTube · Branch Education | General | video | 2026-12-27 | [link](https://www.youtube.com/watch?v=wXCV1rCd6rg) |
+| 2026-12-27 | Looking Back at 2026 | YouTube · Asianometry | General | video | 2026-12-27 | [link](https://www.youtube.com/watch?v=so5AeaU7srU) |
+| 2026-12-27 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-26 | Tell HN: Everyone is building something and no one is using anything | HN | Technology | tech | 2026-12-26 | [link](https://news.ycombinator.com/item?id=51061881) |
 | 2026-12-26 | Frontier AI arrives in laptop-sized open models approximately 11 months later | HN | Technology | tech | 2026-12-26 | [link](https://epoch.ai/data-insights/laptop-open-models-eci-gap) |
 | 2026-12-26 | If using Opus 5.6, check your projects and skills with a different provider | HN | Technology | tech | 2026-12-26 | [link](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) |
