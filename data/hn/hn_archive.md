@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-28 · 587 days · 5870 stories*
+*Last updated: 2026-12-29 · 588 days · 5880 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-28 | Monday | 1 | I'm Exhausted | 2060 | 855 | Technology | [link](https://news.ycombinator.com/item?id=51083345) · [HN](https://news.ycombinator.com/item?id=51083345) |
+| 2026-12-28 | Monday | 2 | Anthropic is stealing researchers' work and banning their accounts? | 1988 | 572 | Technology | [link](https://twitter.com/centendwiz/status/2137249654743941211) · [HN](https://news.ycombinator.com/item?id=51086611) |
+| 2026-12-28 | Monday | 3 | Time to DeClaude | 1755 | 415 | Technology | [link](https://de-claude.net/) · [HN](https://news.ycombinator.com/item?id=51093837) |
+| 2026-12-28 | Monday | 4 | US launches airstrikes on Cuba | 1083 | 2195 | Technology | [link](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) · [HN](https://news.ycombinator.com/item?id=51083354) |
+| 2026-12-28 | Monday | 5 | Check if Claude Desktop's hidden device check ran on your computer | 973 | 334 | Technology | [link](https://github.com/LayoutXML/Umber-Finch-check) · [HN](https://news.ycombinator.com/item?id=51093851) |
+| 2026-12-28 | Monday | 6 | U.S. has launched military strike on Cuba | 894 | 37 | Technology | [link](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military) · [HN](https://news.ycombinator.com/item?id=51084326) |
+| 2026-12-28 | Monday | 7 | Claymation with Three.js | 857 | 148 | Technology | [link](https://github.com/fournarin/claymation) · [HN](https://news.ycombinator.com/item?id=51090336) |
+| 2026-12-28 | Monday | 8 | Linux man-pages are no longer maintained due to lack of funding | 838 | 381 | Technology | [link](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) · [HN](https://news.ycombinator.com/item?id=51093501) |
+| 2026-12-28 | Monday | 9 | Removing a fraud prevention test from Claude | 714 | 499 | Technology | [link](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · [HN](https://news.ycombinator.com/item?id=51097445) |
+| 2026-12-28 | Monday | 10 | The Mind of a DeepSeek Engineer | 645 | 307 | Technology | [link](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) · [HN](https://news.ycombinator.com/item?id=51093131) |
 | 2026-12-27 | Sunday | 1 | Anthropic engineer confirms putting a trojan in Claude Desktop | 1546 | 445 | Technology | [link](https://twitter.com/addyosmani/status/2137276318526148657) · [HN](https://news.ycombinator.com/item?id=51080837) |
 | 2026-12-27 | Sunday | 2 | Pulling up the ladder, locking down the future | 1505 | 629 | Technology | [link](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) · [HN](https://news.ycombinator.com/item?id=51074546) |
 | 2026-12-27 | Sunday | 3 | New Collision Attacks on SHA-512 | 618 | 184 | Technology | [link](https://eprint.iacr.org/2026/3595) · [HN](https://news.ycombinator.com/item?id=51072633) |

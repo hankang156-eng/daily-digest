@@ -1,9 +1,54 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-28 · 13127 items*
+*Last updated: 2026-12-29 · 13172 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-28 | I'm Exhausted | HN | Technology | tech | 2026-12-28 | [link](https://news.ycombinator.com/item?id=51083345) |
+| 2026-12-28 | Anthropic is stealing researchers' work and banning their accounts? | HN | Technology | tech | 2026-12-28 | [link](https://twitter.com/centendwiz/status/2137249654743941211) |
+| 2026-12-28 | Time to DeClaude | HN | Technology | tech | 2026-12-28 | [link](https://de-claude.net/) |
+| 2026-12-28 | US launches airstrikes on Cuba | HN | Technology | tech | 2026-12-28 | [link](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) |
+| 2026-12-28 | Check if Claude Desktop's hidden device check ran on your computer | HN | Technology | tech | 2026-12-28 | [link](https://github.com/LayoutXML/Umber-Finch-check) |
+| 2026-12-28 | U.S. has launched military strike on Cuba | HN | Technology | tech | 2026-12-28 | [link](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military) |
+| 2026-12-28 | Claymation with Three.js | HN | Technology | tech | 2026-12-28 | [link](https://github.com/fournarin/claymation) |
+| 2026-12-28 | Linux man-pages are no longer maintained due to lack of funding | HN | Technology | tech | 2026-12-28 | [link](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) |
+| 2026-12-28 | Removing a fraud prevention test from Claude | HN | Technology | tech | 2026-12-28 | [link](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) |
+| 2026-12-28 | The Mind of a DeepSeek Engineer | HN | Technology | tech | 2026-12-28 | [link](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) |
+| 2026-12-28 | Major breach of Ansible's official registry | HN | Technology | tech | 2026-12-28 | [link](https://lava.security/blog/ansible-galaxy-compromise) |
+| 2026-12-28 | OpenSSH 10.7 | HN | Technology | tech | 2026-12-28 | [link](https://www.openssh.org/releasenotes.html) |
+| 2026-12-28 | Fraude – Anthropic Wall of Shame | HN | Technology | tech | 2026-12-28 | [link](https://edison-land.github.io/fraude/?lang=en) |
+| 2026-12-28 | What will enter the public domain in 2027? | HN | Technology | tech | 2026-12-28 | [link](https://publicdomainreview.org/features/entering-the-public-domain/2027/) |
+| 2026-12-28 | I Give Up on Games | HN | Technology | tech | 2026-12-28 | [link](https://ivysly.com/blog/i-give-up-on-games) |
+| 2026-12-28 | Scientists found the missing nutrients bees need, boosting colonies up to 15x | HN | Technology | tech | 2026-12-28 | [link](https://www.sciencedaily.com/releases/2026/12/261220203223.htm) |
+| 2026-12-28 | Big Deals Dominated 2026. Can 2027 Repeat That Success? | NYT · Business | Business | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html) |
+| 2026-12-28 | U.S. Cities Turn to Public Power Amid Outages and Poor Service | NYT · Energy & Environment | Energy & Environment | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html) |
+| 2026-12-28 | The Trump E.P.A.’s Most Significant Rollbacks in 2026 | NYT · Energy & Environment | Energy & Environment | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html) |
+| 2026-12-28 | The Year 2026, in 10 Charts | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html) |
+| 2026-12-28 | How Megaspeed Became a Conduit for Nvidia Chips to China | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html) |
+| 2026-12-28 | Chip Export Bills Could Reorder Trade and Risk Retaliation | NYT · Economy | Economy | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html) |
+| 2026-12-28 | Newsom Ally Joins California’s Top Court as It Weighs Mass Commutations | NYT · U.S. | U.S. | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/28/us/darrell-steinberg-california-supreme-court.html) |
+| 2026-12-28 | Trump Says He Will Not Sign A.I. Chip Bill | NYT · Politics | Politics | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html) |
+| 2026-12-28 | Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions | NYT · Business | Business | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html) |
+| 2026-12-28 | A.I. Images Have Destroyed the Social Institution of Photography | NYT · Technology | Technology | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html) |
+| 2026-12-28 | The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life | NYT · Technology | Technology | news | 2026-12-27 | [link](https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html) |
+| 2026-12-28 | How One Trader Tried to Ride Out the Nvidia Storm | NYT · Business | Business | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html) |
+| 2026-12-28 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-28 | Data Center Developers Bet Texas Democrats Won’t Derail Them | NYT · Energy & Environment | Energy & Environment | news | 2026-12-21 | [link](https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html) |
+| 2026-12-28 | 6 Ways Newsom Led California That Could Shape a Presidential Campaign | NYT · U.S. | U.S. | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html) |
+| 2026-12-28 | The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing | NYT · Technology | Technology | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html) |
+| 2026-12-28 | Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes | NYT · Business | Business | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html) |
+| 2026-12-28 | I Would Have Made a Great Tech Overlord | NYT · Opinion | Opinion | opinion | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html) |
+| 2026-12-28 | Beyond Efficiency, Finding What Really Matters | NYT · Opinion | Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/holidays-efficiency.html) |
+| 2026-12-28 | The Tug of War Between A.I. and Interest Rates in Your 401(k) | NYT · Your Money | Your Money | news | 2026-12-18 | [link](https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html) |
+| 2026-12-28 | Google DeepMind launches two ML models to relieve power congestion for grid operators | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-28 | [link](https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/) |
+| 2026-12-28 | The Top 5 Semiconductor Stories of 2026 | IEEE Spectrum Semiconductors · AI Infrastructure | Infrastructure | tech | 2026-12-28 | [link](https://spectrum.ieee.org/top-semiconductor-news-2026) |
+| 2026-12-28 | Gas turbines as prime power: what changes when the on-site plant is the utility | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-28 | [link](https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/) |
+| 2026-12-28 | State clean energy policies leave a loophole for off-grid data centers | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-28 | [link](https://www.latitudemedia.com/news/state-clean-energy-policies-leave-a-loophole-for-off-grid-data-centers/) |
+| 2026-12-28 | [Sponsor] Copilot Money | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-28 | [link](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING) |
+| 2026-12-28 | Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-28 | [link](https://www.youtube.com/watch?v=ww4C4RSbaC0) |
+| 2026-12-28 | Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-28 | [link](https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/) |
+| 2026-12-28 | Diodes Explained – How Do They Actually Work? | YouTube · The Engineering Mindset | General | video | 2026-12-28 | [link](https://www.youtube.com/watch?v=zvXCjDZU8l8) |
+| 2026-12-28 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-27 | Anthropic engineer confirms putting a trojan in Claude Desktop | HN | Technology | tech | 2026-12-27 | [link](https://twitter.com/addyosmani/status/2137276318526148657) |
 | 2026-12-27 | Pulling up the ladder, locking down the future | HN | Technology | tech | 2026-12-27 | [link](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) |
 | 2026-12-27 | New Collision Attacks on SHA-512 | HN | Technology | tech | 2026-12-27 | [link](https://eprint.iacr.org/2026/3595) |
