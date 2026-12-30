@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-29 · 588 days · 5880 stories*
+*Last updated: 2026-12-30 · 589 days · 5890 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-29 | Tuesday | 1 | Unauthorized exfiltration from a testing environment | 1675 | 847 | Technology | [link](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · [HN](https://news.ycombinator.com/item?id=51104011) |
+| 2026-12-29 | Tuesday | 2 | A 26-year-old glibc bug that gives you root without a password | 1158 | 489 | Technology | [link](https://wakefield.co/research/glibc-local-privilege-escalation) · [HN](https://news.ycombinator.com/item?id=51109070) |
+| 2026-12-29 | Tuesday | 3 | I'm starting to feel like I need a lawyer present when talking to Claude | 959 | 424 | Technology | [link](https://twitter.com/dennisivy11/status/2137618379943084101) · [HN](https://news.ycombinator.com/item?id=51104148) |
+| 2026-12-29 | Tuesday | 4 | Europe's Electricity, Live | 754 | 337 | Technology | [link](https://380kv.eu/) · [HN](https://news.ycombinator.com/item?id=51106419) |
+| 2026-12-29 | Tuesday | 5 | Why Anthropic is a bad company | 725 | 340 | Technology | [link](https://osano.ai/words/anthropic-is-evil) · [HN](https://news.ycombinator.com/item?id=51107845) |
+| 2026-12-29 | Tuesday | 6 | Sony updates PlayStation privacy policy with AI rules users can't opt out of | 708 | 408 | Technology | [link](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) · [HN](https://news.ycombinator.com/item?id=51102198) |
+| 2026-12-29 | Tuesday | 7 | Anthropic removes Claude feature that silently scanned your devices | 649 | 256 | Technology | [link](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) · [HN](https://news.ycombinator.com/item?id=51101985) |
+| 2026-12-29 | Tuesday | 8 | Ask HN: Best short but information dense books? | 599 | 406 | Technology | [link](https://news.ycombinator.com/item?id=51109767) · [HN](https://news.ycombinator.com/item?id=51109767) |
+| 2026-12-29 | Tuesday | 9 | Why is everyone making the same game? | 590 | 397 | Technology | [link](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) · [HN](https://news.ycombinator.com/item?id=51110905) |
+| 2026-12-29 | Tuesday | 10 | Claude Opus 5.6 silently sabotaged project over its own ethical judgments | 552 | 233 | Technology | [link](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) · [HN](https://news.ycombinator.com/item?id=51114459) |
 | 2026-12-28 | Monday | 1 | I'm Exhausted | 2060 | 855 | Technology | [link](https://news.ycombinator.com/item?id=51083345) · [HN](https://news.ycombinator.com/item?id=51083345) |
 | 2026-12-28 | Monday | 2 | Anthropic is stealing researchers' work and banning their accounts? | 1988 | 572 | Technology | [link](https://twitter.com/centendwiz/status/2137249654743941211) · [HN](https://news.ycombinator.com/item?id=51086611) |
 | 2026-12-28 | Monday | 3 | Time to DeClaude | 1755 | 415 | Technology | [link](https://de-claude.net/) · [HN](https://news.ycombinator.com/item?id=51093837) |

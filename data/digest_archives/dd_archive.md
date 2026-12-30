@@ -1,9 +1,54 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-29 · 13172 items*
+*Last updated: 2026-12-30 · 13217 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-29 | Unauthorized exfiltration from a testing environment | HN | Technology | tech | 2026-12-29 | [link](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) |
+| 2026-12-29 | A 26-year-old glibc bug that gives you root without a password | HN | Technology | tech | 2026-12-29 | [link](https://wakefield.co/research/glibc-local-privilege-escalation) |
+| 2026-12-29 | I'm starting to feel like I need a lawyer present when talking to Claude | HN | Technology | tech | 2026-12-29 | [link](https://twitter.com/dennisivy11/status/2137618379943084101) |
+| 2026-12-29 | Europe's Electricity, Live | HN | Technology | tech | 2026-12-29 | [link](https://380kv.eu/) |
+| 2026-12-29 | Why Anthropic is a bad company | HN | Technology | tech | 2026-12-29 | [link](https://osano.ai/words/anthropic-is-evil) |
+| 2026-12-29 | Sony updates PlayStation privacy policy with AI rules users can't opt out of | HN | Technology | tech | 2026-12-29 | [link](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) |
+| 2026-12-29 | Anthropic removes Claude feature that silently scanned your devices | HN | Technology | tech | 2026-12-29 | [link](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) |
+| 2026-12-29 | Ask HN: Best short but information dense books? | HN | Technology | tech | 2026-12-29 | [link](https://news.ycombinator.com/item?id=51109767) |
+| 2026-12-29 | Why is everyone making the same game? | HN | Technology | tech | 2026-12-29 | [link](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) |
+| 2026-12-29 | Claude Opus 5.6 silently sabotaged project over its own ethical judgments | HN | Technology | tech | 2026-12-29 | [link](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) |
+| 2026-12-29 | Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s | HN | Technology | tech | 2026-12-29 | [link](https://github.com/simeronAI/marlin) |
+| 2026-12-29 | 1700 rave tapes uploaded to the Internet Archive | HN | Technology | tech | 2026-12-29 | [link](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html) |
+| 2026-12-29 | Times the US military tried to shoot down the planet Venus | HN | Technology | tech | 2026-12-29 | [link](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html) |
+| 2026-12-29 | Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis | HN | Technology | tech | 2026-12-29 | [link](https://github.com/constantterm/gln) |
+| 2026-12-29 | Japan engineer behind QR code drew inspiration from Go board games with father | HN | Technology | tech | 2026-12-29 | [link](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) |
+| 2026-12-29 | The next wave of software innovation will come from removing layers | HN | Technology | tech | 2026-12-29 | [link](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) |
+| 2026-12-29 | Dirtier Air, Dirtier Water | NYT · Energy & Environment | Energy & Environment | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html) |
+| 2026-12-29 | Rally or Roller Coaster? What Could Make or Break Markets in 2027. | NYT · Business | Business | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html) |
+| 2026-12-29 | Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html) |
+| 2026-12-29 | Big Deals Dominated 2026. Can 2027 Repeat That Success? | NYT · Business | Business | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html) |
+| 2026-12-29 | Google Says Attacker Stole Code From Two Gemini A.I. Models | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html) |
+| 2026-12-29 | Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba | NYT · Politics | Politics | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html) |
+| 2026-12-29 | A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang | NYT · Technology | Technology | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html) |
+| 2026-12-29 | U.S. Cities Turn to Public Power Amid Outages and Poor Service | NYT · Energy & Environment | Energy & Environment | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html) |
+| 2026-12-29 | U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders | NYT · Politics | Politics | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html) |
+| 2026-12-29 | The A.I. Risks Are Real. America Can Act Even if Trump Won’t. | NYT · Opinion | Opinion | opinion | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html) |
+| 2026-12-29 | How Megaspeed Became a Conduit for Nvidia Chips to China | NYT · Technology | Technology | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html) |
+| 2026-12-29 | The Trump E.P.A.’s Most Significant Rollbacks in 2026 | NYT · Energy & Environment | Energy & Environment | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html) |
+| 2026-12-29 | The Year 2026, in 10 Charts | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html) |
+| 2026-12-29 | America Is Souring on Gambling. Democrats Stand to Gain. | NYT · Opinion | Opinion | opinion | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html) |
+| 2026-12-29 | 5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate | NYT · Energy & Environment | Energy & Environment | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html) |
+| 2026-12-29 | A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway. | NYT · Politics | Politics | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html) |
+| 2026-12-29 | Chip Export Bills Could Reorder Trade and Risk Retaliation | NYT · Economy | Economy | news | 2026-12-23 | [link](https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html) |
+| 2026-12-29 | Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions | NYT · Business | Business | news | 2026-12-25 | [link](https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html) |
+| 2026-12-29 | At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html) |
+| 2026-12-29 | The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life | NYT · Technology | Technology | news | 2026-12-27 | [link](https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html) |
+| 2026-12-29 | Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-29 | [link](https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/) |
+| 2026-12-29 | AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause | IEEE Spectrum Semiconductors · AI Infrastructure | Infrastructure | tech | 2026-12-29 | [link](https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations) |
+| 2026-12-29 | Our top five stories of 2026 | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-29 | [link](https://www.latitudemedia.com/news/our-top-five-stories-of-2026/) |
+| 2026-12-29 | How Anthropic Runs | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-29 | [link](https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment) |
+| 2026-12-29 | Follow-Up on Last Month’s 1Password Breach | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-29 | [link](https://mjtsai.com/blog/2026/12/28/1password-breach/) |
+| 2026-12-29 | Datasette video advent calendar retrospective | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-29 | [link](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) |
+| 2026-12-29 | Happy 17th Birthday to KrebsOnSecurity.com | Krebs on Security · Security & Privacy | Security | tech | 2026-12-29 | [link](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) |
+| 2026-12-29 | Game Review: Split Fiction ★★★☆☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-29 | [link](https://shkspr.mobi/blog/2026/12/game-review-split-fiction/) |
+| 2026-12-29 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-28 | I'm Exhausted | HN | Technology | tech | 2026-12-28 | [link](https://news.ycombinator.com/item?id=51083345) |
 | 2026-12-28 | Anthropic is stealing researchers' work and banning their accounts? | HN | Technology | tech | 2026-12-28 | [link](https://twitter.com/centendwiz/status/2137249654743941211) |
 | 2026-12-28 | Time to DeClaude | HN | Technology | tech | 2026-12-28 | [link](https://de-claude.net/) |
