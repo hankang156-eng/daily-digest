@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-30 · 589 days · 5890 stories*
+*Last updated: 2026-12-31 · 590 days · 5900 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-30 | Wednesday | 1 | Ladybird is now available for Windows | 1166 | 541 | Technology | [link](https://ladybird.org/posts/windows-alpha/) · [HN](https://news.ycombinator.com/item?id=51120999) |
+| 2026-12-30 | Wednesday | 2 | How LLMs work, an intuitive and visual guide | 1036 | 223 | Technology | [link](https://www.jonathanlhuang.com/llms/) · [HN](https://news.ycombinator.com/item?id=51120884) |
+| 2026-12-30 | Wednesday | 3 | Cryptographic Algorithm Transitions | 612 | 369 | Technology | [link](https://csrc.nist.gov/projects/crypto-transitions) · [HN](https://news.ycombinator.com/item?id=51125724) |
+| 2026-12-30 | Wednesday | 4 | Shrooms.md – recreational drugs for your agent | 590 | 174 | Technology | [link](https://github.com/xraymemory/shrooms.md) · [HN](https://news.ycombinator.com/item?id=51120843) |
+| 2026-12-30 | Wednesday | 5 | 'I'd like to speak to a human.' In California, that will soon be a right | 572 | 300 | Technology | [link](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/) · [HN](https://news.ycombinator.com/item?id=51119124) |
+| 2026-12-30 | Wednesday | 6 | Anthropic replaced the spyware Umber Finch with another: Glistening Summit | 534 | 134 | Technology | [link](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) · [HN](https://news.ycombinator.com/item?id=51127182) |
+| 2026-12-30 | Wednesday | 7 | SpaceX used Anthropic AI to train Grok | 525 | 425 | Technology | [link](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) · [HN](https://news.ycombinator.com/item?id=51121955) |
+| 2026-12-30 | Wednesday | 8 | Down the USB-C rabbit hole | 444 | 255 | Technology | [link](https://chuck.is/usb-c/) · [HN](https://news.ycombinator.com/item?id=51121362) |
+| 2026-12-30 | Wednesday | 9 | RSS is the modern web at a more sensible pace | 425 | 172 | Technology | [link](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) · [HN](https://news.ycombinator.com/item?id=51123718) |
+| 2026-12-30 | Wednesday | 10 | Vegetables are now half as nutritious than 60 years ago? | 391 | 191 | Technology | [link](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html) · [HN](https://news.ycombinator.com/item?id=51120890) |
 | 2026-12-29 | Tuesday | 1 | Unauthorized exfiltration from a testing environment | 1675 | 847 | Technology | [link](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · [HN](https://news.ycombinator.com/item?id=51104011) |
 | 2026-12-29 | Tuesday | 2 | A 26-year-old glibc bug that gives you root without a password | 1158 | 489 | Technology | [link](https://wakefield.co/research/glibc-local-privilege-escalation) · [HN](https://news.ycombinator.com/item?id=51109070) |
 | 2026-12-29 | Tuesday | 3 | I'm starting to feel like I need a lawyer present when talking to Claude | 959 | 424 | Technology | [link](https://twitter.com/dennisivy11/status/2137618379943084101) · [HN](https://news.ycombinator.com/item?id=51104148) |

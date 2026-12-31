@@ -1,9 +1,54 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-30 · 13217 items*
+*Last updated: 2026-12-31 · 13262 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-30 | Ladybird is now available for Windows | HN | Technology | tech | 2026-12-30 | [link](https://ladybird.org/posts/windows-alpha/) |
+| 2026-12-30 | How LLMs work, an intuitive and visual guide | HN | Technology | tech | 2026-12-30 | [link](https://www.jonathanlhuang.com/llms/) |
+| 2026-12-30 | Cryptographic Algorithm Transitions | HN | Technology | tech | 2026-12-30 | [link](https://csrc.nist.gov/projects/crypto-transitions) |
+| 2026-12-30 | Shrooms.md – recreational drugs for your agent | HN | Technology | tech | 2026-12-30 | [link](https://github.com/xraymemory/shrooms.md) |
+| 2026-12-30 | 'I'd like to speak to a human.' In California, that will soon be a right | HN | Technology | tech | 2026-12-30 | [link](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/) |
+| 2026-12-30 | Anthropic replaced the spyware Umber Finch with another: Glistening Summit | HN | Technology | tech | 2026-12-30 | [link](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) |
+| 2026-12-30 | SpaceX used Anthropic AI to train Grok | HN | Technology | tech | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) |
+| 2026-12-30 | Down the USB-C rabbit hole | HN | Technology | tech | 2026-12-30 | [link](https://chuck.is/usb-c/) |
+| 2026-12-30 | RSS is the modern web at a more sensible pace | HN | Technology | tech | 2026-12-30 | [link](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) |
+| 2026-12-30 | Vegetables are now half as nutritious than 60 years ago? | HN | Technology | tech | 2026-12-30 | [link](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html) |
+| 2026-12-30 | A list of websites that are closed for the holidays | HN | Technology | tech | 2026-12-30 | [link](https://www.adriankrebs.ch/blog/holiday-shutdowns/) |
+| 2026-12-30 | IBM ends U.S. visa sponsorship for most positions in its consulting division | HN | Technology | tech | 2026-12-30 | [link](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline) |
+| 2026-12-30 | Beating Neural Nets with Code | HN | Technology | tech | 2026-12-30 | [link](https://trinkle23897.github.io/beating-neural-nets/) |
+| 2026-12-30 | Request Your Claude Data | HN | Technology | tech | 2026-12-30 | [link](https://declauding.org/) |
+| 2026-12-30 | Withings' reverses banning GrapheneOS after pressure | HN | Technology | tech | 2026-12-30 | [link](https://support.withings.com/hc/en-us/community/posts/54581480694033) |
+| 2026-12-30 | Computer, Please | HN | Technology | tech | 2026-12-30 | [link](https://computerplease.dev/) |
+| 2026-12-30 | Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ | NYT · Economy | Economy | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html) |
+| 2026-12-30 | Rally or Roller Coaster? What Could Make or Break Markets in 2027. | NYT · Business | Business | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html) |
+| 2026-12-30 | The Fed, A.I. and Other Big Questions for 2027 | NYT · Business | Business | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html) |
+| 2026-12-30 | Stock Investors Survived 2026, but Few of Their Early Assumptions Did | NYT · Business | Business | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html) |
+| 2026-12-30 | Dirtier Air, Dirtier Water | NYT · Energy & Environment | Energy & Environment | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html) |
+| 2026-12-30 | Big Deals Dominated 2026. Can 2027 Repeat That Success? | NYT · Business | Business | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html) |
+| 2026-12-30 | A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang | NYT · Technology | Technology | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html) |
+| 2026-12-30 | Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html) |
+| 2026-12-30 | We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027. | NYT · Opinion | Opinion | opinion | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html) |
+| 2026-12-30 | How Megaspeed Became a Conduit for Nvidia Chips to China | NYT · Technology | Technology | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html) |
+| 2026-12-30 | N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More | NYT · Politics | Politics | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html) |
+| 2026-12-30 | U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders | NYT · Politics | Politics | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html) |
+| 2026-12-30 | This May Be the Year of an Intelligence Explosion. Then What? | NYT · Opinion | Opinion | opinion | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/opinion/ai-2027.html) |
+| 2026-12-30 | America Is Souring on Gambling. Democrats Stand to Gain. | NYT · Opinion | Opinion | opinion | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html) |
+| 2026-12-30 | Google Says Attacker Stole Code From Two Gemini A.I. Models | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html) |
+| 2026-12-30 | A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway. | NYT · Politics | Politics | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html) |
+| 2026-12-30 | The Trump E.P.A.’s Most Significant Rollbacks in 2026 | NYT · Energy & Environment | Energy & Environment | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html) |
+| 2026-12-30 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-30 | The Year 2026, in 10 Charts | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html) |
+| 2026-12-30 | Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions | NYT · Technology | Technology | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html) |
+| 2026-12-30 | Quoting Amos Wenger | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-30 | [link](https://simonwillison.net/2026/Dec/30/amos-wenger/) |
+| 2026-12-30 | 11 Engineering Milestones to Expect in 2027 | IEEE Spectrum Energy · AI Infrastructure | Infrastructure | tech | 2026-12-30 | [link](https://spectrum.ieee.org/engineering-milestones-in-2027) |
+| 2026-12-30 | Top Tech 2027 | IEEE Spectrum Energy · AI Infrastructure | Infrastructure | tech | 2026-12-30 | [link](https://spectrum.ieee.org/special-reports/top-tech-2027/) |
+| 2026-12-30 | Five numbers that sum up energy in 2026, courtesy of Catalyst | Latitude Media · AI Infrastructure | Infrastructure | tech | 2026-12-30 | [link](https://www.latitudemedia.com/news/five-huge-numbers-for-energy-in-2026-courtesy-of-catalyst/) |
+| 2026-12-30 | The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3) |
+| 2026-12-30 | I Agree With This Part: ‘Humans Are So Stupid’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-30 | [link](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd) |
+| 2026-12-30 | Quoting Helen Toner | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-30 | [link](https://simonwillison.net/2026/Dec/30/helen-toner/) |
+| 2026-12-30 | Why can't you buy eBooks with National Book Tokens? | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-30 | [link](https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/) |
+| 2026-12-30 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-29 | Unauthorized exfiltration from a testing environment | HN | Technology | tech | 2026-12-29 | [link](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) |
 | 2026-12-29 | A 26-year-old glibc bug that gives you root without a password | HN | Technology | tech | 2026-12-29 | [link](https://wakefield.co/research/glibc-local-privilege-escalation) |
 | 2026-12-29 | I'm starting to feel like I need a lawyer present when talking to Claude | HN | Technology | tech | 2026-12-29 | [link](https://twitter.com/dennisivy11/status/2137618379943084101) |

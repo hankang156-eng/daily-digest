@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Digest — Thursday, December 31, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f6f6f0;
+  --paper: #fbf9f3;
+  --ink: #14130f;
+  --ink-soft: #2f2c26;
+  --mute: #6a6760;
+  --faint: #a09a8e;
+  --rule: rgba(20, 19, 15, 0.14);
+  --rule-soft: rgba(20, 19, 15, 0.07);
+  --accent: #8a1a1a;
+  --hover: #8a1a1a;
+  --font-body: 'Lora', 'Iowan Old Style', Georgia, serif;
+  --font-meta: 'DM Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --col: 700px;
+  --body-size: 13px;
+  --row-pad: 10px;
+}
+
+[data-theme="dark"] {
+  --bg: #111216;
+  --paper: #1a1b20;
+  --ink: #b5b5b5;
+  --ink-soft: #9e9e9e;
+  --mute: #7a7a7a;
+  --faint: #5a5a5a;
+  --rule: rgba(181, 181, 181, 0.20);
+  --rule-soft: rgba(181, 181, 181, 0.10);
+  --accent: #d68c8c;
+  --hover: #d68c8c;
+}
+
+[data-font="sans"] { --font-body: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif; }
+
+* { box-sizing: border-box; }
+html { background: var(--bg); scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+[data-font="sans"] body { letter-spacing: -0.005em; line-height: 1.52; }
+::selection { background: var(--accent); color: var(--paper); }
+a { color: inherit; text-decoration: none; }
+
+/* Layout */
+.page { max-width: var(--col); margin: 0 auto; padding: 24px 24px 56px; }
+
+/* Toolbar */
+.toolbar {
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 10px 0; margin: 0 0 4px;
+  border-bottom: 1px solid var(--rule-soft);
+  font-family: var(--font-meta);
+  font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--mute);
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: saturate(140%) blur(8px);
+  -webkit-backdrop-filter: saturate(140%) blur(8px);
+}
+.toolbar a { color: var(--mute); transition: color 120ms ease; }
+.toolbar a:hover { color: var(--ink); }
+.toolbar a.archive { letter-spacing: 0.06em; }
+.controls { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.btn {
+  background: transparent; border: 1px solid var(--rule); color: var(--mute);
+  font: inherit; letter-spacing: inherit; text-transform: inherit;
+  padding: 4px 9px; cursor: pointer; border-radius: 2px;
+  transition: color 120ms ease, border-color 120ms ease, background-color 120ms ease;
+}
+.btn:hover { color: var(--ink); border-color: var(--ink-soft); }
+.btn[aria-pressed="true"] { color: var(--ink); border-color: var(--ink-soft); background: var(--paper); }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 2px; overflow: hidden; }
+.seg .btn { border: none; border-radius: 0; padding: 4px 9px; color: var(--mute); }
+.seg .btn + .btn { border-left: 1px solid var(--rule); }
+.seg .btn:hover { color: var(--ink); }
+.seg .btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+/* Masthead */
+.masthead {
+  text-align: left; padding: 28px 0 18px;
+  border-bottom: 1px solid var(--rule); margin-bottom: 24px;
+}
+.masthead .kicker {
+  font-family: var(--font-meta); font-size: 10.5px;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--mute); margin-bottom: 8px;
+}
+.wordmark {
+  font-family: var(--font-body); font-weight: 600;
+  font-size: clamp(30px, 5vw, 40px); line-height: 1.05;
+  letter-spacing: -0.018em; margin: 0; color: var(--ink);
+}
+[data-font="sans"] .wordmark { font-weight: 600; letter-spacing: -0.028em; }
+.fetched {
+  font-family: var(--font-meta); font-size: 11px;
+  letter-spacing: 0.06em; color: var(--mute); margin-top: 10px;
+}
+
+/* Per-section accents */
+details.section#hn        { --accent: #b8501c; --hover: #b8501c; }
+details.section#nyt       { --accent: #4a4a48; --hover: #4a4a48; }
+details.section#research  { --accent: #2a6b66; --hover: #2a6b66; }
+details.section#blogs     { --accent: #4f6b3e; --hover: #4f6b3e; }
+details.section#youtube   { --accent: #a23b3b; --hover: #a23b3b; }
+details.section#rama      { --accent: #2a5a8a; --hover: #2a5a8a; }
+[data-theme="dark"] details.section#hn        { --accent: #e09b6b; --hover: #e09b6b; }
+[data-theme="dark"] details.section#nyt       { --accent: #9a958a; --hover: #9a958a; }
+[data-theme="dark"] details.section#research  { --accent: #7fb8b0; --hover: #7fb8b0; }
+[data-theme="dark"] details.section#blogs     { --accent: #a8c08c; --hover: #a8c08c; }
+[data-theme="dark"] details.section#youtube   { --accent: #e08f8f; --hover: #e08f8f; }
+[data-theme="dark"] details.section#rama      { --accent: #7ba6d4; --hover: #7ba6d4; }
+
+/* Section */
+.section { margin-top: 32px; scroll-margin-top: 60px; }
+.section:first-of-type { margin-top: 8px; }
+.section-head {
+  margin-bottom: 14px; padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 16px; cursor: pointer; list-style: none; user-select: none;
+  transition: color 120ms ease;
+}
+.section-head::-webkit-details-marker { display: none; }
+.section-head:hover h2 { color: var(--accent); }
+.section:not([open]) > .section-head { margin-bottom: 0; }
+.section-head h2 {
+  font-family: var(--font-body); font-weight: 500;
+  font-size: 22px; line-height: 1.15; margin: 0;
+  letter-spacing: -0.012em; transition: color 120ms ease; flex: 1;
+  text-decoration: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 1.5px; text-underline-offset: 6px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+[data-font="sans"] .section-head h2 { font-weight: 600; letter-spacing: -0.022em; }
+.section-head::after {
+  content: "▾"; font-family: var(--font-meta); font-size: 11px;
+  color: var(--accent); transition: transform 180ms ease;
+  display: inline-block; transform-origin: center;
+  flex-shrink: 0; margin-left: 12px; align-self: center;
+}
+.section:not([open]) > .section-head::after { transform: rotate(-90deg); }
+
+/* Subsection */
+.subsection { margin-top: 18px; }
+.subsection:first-of-type { margin-top: 6px; }
+.subhead {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 0 6px; cursor: pointer; list-style: none; user-select: none;
+  transition: color 120ms ease;
+}
+.subhead::-webkit-details-marker { display: none; }
+.subhead::before {
+  content: "▾"; font-size: 9px; color: var(--mute);
+  transition: transform 180ms ease;
+  display: inline-block; transform-origin: center; flex-shrink: 0;
+}
+.subsection:not([open]) > .subhead::before { transform: rotate(-90deg); }
+.subsection:not([open]) > .subhead { margin-bottom: 0; }
+.subhead:hover h3 { color: var(--ink); }
+.subhead::after {
+  content: ""; flex: 1; height: 1px; background: var(--rule-soft);
+}
+.subhead h3 {
+  font-family: var(--font-meta); font-size: 10.5px;
+  font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink-soft); margin: 0; transition: color 120ms ease;
+  text-decoration: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 1px; text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+/* Article */
+.article {
+  display: grid; grid-template-columns: 26px 1fr;
+  gap: 2px 12px; padding: var(--row-pad) 0 calc(var(--row-pad) + 1px);
+  border-bottom: 1px solid var(--rule-soft);
+}
+.article:last-child { border-bottom: none; }
+.article .num {
+  font-family: var(--font-meta); font-size: 11px;
+  color: var(--faint); font-feature-settings: "tnum";
+  padding-top: 4px; text-align: right;
+}
+.article .body { min-width: 0; }
+.article h4 {
+  margin: 0 0 4px; font-family: var(--font-body);
+  font-weight: 500; font-size: 20px; line-height: 1.25;
+  letter-spacing: -0.008em; text-wrap: pretty;
+}
+[data-font="sans"] .article h4 { font-weight: 600; letter-spacing: -0.015em; }
+.article h4 a {
+  background-image: linear-gradient(var(--ink), var(--ink));
+  background-repeat: no-repeat; background-position: 0 100%;
+  background-size: 0 1px;
+  transition: background-size 180ms ease, color 120ms ease;
+}
+.article h4 a:hover {
+  color: var(--hover);
+  background-image: linear-gradient(var(--hover), var(--hover));
+  background-size: 100% 1px;
+}
+
+/* Meta line — picks up the section accent */
+.meta {
+  font-family: var(--font-meta); font-size: 10px;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--accent);
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 0 6px; line-height: 1.4;
+}
+.meta .sep { color: var(--accent); opacity: 0.55; }
+.meta a { color: #ed702e; border-bottom: 1px solid transparent; padding-bottom: 1px; }
+.meta a:hover { color: #ff8a3c; border-color: currentColor; }
+.meta .src { color: var(--accent); font-weight: 600; }
+.meta .cat { color: var(--accent); }
+.meta .reason {
+  width: 100%; color: var(--faint); font-style: italic;
+  text-transform: none; letter-spacing: 0;
+  font-size: 11px; font-family: var(--font-body); margin-top: 1px;
+}
+
+/* Article collapsibles */
+.article details { margin-top: 5px; }
+.article details summary {
+  list-style: none; cursor: pointer;
+  font-family: var(--font-meta); font-size: 10px;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--accent);
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 2px 0; transition: color 120ms ease; user-select: none;
+  text-decoration: underline; text-decoration-style: dotted;
+  text-decoration-thickness: 1px; text-underline-offset: 3px;
+  text-decoration-color: currentColor;
+}
+.article details summary::-webkit-details-marker { display: none; }
+.article details summary:hover { color: var(--hover); }
+.article details summary::before {
+  content: "+"; display: inline-block; width: 9px;
+  text-align: center; color: var(--faint);
+  font-family: var(--font-meta);
+  transition: transform 150ms ease, color 120ms ease;
+}
+.article details[open] summary::before { content: "−"; color: var(--accent); }
+.article details[open] summary { color: var(--accent); }
+.article details .panel {
+  font-family: var(--font-body); font-size: 14px;
+  font-weight: 500; line-height: 1.25;
+  color: var(--panel-ink, var(--ink-soft));
+  margin: 5px 0 4px; text-wrap: pretty;
+}
+[data-theme="dark"] { --panel-ink: #b5b5b5; }
+.article details.abstract .panel { font-style: italic; color: var(--mute); }
+details.section#nyt .article details.abstract .panel { font-style: normal; }
+
+/* Side-by-side details (Abstract + Overview on NYT) */
+.details-row { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 4px; }
+.details-row details { margin-top: 0; }
+
+/* "More" chunk toggles (HN list): indent ONLY the button so expanded content is full-width */
+.more { margin: 6px 0 0 0; }
+.more > summary { display: inline-block; margin-left: 32px; padding: 4px 10px; border: 1px solid var(--rule); border-radius: 2px; color: var(--mute); cursor: pointer; font-size: 12px; letter-spacing: 0.04em; }
+.more > summary:hover { color: var(--ink); border-color: var(--ink-soft); }
+.more[open] > summary { margin-bottom: 6px; }
+
+/* Toolbar icon glyphs */
+.toolbar .ico { display: inline-block; min-width: 1em; text-align: center; }
+.toolbar .ico-serif { font-family: 'Lora', Georgia, serif; font-weight: 600; }
+.toolbar .ico-sans { font-family: 'Inter', -apple-system, sans-serif; font-weight: 600; }
+
+/* Small screens: icons-only toolbar, fit one line */
+@media (max-width: 560px) {
+  .page { padding: 16px 16px 40px; }
+  .masthead { padding: 20px 0 16px; margin-bottom: 22px; }
+  .article { grid-template-columns: 22px 1fr; gap: 2px 10px; }
+  .article h4 { font-size: 18px; }
+  .toolbar { font-size: 11px; flex-wrap: nowrap; gap: 6px; align-items: center; }
+  .toolbar .lbl { display: none; }
+  .toolbar .archive { padding: 2px 4px; }
+  .toolbar .btn { padding: 4px 6px; font-size: 12px; }
+  .toolbar .seg .btn { padding: 4px 7px; }
+  .controls { gap: 4px; flex-wrap: nowrap; }
+  .section-head { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
+
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 1px; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Reading marks. Feed the comprehension layer's sense of what already landed;
+   harvested via the toolbar's Save marks download. */
+.marks { display: flex; gap: 5px; margin: 4px 0 0; flex-wrap: wrap; }
+.marks .mk {
+  font-family: var(--font-meta); font-size: 10px; font-weight: 500;
+  letter-spacing: .04em; color: var(--mute);
+  background: none; border: 1px solid var(--rule-soft); border-radius: 999px;
+  padding: 1px 8px; cursor: pointer; line-height: 1.6;
+}
+.marks .mk:hover { color: var(--hover); border-color: var(--hover); }
+.marks .mk[aria-pressed="true"] {
+  color: var(--paper); background: var(--accent); border-color: var(--accent);
+}
+.article[data-marked="knew-this"], .thread[data-marked="knew-this"] { opacity: .55; }
+.article[data-marked="knew-this"]:hover, .thread[data-marked="knew-this"]:hover { opacity: 1; }
+@media (max-width: 640px) { .marks .mk { font-size: 11px; padding: 2px 9px; } }
+
+</style>
+</head>
+<body>
+<div class="page" data-digest-date="2026-12-31">
+  <div class="toolbar">
+    <a class="archive" href="../../digest_archive.html" title="Read past daily digests"><span class="ico" aria-hidden="true">←</span><span class="lbl"> Read past daily digests</span></a>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Font">
+        <button class="btn" data-tg="font" data-val="serif" aria-pressed="true" title="Serif"><span class="ico ico-serif" aria-hidden="true">A</span><span class="lbl"> Serif</span></button>
+        <button class="btn" data-tg="font" data-val="sans" aria-pressed="false" title="Sans"><span class="ico ico-sans" aria-hidden="true">A</span><span class="lbl"> Sans</span></button>
+      </div>
+      <div class="seg" role="group" aria-label="Theme">
+        <button class="btn" data-tg="theme" data-val="light" aria-pressed="true" title="Light"><span class="ico" aria-hidden="true">☀</span><span class="lbl"> Light</span></button>
+        <button class="btn" data-tg="theme" data-val="dark" aria-pressed="false" title="Dark"><span class="ico" aria-hidden="true">☾</span><span class="lbl"> Dark</span></button>
+      </div>
+      <button class="btn" id="expandAll" title="Expand all"><span class="ico" aria-hidden="true">▾</span><span class="lbl"> Expand all</span></button>
+      <button class="btn" id="collapseAll" title="Collapse all"><span class="ico" aria-hidden="true">▴</span><span class="lbl"> Collapse all</span></button>
+      <button class="btn" id="saveMarks" title="Download your reading marks so the next digest can use them"><span class="ico" aria-hidden="true">⇩</span><span class="lbl"> Save marks</span></button>
+      <a class="btn" href="../comprehension/comprehension_2026-12-31.html" title="What today's news means — the running threads"><span class="ico" aria-hidden="true">✦</span><span class="lbl"> What it means</span></a>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="kicker">Your Morning Read</div>
+    <h1 class="wordmark">Thursday, December 31, 2026</h1>
+    <div class="fetched">Fetched: Thursday, Dec 31, 2026 at 11:50</div>
+  </header>
+
+<details class="section" id="hn" open>
+  <summary class="section-head"><h2>Yesterday on Hacker News</h2></summary>
+<article class="article" data-item-key="https://ladybird.org/posts/windows-alpha">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://ladybird.org/posts/windows-alpha/" target="_blank">Ladybird is now available for Windows</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51120999" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>304 words · 2 min read</span><span class="sep">·</span><span>1166 pts</span><span class="sep">·</span><span>541 comments</span></div>
+    
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.jonathanlhuang.com/llms">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.jonathanlhuang.com/llms/" target="_blank">How LLMs work, an intuitive and visual guide</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51120884" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>5,954 words · 26 min read</span><span class="sep">·</span><span>1036 pts</span><span class="sep">·</span><span>223 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a visual guide explaining how Large Language Models (LLMs) function, with the community debating the effectiveness of &quot;nexttoken prediction&quot; as a mental model. While many appreciate the visual approach to demystifying complex architecture, others argue that the &quot;nexttoken&quot; explanation is reductive and fails to capture the emergent reasoning capabilities of modern models, particularly those utilizing chainofthought (CoT) and tooluse harnesses.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://csrc.nist.gov/projects/crypto-transitions">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank">Cryptographic Algorithm Transitions</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51125724" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>433 words · 2 min read</span><span class="sep">·</span><span>612 pts</span><span class="sep">·</span><span>369 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on new NIST and NSA guidance deprecating elliptic curve cryptography (ECC) below 384 bits (such as P256 and Ed25519) by 2028. The community is actively debating whether this shift is a response to AIdiscovered classical cryptanalytic breakthroughs or a preemptive move against future quantum threats. While many users are analyzing the technical implications for infrastructure, a significant portion of the thread has devolved into broader debates regarding the current U.S. administration, AI regulation, and existential risks.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://github.com/xraymemory/shrooms.md">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://github.com/xraymemory/shrooms.md" target="_blank">Shrooms.md – recreational drugs for your agent</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51120843" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>268 words · 2 min read</span><span class="sep">·</span><span>590 pts</span><span class="sep">·</span><span>174 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on &quot;Shrooms.md,&quot; a promptengineering technique designed to induce &quot;hallucinogenic&quot; or highly creative, nonstandard behavior in LLMs. Users are debating whether this is a genuinely useful tool for breaking models out of their &quot;corporate&quot; or &quot;sloplike&quot; output patterns, or merely a playful, albeit sometimes &quot;deranged,&quot; gimmick. The conversation quickly evolves from technical utility into deep philosophical debates regarding AI consciousness, personification, and the nature of &quot;ego death.&quot;</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human">
+  <div class="num">05</div>
+  <div class="body">
+    <h4><a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/" target="_blank">&#x27;I&#x27;d like to speak to a human.&#x27; In California, that will soon be a right</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51119124" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>572 pts</span><span class="sep">·</span><span>300 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a new California law requiring large businesses to provide customers with access to human support. While many users express deep frustration with current, ineffective AIdriven support systems, there is significant skepticism regarding whether this legislation will actually improve outcomes or simply force companies to hire &quot;meat proxies&quot;—lowwage workers who are just as unhelpful as the bots they replace because they lack the authority to solve problems.</div></details>
+    
+  </div>
+</article>
+<details class="more"><summary>More</summary>
+<article class="article" data-item-key="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another">
+  <div class="num">06</div>
+  <div class="body">
+    <h4><a href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/" target="_blank">Anthropic replaced the spyware Umber Finch with another: Glistening Summit</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51127182" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>534 pts</span><span class="sep">·</span><span>134 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on allegations that Anthropic replaced one telemetry/fingerprinting module, &quot;Umber Finch,&quot; with another, &quot;Glistening Summit.&quot; Users are debating the technical reality of these claims, the ethics of Anthropic&#x27;s telemetry practices, and the broader implications for user trust and corporate accountability.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html">
+  <div class="num">07</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank">SpaceX used Anthropic AI to train Grok</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51121955" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>1,400 words · 7 min read</span><span class="sep">·</span><span>525 pts</span><span class="sep">·</span><span>425 comments</span></div>
+    
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://chuck.is/usb-c">
+  <div class="num">08</div>
+  <div class="body">
+    <h4><a href="https://chuck.is/usb-c/" target="_blank">Down the USB-C rabbit hole</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51121362" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>1,081 words · 5 min read</span><span class="sep">·</span><span>444 pts</span><span class="sep">·</span><span>255 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the frustration surrounding the USBC standard, which promised a universal, &quot;onecabletorulethemall&quot; experience but has instead resulted in a fragmented landscape of silent failures and incompatible hardware. The primary point of contention is that many manufacturers—particularly of lowercost devices—fail to implement the standard correctly, leading to devices that refuse to charge with compliant USBC PD (Power Delivery) chargers.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">
+  <div class="num">09</div>
+  <div class="body">
+    <h4><a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html" target="_blank">RSS is the modern web at a more sensible pace</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51123718" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>1,048 words · 5 min read</span><span class="sep">·</span><span>425 pts</span><span class="sep">·</span><span>172 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the decline of modern social media, characterized by algorithmic &quot;engagement farming&quot; and the loss of user control. Participants contrast this &quot;hellscape&quot; with the RSS model, which offers a more intentional, chronological, and adfree experience. While there is broad consensus that RSS is a superior distribution tool, the thread highlights significant challenges regarding content discovery, audience privacy, and the difficulty of replicating the &quot;social&quot; aspects of modern platforms without their toxic incentives.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html">
+  <div class="num">10</div>
+  <div class="body">
+    <h4><a href="https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html" target="_blank">Vegetables are now half as nutritious than 60 years ago?</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51120890" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>573 words · 3 min read</span><span class="sep">·</span><span>391 pts</span><span class="sep">·</span><span>191 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a headline claiming that vegetables have lost half their nutritional value over the last 60 years. The Hacker News community largely dismisses this claim as sensationalist, arguing that while some nutrient dilution occurs due to modern highyield breeding, it does not constitute a significant health crisis in the developed world. Most participants agree that nutrient deficiency is rarely caused by crop quality and is better addressed through varied diets and supplementation.</div></details>
+    
+  </div>
+</article>
+<details class="more"><summary>More</summary>
+<article class="article" data-item-key="https://www.adriankrebs.ch/blog/holiday-shutdowns">
+  <div class="num">11</div>
+  <div class="body">
+    <h4><a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/" target="_blank">A list of websites that are closed for the holidays</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51117176" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>5,671 words · 25 min read</span><span class="sep">·</span><span>385 pts</span><span class="sep">·</span><span>232 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a list of websites—ranging from government portals and universities to commercial services—that voluntarily went offline during the holiday season. While some organizations cited &quot;planned maintenance,&quot; many users argue this is a reactive security measure against a perceived surge in AIdriven cyberattacks, highlighting a potential shift toward limited &quot;business hours&quot; for digital services as organizations struggle to maintain 24/7 security.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline">
+  <div class="num">12</div>
+  <div class="body">
+    <h4><a href="https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline" target="_blank">IBM ends U.S. visa sponsorship for most positions in its consulting division</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51121758" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>73 words · 1 min read</span><span class="sep">·</span><span>340 pts</span><span class="sep">·</span><span>285 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The announcement that IBM is ending U.S. visa sponsorship for most positions in its consulting division has triggered a wideranging debate on Hacker News. The discussion moves beyond the specific corporate policy to address the ethics of employertied visas, the role of AI in labor displacement, and the broader, often volatile, nature of the U.S. immigration system.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://trinkle23897.github.io/beating-neural-nets">
+  <div class="num">13</div>
+  <div class="body">
+    <h4><a href="https://trinkle23897.github.io/beating-neural-nets/" target="_blank">Beating Neural Nets with Code</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51115249" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>9,011 words · 40 min read</span><span class="sep">·</span><span>323 pts</span><span class="sep">·</span><span>100 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on the provocative idea that neural networks (NNs) are essentially complex, &quot;intricate arrangements of ifthenelse statements&quot; and that we might be able to outperform them by generating explicit, heuristicbased code. While many participants agree that NNs are mathematically equivalent to logic gates, the debate highlights a fundamental tension: NNs excel at optimization and credit assignment in ways that manual or even AIgenerated code currently struggle to replicate.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://declauding.org">
+  <div class="num">14</div>
+  <div class="body">
+    <h4><a href="https://declauding.org/" target="_blank">Request Your Claude Data</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51128612" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>265 pts</span><span class="sep">·</span><span>37 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on a call to action for users to request their personal data from Anthropic (Claude), largely in response to concerns regarding &quot;stealthinstalled&quot; modules and privacy practices. Participants debate the utility of these requests, focusing on the potential for legal leverage and evidence preservation, while simultaneously engaging in a metadiscussion about the authenticity of the antiAnthropic sentiment currently trending on Hacker News.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://support.withings.com/hc/en-us/community/posts/54581480694033">
+  <div class="num">15</div>
+  <div class="body">
+    <h4><a href="https://support.withings.com/hc/en-us/community/posts/54581480694033" target="_blank">Withings&#x27; reverses banning GrapheneOS after pressure</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51121469" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>150 words · 1 min read</span><span class="sep">·</span><span>263 pts</span><span class="sep">·</span><span>70 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">Withings recently reversed a decision to block GrapheneOS users from their mobile application following significant community backlash. The discussion on Hacker News reflects a mix of relief, skepticism regarding corporate motives, and a broader debate about the role of &quot;Play Integrity&quot; in mobile security versus vendor control.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://computerplease.dev">
+  <div class="num">16</div>
+  <div class="body">
+    <h4><a href="https://computerplease.dev/" target="_blank">Computer, Please</a></h4>
+    <div class="meta"><span class="src">HN</span><span class="sep">·</span><a href="https://app.hncompanion.com/item?id=51127216" target="_blank">HN Companion ↗</a><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>45 words · 1 min read</span><span class="sep">·</span><span>227 pts</span><span class="sep">·</span><span>67 comments</span></div>
+    <details><summary>Overview</summary><div class="panel">The discussion centers on &quot;Computer, Please,&quot; a project that provides users with a persistent SSHaccessible environment managed by an LLM agent. The community is sharply divided between those analyzing the project through a rigorous security lens—criticizing its handling of SSH keys and cryptographic standards—and those who view it as a whimsical, experimental &quot;toy&quot; that should be enjoyed for its novelty rather than scrutinized for productiongrade security.</div></details>
+    
+  </div>
+</article>
+</details>
+</details>
+</details>
+
+<details class="section" id="nyt" open>
+  <summary class="section-head"><h2>Today on The New York Times</h2></summary>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Economy</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html" target="_blank">Fed Officials Said Progress on Taming Inflation Had ‘Stalled’</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Economy</span><span class="sep">·</span><span>Thu, Dec 31</span><span class="sep">·</span><span>717 words · 4 min read</span><span class="sep">·</span><span>87.3</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times report details minutes from the Federal Reserve’s December meeting, revealing that officials believe progress toward taming inflation has stalled. The document highlights a growing divide among policymakers, with some advocating for a half-point interest rate increase to steer inflation back toward the central bank’s two percent target. This update is critical for understanding current monetary policy, as it provides a strategic signal regarding the Fed’s willingness to maintain aggressive tightening measures to stabilize the broader economy and financial markets.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Business</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html" target="_blank">Rally or Roller Coaster? What Could Make or Break Markets in 2027.</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Business</span><span class="sep">·</span><span>Thu, Dec 31</span><span class="sep">·</span><span>1,230 words · 6 min read</span><span class="sep">·</span><span>84.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times DealBook analysis examines the outlook for financial markets in 2027 following a year of unexpected volatility that largely defied Wall Street’s previous forecasts. By synthesizing expert strategist perspectives, the article identifies the critical economic and technological drivers—including the ongoing influence of artificial intelligence—that could either stabilize or disrupt the coming year. This piece is essential reading for understanding the current market climate, as it highlights why historical predictive models failed and what specific variables will determine future performance.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html" target="_blank">The Fed, A.I. and Other Big Questions for 2027</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Business</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>1,556 words · 7 min read</span><span class="sep">·</span><span>83.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html" target="_blank">Stock Investors Survived 2026, but Few of Their Early Assumptions Did</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Business</span><span class="sep">·</span><span>Thu, Dec 31</span><span class="sep">·</span><span>79.8</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Entering the final trading day, the S&amp;amp;P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html" target="_blank">Big Deals Dominated 2026. Can 2027 Repeat That Success?</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Business</span><span class="sep">·</span><span>Mon, Dec 28</span><span class="sep">·</span><span>1,081 words · 5 min read</span><span class="sep">·</span><span>74.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times analysis examines the 2026 landscape of corporate finance, highlighting how massive takeovers and initial public offerings fueled by the artificial intelligence boom defined the year’s deal-making activity. By evaluating the strategic drivers behind these high-stakes transactions, the article provides a critical look at the market momentum that shaped the business sector. It is essential reading for understanding whether the current surge in AI-driven investment is sustainable or if significant economic headwinds will hinder similar growth throughout 2027.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Energy &amp; Environment</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html" target="_blank">Dirtier Air, Dirtier Water</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Energy &amp; Environment</span><span class="sep">·</span><span>Tue, Dec 29</span><span class="sep">·</span><span>819 words · 4 min read</span><span class="sep">·</span><span>78.1</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This edition of the Climate Forward newsletter reflects on a yearlong series examining the escalating threats of air and water pollution, while also highlighting select positive environmental developments. Featured in the New York Times Energy and Environment section, this wrap-up provides a critical overview of current ecological challenges and potential solutions. Understanding these trends matters because monitoring pollution patterns is vital for informing policy decisions, guiding public health interventions, and tracking global efforts toward sustainable environmental management.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html" target="_blank">The Trump E.P.A.’s Most Significant Rollbacks in 2026</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Energy &amp; Environment</span><span class="sep">·</span><span>Mon, Dec 28</span><span class="sep">·</span><span>1,237 words · 6 min read</span><span class="sep">·</span><span>64.7</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Under President Trump, the Environmental Protection Agency has weakened scores of rules designed to protect the air, water, climate and public health.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times report provides a comprehensive analysis of the most consequential environmental policy reversals enacted by the Environmental Protection Agency during the Trump administration as of late 2026. By detailing the systematic weakening of regulations governing air quality, water safety, and climate emissions, the article highlights the broad scope of the agency’s deregulatory agenda. This overview is essential for understanding the long-term implications of these shifts on public health and national environmental standards, marking a significant pivot in federal climate and infrastructure policy.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html" target="_blank">Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Energy &amp; Environment</span><span class="sep">·</span><span>Tue, Dec 22</span><span class="sep">·</span><span>1,493 words · 7 min read</span><span class="sep">·</span><span>64.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Tech leaders once promoted A.I. as a powerful tool against global warming. But oil companies are now using it to produce fossil fuels faster and more cheaply, threatening to increase emissions.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times article examines the dual-edged nature of artificial intelligence in the context of the global climate crisis. While tech leaders initially championed A.I. as a vital instrument for sustainability and emissions reduction, the technology is increasingly being deployed by oil companies to optimize extraction and lower production costs. This shift highlights a critical tension in the energy sector, raising urgent questions about whether A.I. will ultimately accelerate decarbonization efforts or inadvertently entrench fossil fuel reliance by making oil production more efficient.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Technology</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html" target="_blank">A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Thu, Dec 31</span><span class="sep">·</span><span>4,016 words · 18 min read</span><span class="sep">·</span><span>73.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times report details a high-stakes corporate and geopolitical crisis involving Nvidia CEO Jensen Huang. The narrative centers on an investigation into Alice Huang, a Megaspeed executive linked to the CEO through a personal affair, which triggers a broader fallout involving national security concerns and a conspicuous silence from Donald Trump. This piece is essential reading as it explores the intersection of personal scandal, corporate governance, and the precarious regulatory environment surrounding the global artificial intelligence industry and its most influential leaders.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html" target="_blank">Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Tue, Dec 29</span><span class="sep">·</span><span>768 words · 4 min read</span><span class="sep">·</span><span>72.2</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html" target="_blank">How Megaspeed Became a Conduit for Nvidia Chips to China</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>3,655 words · 16 min read</span><span class="sep">·</span><span>70.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times report investigates how Megaspeed, an obscure Singaporean firm, evolved into a critical intermediary for funneling restricted American artificial intelligence chips into China. Drawing on internal documents, the article details the collaborative efforts of executive Alice Huang and Nvidia leadership to bypass export controls. This investigation is significant as it exposes the vulnerabilities in global supply chain regulations and highlights the strategic maneuvers used to circumvent geopolitical trade restrictions, providing a vital look at the illicit flow of high-end technology.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html" target="_blank">Google Says Attacker Stole Code From Two Gemini A.I. Models</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Tue, Dec 29</span><span class="sep">·</span><span>464 words · 3 min read</span><span class="sep">·</span><span>66.7</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">It was the first time a major A.I. developer confirmed that its proprietary code had been stolen by an outsider.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times report details a significant security breach in which an attacker successfully exfiltrated proprietary code from two of Google’s Gemini artificial intelligence models. As the first instance of a major AI developer confirming the theft of its core intellectual property by an outsider, this incident marks a critical turning point in cybersecurity. It highlights the escalating risks facing tech giants and underscores the urgent need for robust protections around the foundational algorithms that define the current competitive landscape of artificial intelligence.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html">
+  <div class="num">05</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html" target="_blank">Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Thu, Dec 31</span><span class="sep">·</span><span>358 words · 2 min read</span><span class="sep">·</span><span>54.9</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times report details a federal judge’s decision to reject a legal challenge from Google, Meta, and TikTok, who sought to block new California digital regulations. By dismissing the companies&#x27; arguments as unpersuasive, the court cleared the path for the law to take effect immediately. This ruling is significant as it signals a growing judicial willingness to uphold state-level oversight of major technology platforms, potentially setting a critical precedent for future legislative efforts to regulate data privacy and online safety across the United States.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Opinion</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html" target="_blank">We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Opinion</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>942 words · 5 min read</span><span class="sep">·</span><span>71.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times opinion piece argues that the rapid advancement of artificial intelligence necessitates urgent, coordinated regulatory action by 2027. By examining the legislative landscape in California, the author contends that state-level initiatives like the ASSURE Act serve as a critical blueprint for broader, bipartisan congressional policy. This analysis is essential for understanding how localized governance can establish necessary safety guardrails, ultimately providing a scalable framework for national and global standards to mitigate the growing risks posed by increasingly powerful AI technologies.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/opinion/ai-2027.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/opinion/ai-2027.html" target="_blank">This May Be the Year of an Intelligence Explosion. Then What?</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Opinion</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>2,381 words · 11 min read</span><span class="sep">·</span><span>67.9</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">A handful of ideas at the start of what will be a very interesting year.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this New York Times opinion piece, the author explores the potential for an intelligence explosion as we enter 2027, examining the rapid advancements in artificial intelligence that could fundamentally reshape society. By analyzing the trajectory of current technological developments, the article prompts a critical discussion on the implications of reaching a singularity-like event. This reflection is essential for understanding the profound risks and transformative opportunities that lie ahead, urging readers to consider how humanity might navigate a future defined by superintelligent systems.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html" target="_blank">America Is Souring on Gambling. Democrats Stand to Gain.</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Opinion</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>866 words · 4 min read</span><span class="sep">·</span><span>67.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">This should be a Republican issue.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times opinion piece examines the growing public backlash against the rapid expansion of legalized gambling across the United States. While the deregulation of sports betting and casinos has traditionally aligned with Republican platforms of economic freedom, the author argues that shifting voter sentiment creates a unique political opening for Democrats. By positioning themselves as protectors against the social and financial harms of predatory gambling, Democrats may capitalize on this emerging populist frustration, potentially flipping the script on a traditionally conservative-leaning policy issue.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Politics</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html" target="_blank">N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Politics</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>988 words · 5 min read</span><span class="sep">·</span><span>69.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">The National Security Agency has issued a critical warning regarding the vulnerability of current encryption standards to emerging artificial intelligence capabilities. As hackers increasingly leverage AI to bypass traditional security measures, the integrity of sensitive communications, financial transactions, and government data faces unprecedented risk. This report highlights the urgent necessity for widespread security upgrades to protect digital infrastructure from sophisticated automated threats. Understanding these developments is essential for grasping the evolving intersection of national security, cybersecurity policy, and the rapid advancement of AI technology.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html" target="_blank">U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Politics</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>1,284 words · 6 min read</span><span class="sep">·</span><span>68.6</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times report examines the inherent contradictions in U.S. foreign policy as the administration simultaneously condemns Cuba for its strategic alliances with Russia and China while the president actively pursues personal rapport with those nations&#x27; leaders. By highlighting this diplomatic dissonance, the article illustrates how the president’s desire to cultivate ties with global autocrats creates a volatile and unpredictable geopolitical landscape. This analysis is essential for understanding the risks posed by inconsistent policy approaches and their broader implications for international security and market stability.</div></details></div>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html" target="_blank">A $263 Million E.R. Bill Was a Typo. Medical Arbitrators Approved It Anyway.</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Politics</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>1,399 words · 7 min read</span><span class="sep">·</span><span>65.3</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">In the government’s system for settling medical billing disputes, doctors have been awarded huge sums by mistake, like $96 million when they meant to ask for $9,600.</div></details><details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This New York Times report examines critical flaws within the federal medical arbitration system designed to resolve billing disputes between insurers and providers. By highlighting a staggering case where a clerical error led to a 263 million dollar payout, the article exposes how automated processes and lack of oversight can result in absurd financial outcomes. This investigation is essential for understanding the systemic vulnerabilities in healthcare policy, illustrating how administrative failures can inflate costs and undermine the integrity of regulatory dispute-resolution mechanisms.</div></details></div>
+    
+  </div>
+</article>
+</details>
+<details class="subsection" open>
+  <summary class="subhead"><h3>Sunday Opinion</h3></summary>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html" target="_blank">The Year 2026, in 10 Charts</a></h4>
+    <div class="meta"><span class="src">NYT</span><span class="sep">·</span><span class="cat">Sunday Opinion</span><span class="sep">·</span><span>Sun, Dec 27</span><span class="sep">·</span><span>1,221 words · 6 min read</span><span class="sep">·</span><span>63.0</span></div>
+    <div class="details-row"><details class="abstract"><summary>Abstract</summary><div class="panel">The year’s biggest political and economic trends.</div></details><details><summary>Overview (Model: Gemini 3.5 Flash)</summary><div class="panel">This Sunday Opinion piece from The New York Times uses ten data visualizations to synthesize the major political and economic trends defining the year 2026. By translating complex societal developments into clear graphical metrics, the article offers a comprehensive retrospective on market movements, policy shifts, and broader economic patterns. It provides essential context for understanding how the year&#x27;s primary arguments and events intersected, offering readers a visual baseline for analyzing ongoing business realities and anticipating future economic trajectories.</div></details></div>
+    
+  </div>
+</article>
+</details>
+</details>
+
+<details class="section" id="blogs" open>
+  <summary class="section-head"><h2>Blog Posts</h2></summary>
+<article class="article" data-item-key="https://simonwillison.net/2026/Dec/30/amos-wenger">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://simonwillison.net/2026/Dec/30/amos-wenger/" target="_blank">Quoting Amos Wenger</a></h4>
+    <div class="meta"><span class="src">Simon Willison</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>229 words · 1 min read</span><span class="sep">·</span><span>127.6</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this reflection on the evolving nature of software development, Simon Willison highlights a quote from Amos Wenger that captures a significant shift in the industry. Wenger describes moving beyond the artisanal, manual coding practices of his youth toward a new level of agency enabled by AI-assisted programming. This piece is essential reading for those exploring how generative AI is transforming the role of the developer from a traditional software engineer into an inventor, fundamentally changing how we conceptualize building technology in the modern era.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://spectrum.ieee.org/engineering-milestones-in-2027">
+  <div class="num">02</div>
+  <div class="body">
+    <h4><a href="https://spectrum.ieee.org/engineering-milestones-in-2027" target="_blank">11 Engineering Milestones to Expect in 2027</a></h4>
+    <div class="meta"><span class="src">IEEE Spectrum Energy</span><span class="sep">·</span><span class="cat">Infrastructure</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>1,364 words · 6 min read</span><span class="sep">·</span><span>127.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This article explores the critical advancements in fusion energy expected by 2027, highlighting two pivotal test facilities: Commonwealth Fusion Systems’ Sparc reactor in Massachusetts and the Chinese Academy of Sciences’ experimental project. By aiming for net energy generation and self-sustaining ignition, these milestones represent a potential turning point for commercial fusion viability. This report is essential for understanding the evolving infrastructure landscape, as these engineering breakthroughs could fundamentally transform global energy production and provide a sustainable, high-capacity alternative to traditional power sources.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://spectrum.ieee.org/special-reports/top-tech-2027">
+  <div class="num">03</div>
+  <div class="body">
+    <h4><a href="https://spectrum.ieee.org/special-reports/top-tech-2027/" target="_blank">Top Tech 2027</a></h4>
+    <div class="meta"><span class="src">IEEE Spectrum Energy</span><span class="sep">·</span><span class="cat">Infrastructure</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>25 words · 1 min read</span><span class="sep">·</span><span>127.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">Top Tech 2027 from IEEE Spectrum provides a forward-looking analysis of the critical trends defining the current technological landscape. The report examines the dual focus of the industry: sustaining the rapid expansion of artificial intelligence through infrastructure innovations like power-grid-aware data centers, and addressing the societal risks posed by AI abuse through emerging regulatory frameworks. By highlighting market shifts such as the growth of the Chinese memory-chip sector, this overview is essential for understanding the complex intersection of infrastructure, policy, and global competition.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.latitudemedia.com/news/five-huge-numbers-for-energy-in-2026-courtesy-of-catalyst">
+  <div class="num">04</div>
+  <div class="body">
+    <h4><a href="https://www.latitudemedia.com/news/five-huge-numbers-for-energy-in-2026-courtesy-of-catalyst/" target="_blank">Five numbers that sum up energy in 2026, courtesy of Catalyst</a></h4>
+    <div class="meta"><span class="src">Latitude Media</span><span class="sep">·</span><span class="cat">Infrastructure</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>774 words · 4 min read</span><span class="sep">·</span><span>125.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this episode of the Catalyst podcast, host Shayle Kann distills a year of expert insights into five critical data points that define the trajectory of the energy sector heading into 2026. By highlighting the most significant metrics discussed by industry guests, the analysis provides a strategic roadmap for understanding current clean energy and climate tech trends. This overview is essential for professionals in software engineering and infrastructure, as it clarifies the quantitative shifts driving modern energy systems and informs future technical decision-making.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3">
+  <div class="num">05</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3" target="_blank">The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks</a></h4>
+    <div class="meta"><span class="src">Daring Fireball</span><span class="sep">·</span><span class="cat">Strategy</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>1,400 words · 7 min read</span><span class="sep">·</span><span>120.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This Daring Fireball summary details a New York Times investigation revealing that SpaceX engineers utilized outputs from Anthropic’s Claude models to train xAI’s Grok. By feeding competitor data into their own systems, SpaceX allegedly bypassed traditional development hurdles to accelerate Grok’s programming capabilities. This report is significant as it highlights the ethical and legal complexities surrounding data scraping and model distillation in the competitive AI landscape, raising critical questions about intellectual property rights and the integrity of training methodologies within high-stakes corporate environments.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd">
+  <div class="num">06</div>
+  <div class="body">
+    <h4><a href="https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd" target="_blank">I Agree With This Part: ‘Humans Are So Stupid’</a></h4>
+    <div class="meta"><span class="src">Daring Fireball</span><span class="sep">·</span><span class="cat">Strategy</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>120.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this Daring Fireball commentary, John Gruber analyzes leaked remarks from Meta’s chief AI officer, Alexandr Wang, regarding the future of artificial intelligence. Wang provocatively suggests that rapid technological advancements will soon render traditional entrepreneurship obsolete, ultimately challenging the foundational role of capitalism. This piece is essential reading for software engineers and industry observers because it highlights the internal skepticism held by AI leaders regarding the long-term economic viability of current business models in an era of unprecedented automation and machine intelligence.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://simonwillison.net/2026/Dec/30/helen-toner">
+  <div class="num">07</div>
+  <div class="body">
+    <h4><a href="https://simonwillison.net/2026/Dec/30/helen-toner/" target="_blank">Quoting Helen Toner</a></h4>
+    <div class="meta"><span class="src">Simon Willison</span><span class="sep">·</span><span class="cat">Technology</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>212 words · 1 min read</span><span class="sep">·</span><span>104.0</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">In this post, Simon Willison analyzes Helen Toner’s critique of Google’s ambiguous communication regarding a potential security breach involving its AI model weights. By examining the implications of Google’s vague announcement about unauthorized exfiltration from a testing environment, the piece highlights the critical need for transparency in AI security. This discussion matters because it addresses the unprecedented risk of proprietary model theft, emphasizing how leading AI companies must provide clear, definitive statements to maintain public trust and accurately assess industry-wide security vulnerabilities.</div></details>
+    
+  </div>
+</article>
+<article class="article" data-item-key="https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens">
+  <div class="num">08</div>
+  <div class="body">
+    <h4><a href="https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/" target="_blank">Why can&#x27;t you buy eBooks with National Book Tokens?</a></h4>
+    <div class="meta"><span class="src">Shkspr.mobi</span><span class="sep">·</span><span class="cat">Strategy</span><span class="sep">·</span><span>Wed, Dec 30</span><span class="sep">·</span><span>343 words · 2 min read</span><span class="sep">·</span><span>90.9</span></div>
+    <details><summary>Overview (Model: Gemini 3.1 Flash-Lite)</summary><div class="panel">This article examines the frustrating incompatibility between traditional National Book Tokens and the modern digital publishing landscape. By investigating various retailers, the author highlights the systemic failure of physical gift vouchers to bridge the gap into the eBook market. This analysis is significant because it illustrates how legacy retail infrastructure struggles to adapt to digital consumption habits, ultimately alienating consumers who prefer electronic formats. It serves as a critical commentary on the stagnation of gift-giving traditions in an increasingly digitized literary world.</div></details>
+    
+  </div>
+</article>
+</details>
+
+<details class="section" id="rama" open>
+  <summary class="section-head"><h2>Rama&#x27;s Blog</h2></summary>
+<article class="article" data-item-key="https://lnkd.in/p/gaHsAykT">
+  <div class="num">01</div>
+  <div class="body">
+    <h4><a href="https://lnkd.in/p/gaHsAykT" target="_blank">The Mozart of Math&#x27;s new book is a gentle, quick and enjoyable read.</a></h4>
+    <div class="meta"><span class="src">Rama&#x27;s Blog</span><span class="sep">·</span><span class="cat">Nothing new, latest post</span><span class="sep">·</span><span>December 2026</span></div>
+    
+    
+  </div>
+</article>
+</details>
+
+</div>
+<script>
+(function () {
+  var root = document.documentElement;
+  function pressGroup(name, value) {
+    document.querySelectorAll('[data-tg="' + name + '"]').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.dataset.val === value ? 'true' : 'false');
+    });
+  }
+  function applyFont(v) {
+    root.setAttribute('data-font', v);
+    pressGroup('font', v);
+    try { localStorage.setItem('dd-font', v); } catch (e) {}
+  }
+  function applyTheme(v) {
+    root.setAttribute('data-theme', v);
+    pressGroup('theme', v);
+    try { localStorage.setItem('dd-theme', v); } catch (e) {}
+  }
+  document.querySelectorAll('[data-tg="font"]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyFont(btn.dataset.val); });
+  });
+  document.querySelectorAll('[data-tg="theme"]').forEach(function (btn) {
+    btn.addEventListener('click', function () { applyTheme(btn.dataset.val); });
+  });
+  var storedFont = null, storedTheme = null;
+  try { storedFont = localStorage.getItem('dd-font'); storedTheme = localStorage.getItem('dd-theme'); } catch (e) {}
+  applyFont(storedFont || 'serif');
+  var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(storedTheme || (prefersDark ? 'dark' : 'light'));
+  document.getElementById('expandAll').addEventListener('click', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = true; });
+  });
+  document.getElementById('collapseAll').addEventListener('click', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = false; });
+  });
+})();
+
+/* Reading marks. Stored in localStorage and exported as a one-click download
+   that the comprehension pass picks up from ~/Downloads. The export carries
+   every mark ever made, not just today's, so a skipped day loses nothing -
+   the harvest merge is idempotent. */
+(function () {
+  var KEY = 'dd-marks';
+  var page = document.querySelector('.page');
+  var digestDate = (page && page.dataset.digestDate) || '';
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
+  }
+  function save(marks) {
+    try { localStorage.setItem(KEY, JSON.stringify(marks)); } catch (e) {}
+  }
+  function paint(group, target, mark) {
+    if (mark) { target.dataset.marked = mark; } else { delete target.dataset.marked; }
+    group.querySelectorAll('.mk').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.dataset.mark === mark ? 'true' : 'false');
+    });
+  }
+
+  var marks = load();
+  /* One implementation serves both surfaces: the companion page marks threads,
+     the digest marks only the few items carrying a Context note. Both render a
+     .marks group with its own data-mark-key. */
+  document.querySelectorAll('.marks[data-mark-key]').forEach(function (group) {
+    var key = group.dataset.markKey;
+    var target = group.closest('.article, .thread') || group;
+    var current = marks[key] && marks[key].mark;
+    paint(group, target, current);
+    group.querySelectorAll('.mk').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var value = btn.dataset.mark;
+        var existing = marks[key] && marks[key].mark;
+        if (existing === value) {
+          delete marks[key];
+          value = null;
+        } else {
+          marks[key] = {
+            mark: value,
+            recorded_at: new Date().toISOString(),
+            digest_date: digestDate
+          };
+        }
+        save(marks);
+        paint(group, target, value);
+      });
+    });
+  });
+
+  var saveBtn = document.getElementById('saveMarks');
+  if (saveBtn) {
+    saveBtn.addEventListener('click', function () {
+      var payload = { schema_version: 1, exported_at: new Date().toISOString(), items: load() };
+      var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
+      link.href = url;
+      link.download = 'dd-marks-' + (digestDate || 'export') + '.json';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
