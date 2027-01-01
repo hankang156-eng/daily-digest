@@ -1,9 +1,54 @@
 # Daily Digest - Archive
 
-*Last updated: 2026-12-31 · 13262 items*
+*Last updated: 2027-01-01 · 13307 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2026-12-31 | ChatGPT Desktop uploads local code with training and analytics off | HN | Technology | tech | 2026-12-31 | [link](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) |
+| 2026-12-31 | Claude Sift Beacon Evidence | HN | Technology | tech | 2026-12-31 | [link](https://github.com/DavidBellamy/claude-sift-beacon-evidence) |
+| 2026-12-31 | Grok 5 | HN | Technology | tech | 2026-12-31 | [link](https://spacexsi.com/news/grok-5) |
+| 2026-12-31 | River-1-Base: 2.66T-parameter open-weight model | HN | Technology | tech | 2026-12-31 | [link](https://river.ai/river-1-base) |
+| 2026-12-31 | Tell HN: Happy New Year | HN | Technology | tech | 2026-12-31 | [link](https://news.ycombinator.com/item?id=51130763) |
+| 2026-12-31 | Tell HN: Opus 5.5 is aggressively checking licenses | HN | Technology | tech | 2026-12-31 | [link](https://news.ycombinator.com/item?id=51139671) |
+| 2026-12-31 | The Last Shelf – A Project to Decentralize Anna's Archive | HN | Technology | tech | 2026-12-31 | [link](https://thelastshelf.org/) |
+| 2026-12-31 | Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate | HN | Technology | tech | 2026-12-31 | [link](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) |
+| 2026-12-31 | 4chan has now banned real pornography site-wide | HN | Technology | tech | 2026-12-31 | [link](https://news.ycombinator.com/item?id=51131916) |
+| 2026-12-31 | Most frontier labs are tracking you, and you cannot stop them | HN | Technology | tech | 2026-12-31 | [link](https://awfulaitools.com/blog) |
+| 2026-12-31 | WhatsApp's metadata collection undermines end-to-end encryption | HN | Technology | tech | 2026-12-31 | [link](https://symbolic.software/blog/2026-12-30-whatsapp/) |
+| 2026-12-31 | US enacts first law banning prediction market contracts tied to war, terrorism | HN | Technology | tech | 2026-12-31 | [link](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html) |
+| 2026-12-31 | Opus 5.6 refuses to engage in jokes about Anthropic or Dario | HN | Technology | tech | 2026-12-31 | [link](https://twitter.com/thdxr/status/2138493207973376212) |
+| 2026-12-31 | Ask HN: Good alternatives to Claude? | HN | Technology | tech | 2026-12-31 | [link](https://news.ycombinator.com/item?id=51139409) |
+| 2026-12-31 | Performance Prompts | HN | Technology | tech | 2026-12-31 | [link](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) |
+| 2026-12-31 | What do people do all day? | HN | Technology | tech | 2026-12-31 | [link](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/) |
+| 2026-12-31 | Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ | NYT · Economy | Economy | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html) |
+| 2026-12-31 | Rally or Roller Coaster? What Could Make or Break Markets in 2027. | NYT · Business | Business | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html) |
+| 2026-12-31 | Stock Investors Survived 2026, but Few of Their Early Assumptions Did | NYT · Business | Business | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html) |
+| 2026-12-31 | Dirtier Air, Dirtier Water | NYT · Energy & Environment | Energy & Environment | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html) |
+| 2026-12-31 | A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang | NYT · Technology | Technology | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html) |
+| 2026-12-31 | The Fed, A.I. and Other Big Questions for 2027 | NYT · Business | Business | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html) |
+| 2026-12-31 | Planning Board Approves Trump Golf Course and Advances Other Prized Projects | NYT · Politics | Politics | news | 2027-01-01 | [link](https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html) |
+| 2026-12-31 | Mailing Abortion Pills Is Akin to Starting a War, Three States Say | NYT · Politics | Politics | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html) |
+| 2026-12-31 | Applying for Disaster Aid Will Be Easier in 2027 | NYT · Energy & Environment | Energy & Environment | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html) |
+| 2026-12-31 | Big Deals Dominated 2026. Can 2027 Repeat That Success? | NYT · Business | Business | news | 2026-12-28 | [link](https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html) |
+| 2026-12-31 | The Coming Collision Between Congress’s Wish List and Social Security | NYT · Business | Business | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html) |
+| 2026-12-31 | Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html) |
+| 2026-12-31 | We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027. | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html) |
+| 2026-12-31 | N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More | NYT · Politics | Politics | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html) |
+| 2026-12-31 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2026-12-31 | Google Says Attacker Stole Code From Two Gemini A.I. Models | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html) |
+| 2026-12-31 | How A.I. Coaxes Us to Turn Our Brains Off | NYT · Technology | Technology | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html) |
+| 2026-12-31 | 2026 Was Unpredictable. 2027 Will Be Impossible. | NYT · Technology | Technology | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html) |
+| 2026-12-31 | How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Othe | NYT · Technology | Technology | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html) |
+| 2026-12-31 | It’s Tariffs or Income Taxes. I Know What I Would Choose. | NYT · Opinion | Opinion | opinion | 2026-12-31 | [link](https://www.nytimes.com/2026/12/31/opinion/tariffs-economy-trump.html) |
+| 2026-12-31 | Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-31 | [link](https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/) |
+| 2026-12-31 | NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network | DataCenter Dynamics · AI Infrastructure | Infrastructure | tech | 2026-12-31 | [link](https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/) |
+| 2026-12-31 | Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains | Troy Hunt · Security & Privacy | Security | tech | 2026-12-31 | [link](https://www.troyhunt.com/weekly-update-536/) |
+| 2026-12-31 | unkernel | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-31 | [link](https://simonwillison.net/2026/Dec/31/unkernel/) |
+| 2026-12-31 | Grok 5 and River-1-Base | Simon Willison · Tech & Engineering | Technology | tech | 2026-12-31 | [link](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) |
+| 2026-12-31 | ★ The Ten Badge Commandments | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-31 | [link](https://daringfireball.net/2026/12/the_ten_badge_commandments) |
+| 2026-12-31 | Kieran Healy: ‘Cars and Income in New York City’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2026-12-31 | [link](https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/) |
+| 2026-12-31 | Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆ | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2026-12-31 | [link](https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/) |
+| 2026-12-31 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-30 | Ladybird is now available for Windows | HN | Technology | tech | 2026-12-30 | [link](https://ladybird.org/posts/windows-alpha/) |
 | 2026-12-30 | How LLMs work, an intuitive and visual guide | HN | Technology | tech | 2026-12-30 | [link](https://www.jonathanlhuang.com/llms/) |
 | 2026-12-30 | Cryptographic Algorithm Transitions | HN | Technology | tech | 2026-12-30 | [link](https://csrc.nist.gov/projects/crypto-transitions) |

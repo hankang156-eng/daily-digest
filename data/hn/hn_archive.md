@@ -1,9 +1,19 @@
 # HackerNews Daily Top 10 - Archive
 
-*Last updated: 2026-12-31 · 590 days · 5900 stories*
+*Last updated: 2027-01-01 · 591 days · 5910 stories*
 
 | Date | Day | Rank | Title | Points | Comments | Topic | URL |
 |------|-----|------|-------|--------|----------|-------|-----|
+| 2026-12-31 | Thursday | 1 | ChatGPT Desktop uploads local code with training and analytics off | 1411 | 488 | Technology | [link](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) · [HN](https://news.ycombinator.com/item?id=51133672) |
+| 2026-12-31 | Thursday | 2 | Claude Sift Beacon Evidence | 1354 | 2 | Technology | [link](https://github.com/DavidBellamy/claude-sift-beacon-evidence) · [HN](https://news.ycombinator.com/item?id=51130170) |
+| 2026-12-31 | Thursday | 3 | Grok 5 | 1019 | 700 | Technology | [link](https://spacexsi.com/news/grok-5) · [HN](https://news.ycombinator.com/item?id=51138528) |
+| 2026-12-31 | Thursday | 4 | River-1-Base: 2.66T-parameter open-weight model | 877 | 222 | Technology | [link](https://river.ai/river-1-base) · [HN](https://news.ycombinator.com/item?id=51136885) |
+| 2026-12-31 | Thursday | 5 | Tell HN: Happy New Year | 746 | 257 | Technology | [link](https://news.ycombinator.com/item?id=51130763) · [HN](https://news.ycombinator.com/item?id=51130763) |
+| 2026-12-31 | Thursday | 6 | Tell HN: Opus 5.5 is aggressively checking licenses | 650 | 468 | Technology | [link](https://news.ycombinator.com/item?id=51139671) · [HN](https://news.ycombinator.com/item?id=51139671) |
+| 2026-12-31 | Thursday | 7 | The Last Shelf – A Project to Decentralize Anna's Archive | 571 | 114 | Technology | [link](https://thelastshelf.org/) · [HN](https://news.ycombinator.com/item?id=51137492) |
+| 2026-12-31 | Thursday | 8 | Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate | 514 | 524 | Technology | [link](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) · [HN](https://news.ycombinator.com/item?id=51130327) |
+| 2026-12-31 | Thursday | 9 | 4chan has now banned real pornography site-wide | 479 | 752 | Technology | [link](https://news.ycombinator.com/item?id=51131916) · [HN](https://news.ycombinator.com/item?id=51131916) |
+| 2026-12-31 | Thursday | 10 | Most frontier labs are tracking you, and you cannot stop them | 460 | 233 | Technology | [link](https://awfulaitools.com/blog) · [HN](https://news.ycombinator.com/item?id=51135759) |
 | 2026-12-30 | Wednesday | 1 | Ladybird is now available for Windows | 1166 | 541 | Technology | [link](https://ladybird.org/posts/windows-alpha/) · [HN](https://news.ycombinator.com/item?id=51120999) |
 | 2026-12-30 | Wednesday | 2 | How LLMs work, an intuitive and visual guide | 1036 | 223 | Technology | [link](https://www.jonathanlhuang.com/llms/) · [HN](https://news.ycombinator.com/item?id=51120884) |
 | 2026-12-30 | Wednesday | 3 | Cryptographic Algorithm Transitions | 612 | 369 | Technology | [link](https://csrc.nist.gov/projects/crypto-transitions) · [HN](https://news.ycombinator.com/item?id=51125724) |
