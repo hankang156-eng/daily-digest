@@ -1,9 +1,36 @@
 # Daily Digest - Archive
 
-*Last updated: 2027-01-01 · 13307 items*
+*Last updated: 2027-01-02 · 13334 items*
 
 | Digest Date | Title | Source | Topic | Category | Pub Date | URL |
 |-------------|-------|--------|-------|----------|----------|-----|
+| 2027-01-01 | Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ | NYT · Economy | Economy | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html) |
+| 2027-01-01 | Australia’s Economy Is Faltering and Fears of Recession Are Growing | NYT · Business | Business | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html) |
+| 2027-01-01 | Rally or Roller Coaster? What Could Make or Break Markets in 2027. | NYT · Business | Business | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html) |
+| 2027-01-01 | Applying for Disaster Aid Will Be Easier in 2027 | NYT · Energy & Environment | Energy & Environment | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html) |
+| 2027-01-01 | Stock Investors Survived 2026, but Few of Their Early Assumptions Did | NYT · Business | Business | news | 2026-12-31 | [link](https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html) |
+| 2027-01-01 | Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1 | NYT · U.S. | U.S. | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html) |
+| 2027-01-01 | Planning Board Approves Trump Golf Course and Advances Other Prized Projects | NYT · Politics | Politics | news | 2027-01-01 | [link](https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html) |
+| 2027-01-01 | Dirtier Air, Dirtier Water | NYT · Energy & Environment | Energy & Environment | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html) |
+| 2027-01-01 | The Fed, A.I. and Other Big Questions for 2027 | NYT · Business | Business | news | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html) |
+| 2027-01-01 | Newsom Asks California Supreme Court to Reconsider Death Row Decision | NYT · U.S. | U.S. | news | 2027-01-02 | [link](https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html) |
+| 2027-01-01 | The Coming Collision Between Congress’s Wish List and Social Security | NYT · Business | Business | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html) |
+| 2027-01-01 | Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing? | NYT · Energy & Environment | Energy & Environment | news | 2026-12-22 | [link](https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html) |
+| 2027-01-01 | Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html) |
+| 2027-01-01 | We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027. | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-30 | [link](https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html) |
+| 2027-01-01 | Key Democrats of the New Congress: Chuck Schumer, Elizabeth Warren and More | NYT · Politics | Politics | news | 2027-01-02 | [link](https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html) |
+| 2027-01-01 | How A.I. Coaxes Us to Turn Our Brains Off | NYT · Technology | Technology | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html) |
+| 2027-01-01 | 2026 Was Unpredictable. 2027 Will Be Impossible. | NYT · Technology | Technology | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html) |
+| 2027-01-01 | How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Othe | NYT · Technology | Technology | news | 2027-01-01 | [link](https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html) |
+| 2027-01-01 | Google Says Attacker Stole Code From Two Gemini A.I. Models | NYT · Technology | Technology | news | 2026-12-29 | [link](https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html) |
+| 2027-01-01 | The Year 2026, in 10 Charts | NYT · Sunday Opinion | Sunday Opinion | opinion | 2026-12-27 | [link](https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html) |
+| 2027-01-01 | The Trillion-Dollar Dead Heat in R&D Spending | IEEE Spectrum Semiconductors · AI Infrastructure | Infrastructure | tech | 2027-01-01 | [link](https://spectrum.ieee.org/rd-spending) |
+| 2027-01-01 | ‘Will We All Go Together When We Go?’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2027-01-01 | [link](https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/) |
+| 2027-01-01 | Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’ | Daring Fireball · Strategy & Craft | Strategy | long-form | 2027-01-01 | [link](https://matthewbutterick.com/chron/domination.html) |
+| 2027-01-01 | 2026 in LLMs: The year of tools in a loop | Simon Willison · Tech & Engineering | Technology | tech | 2027-01-01 | [link](https://simonwillison.net/2027/Jan/1/2026-in-llms/) |
+| 2027-01-01 | My ears are getting worse and disk space is getting more expensive | Shkspr.mobi · Strategy & Craft | Strategy | long-form | 2027-01-01 | [link](https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/) |
+| 2027-01-01 | Quoting Ben Collins | Simon Willison · Tech & Engineering | Technology | tech | 2027-01-01 | [link](https://simonwillison.net/2027/Jan/1/ben-collins/) |
+| 2027-01-01 | The Mozart of Math's new book is a gentle, quick and enjoyable read. | Rama's Blog · Nothing new, latest post | Technology | long-form | December 2026 | [link](https://lnkd.in/p/gaHsAykT) |
 | 2026-12-31 | ChatGPT Desktop uploads local code with training and analytics off | HN | Technology | tech | 2026-12-31 | [link](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) |
 | 2026-12-31 | Claude Sift Beacon Evidence | HN | Technology | tech | 2026-12-31 | [link](https://github.com/DavidBellamy/claude-sift-beacon-evidence) |
 | 2026-12-31 | Grok 5 | HN | Technology | tech | 2026-12-31 | [link](https://spacexsi.com/news/grok-5) |
